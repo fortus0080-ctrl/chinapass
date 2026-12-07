@@ -414,6 +414,14 @@ filterGuides();
 '''
 
 
+def write_robots(country):
+    open(os.path.join(ROOT, country, 'robots.txt'), 'w', encoding='utf-8').write(
+        'User-agent: *\nAllow: /\n\nSitemap: ' + f'{BASE}/{country}/sitemap.xml' + '\n')
+    if not os.path.exists(os.path.join(ROOT, country, 'ads.txt')):
+        open(os.path.join(ROOT, country, 'ads.txt'), 'w', encoding='utf-8').write(
+            '# Google AdSense 승인 후 pub-0000000000000000 교체\n')
+
+
 def write_sitemap(country, entries):
     urls = [f'{BASE}/{country}/index.html', f'{BASE}/{country}/about.html',
             f'{BASE}/{country}/privacy.html', f'{BASE}/{country}/terms.html']
@@ -502,6 +510,7 @@ def build():
             open(os.path.join(gdir, e['id'] + '.html'), 'w', encoding='utf-8').write(render_guide(e, country, entries))
         open(os.path.join(ROOT, country, 'index.html'), 'w', encoding='utf-8').write(patch_index(country, entries))
         open(os.path.join(ROOT, country, 'app.js'), 'w', encoding='utf-8').write(APP_JS)
+        write_robots(country)
         write_sitemap(country, entries)
         write_rss(country, entries)
         write_llms(country, entries)
