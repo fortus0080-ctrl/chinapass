@@ -12,6 +12,7 @@
     <div class="container topbar-inner">
       <a href="../index.html" class="logo"><span class="logo-badge">AU</span><span>오지캠프</span></a>
       <nav class="nav-links">
+        <a href="#report">제보</a>
         <a href="#guides">지역·캠핑카 가이드</a>
         <a href="#tips">현지인 노하우</a>
         <a href="#request" class="nav-cta">일정·예약 문의</a>
@@ -33,20 +34,34 @@
           <button id="searchClear" type="button" class="btn-ghost" hidden>지우기</button>
         </div>
         <div class="category-chips" id="stateChips" style="margin-bottom:10px;">
-          <button type="button" class="chip active" data-state="전체">전체</button>
-          <button type="button" class="chip" data-state="전국 공통">전국 공통</button>
-          <button type="button" class="chip" data-state="NSW(시드니)">NSW(시드니)</button>
-          <button type="button" class="chip" data-state="VIC(멜버른)">VIC(멜버른)</button>
-          <button type="button" class="chip" data-state="QLD(케언즈·골드코스트)">QLD(케언즈·골드코스트)</button>
-          <button type="button" class="chip" data-state="WA(퍼스)">WA(퍼스)</button>
-          <button type="button" class="chip" data-state="TAS(태즈메이니아)">TAS(태즈메이니아)</button>
-          <button type="button" class="chip" data-state="NT(울룰루)">NT(울룰루)</button>
+          <button type="button" class="chip active" data-region="전체">전체</button>
+          <button type="button" class="chip" data-region="전국 공통">전국 공통</button>
+          <button type="button" class="chip" data-region="NSW(시드니)">NSW(시드니)</button>
+          <button type="button" class="chip" data-region="NT(울룰루)">NT(울룰루)</button>
+          <button type="button" class="chip" data-region="QLD(케언즈·골드코스트)">QLD(케언즈·골드코스트)</button>
+          <button type="button" class="chip" data-region="TAS(태즈메이니아)">TAS(태즈메이니아)</button>
+          <button type="button" class="chip" data-region="VIC(멜버른)">VIC(멜버른)</button>
+          <button type="button" class="chip" data-region="WA(퍼스)">WA(퍼스)</button>
+          <button type="button" class="chip" data-region="WA(로트네스트)">WA(로트네스트)</button>
+          <button type="button" class="chip" data-region="WA(마가렛리버)">WA(마가렛리버)</button>
+          <button type="button" class="chip" data-region="WA(올버니·덴마크)">WA(올버니·덴마크)</button>
+          <button type="button" class="chip" data-region="WA(에스페란스)">WA(에스페란스)</button>
+          <button type="button" class="chip" data-region="WA(칼바리·제럴턴)">WA(칼바리·제럴턴)</button>
+          <button type="button" class="chip" data-region="WA(샤크베이·카나번)">WA(샤크베이·카나번)</button>
+          <button type="button" class="chip" data-region="WA(엑스머스·닝갈루)">WA(엑스머스·닝갈루)</button>
+          <button type="button" class="chip" data-region="WA(카리지니)">WA(카리지니)</button>
+          <button type="button" class="chip" data-region="WA(브룸)">WA(브룸)</button>
+          <button type="button" class="chip" data-region="WA(퍼스 남부)">WA(퍼스 남부)</button>
+          <button type="button" class="chip" data-region="SA(애들레이드)">SA(애들레이드)</button>
         </div>
         <div class="category-chips" id="categoryChips">
           <button type="button" class="chip active" data-cat="all">유형 전체</button>
-          <button type="button" class="chip" data-cat="campervan">캠핑카 렌트·특가</button>
-          <button type="button" class="chip" data-cat="park">홀리데이 파크·앱</button>
-          <button type="button" class="chip" data-cat="national">주별 국립공원</button>
+          <button type="button" class="chip" data-cat="campervan">캠핑카·리로케이션</button>
+          <button type="button" class="chip" data-cat="park">홀리데이 파크·캐빈</button>
+          <button type="button" class="chip" data-cat="national">국립공원·캠핑장</button>
+          <button type="button" class="chip" data-cat="tour">투어·체험·페리</button>
+          <button type="button" class="chip" data-cat="rental">렌터카·공항</button>
+          <button type="button" class="chip" data-cat="city">도시·먹거리</button>
         </div>
       </div>
     </section>
@@ -55,190 +70,1510 @@
       <div class="container">
         <div class="section-head">
           <h2>호주 로컬 캠핑·캠핑카 통합 가이드</h2>
-          <span id="resultCount" class="muted">10개 가이드</span>
+          <span id="resultCount" class="muted">100개 가이드</span>
         </div>
         <div id="guideGrid" class="guide-grid">
-    <article class="card guide-card" data-state="전국 공통" data-cat="campervan" data-search="호주 캠핑카 하루 $1~$5 편도 탁송(relocation) 예약 노하우 총정리 전국 공통 호주 전역 · 리로케이션 imoova / transfercar / britz·apollo 자사몰 호주 현지인들이 가장 잘 쓰는 꿀팁: 렌터카 회사가 차를 다른 도시로 옮겨야 할 때 하루 $1~$5에 내놓는 편도 탁송(relocation) 매물 잡는 법입니다. 호주 캠핑카 리로케이션 1달러 특가 imoova transfercar britz maui">
+    <article class="card guide-card" data-region="전국 공통" data-state="전국 공통" data-city="전국 공통" data-cat="campervan" data-search="호주 캠핑카 브랜드(maui·britz·apollo·jucy) 자사몰 비교 &amp; 보험 절약법 호주 전역 · 브랜드 비교 전국 공통 maui / britz / apollo / jucy / spaceships 자사몰 호주 캠핑카는 중개 사이트보다 각 브랜드 공식 자사몰 장기할인(early bird)과 자체 보험 vs 외부 면책보험 차이를 아는 것이 수십만 원을 아낍니다. 호주 캠핑카 렌트 비교 maui britz apollo jucy 보험 면책">
       <div>
-        <div class="badge-row">
-          <span class="badge">호주 전역 · 리로케이션</span>
-          <span class="badge ok">가성비 최고</span>
-        </div>
-        <h3><a href="guides/relocation-deals.html" style="color:inherit;text-decoration:none;">$1~$5 캠핑카 편도 특가(Relocation)</a></h3>
-        <p>호주 현지인들이 가장 잘 쓰는 꿀팁: 렌터카 회사가 차를 다른 도시로 옮겨야 할 때 하루 $1~$5에 내놓는 편도 탁송(Relocation) 매물 잡는 법입니다.</p>
-      </div>
-      <div class="mini-meta">
-        <div><strong>예약처:</strong> Imoova / Transfercar / Britz·Apollo 자사몰</div>
-        <div><strong>오픈:</strong> 출발 1~4주 전 비정기 오픈 (선착순)</div>
-      </div>
-      <div class="btn-row">
-        <a href="guides/relocation-deals.html" class="btn-primary">노하우 보기</a>
-        <a href="#request" class="btn-secondary" onclick="prefillRequest('$1~$5 캠핑카 편도 특가(Relocation)')">문의하기</a>
-      </div>
-    </article>
-    <article class="card guide-card" data-state="전국 공통" data-cat="campervan" data-search="호주 캠핑카 브랜드(maui·britz·apollo·jucy) 자사몰 비교 &amp; 보험 절약법 전국 공통 호주 전역 · 브랜드 비교 maui / britz / apollo / jucy / spaceships 자사몰 호주 캠핑카는 중개 사이트보다 각 브랜드 공식 자사몰 장기할인(early bird)과 자체 보험 vs 외부 면책보험 차이를 아는 것이 수십만 원을 아낍니다. 호주 캠핑카 렌트 비교 maui britz apollo jucy 보험 면책">
-      <div>
-        <div class="badge-row">
-          <span class="badge">호주 전역 · 브랜드 비교</span>
-          <span class="badge warn">보험 비교 필수</span>
-        </div>
-        <h3><a href="guides/campervan-brands.html" style="color:inherit;text-decoration:none;">캠핑카 자사몰 비교 &amp; 보험 함정</a></h3>
+        <div class="badge-row"><span class="badge">호주 전역 · 브랜드 비교</span><span class="badge ok">캠핑카·리로케이션</span></div>
+        <h3><a href="guides/campervan-brands.html" style="color:inherit;text-decoration:none;">캠핑카 브랜드·보험 비교</a></h3>
         <p>호주 캠핑카는 중개 사이트보다 각 브랜드 공식 자사몰 장기할인(Early Bird)과 자체 보험 vs 외부 면책보험 차이를 아는 것이 수십만 원을 아낍니다.</p>
       </div>
       <div class="mini-meta">
         <div><strong>예약처:</strong> Maui / Britz / Apollo / Jucy / Spaceships 자사몰</div>
-        <div><strong>오픈:</strong> 성수기(12~2월) 최소 3~6개월 전</div>
+        <div><strong>포인트:</strong> 보험 비교 필수</div>
       </div>
       <div class="btn-row">
-        <a href="guides/campervan-brands.html" class="btn-primary">노하우 보기</a>
-        <a href="#request" class="btn-secondary" onclick="prefillRequest('캠핑카 자사몰 비교 &amp; 보험 함정')">문의하기</a>
+        <a href="guides/campervan-brands.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
       </div>
     </article>
-    <article class="card guide-card" data-state="전국 공통" data-cat="park" data-search="호주 홀리데이 파크(big4·discovery·nrma) 자사몰 직거래 &amp; 멤버십 10% 할인 전국 공통 호주 전역 · 직거래 숙박 big4.com.au / discoveryholidayparks.com.au / nrmaparksandresorts.com.au 호주 로컬 캠핑장·캐빈 숙박은 아고다·부킹닷컴에 수수료가 붙거나 아예 객실이 안 풀립니다. 현지 3대 체인 자사몰과 멤버십 직거래가 정답입니다. 호주 캠핑장 big4 discovery parks nrma powered site 예약">
+    <article class="card guide-card" data-region="전국 공통" data-state="전국 공통" data-city="전국 공통" data-cat="national" data-search="호주 현지인 필수 앱(wikicamps·campermate) &amp; 오수 처리(dump point) 가이드 호주 전역 · 로컬 앱 전국 공통 wikicamps australia / campermate / fuelmap 호주 아웃백과 해안도로는 통신이 끊기는 구간이 많습니다. 무료 캠핑장, 샤워장, 오수 처리(dump point)를 찾는 현지인 필수 루틴을 정리했습니다. 호주 차박 wikicamps campermate dump point 무료 캠핑장">
       <div>
-        <div class="badge-row">
-          <span class="badge">호주 전역 · 직거래 숙박</span>
-          <span class="badge ok">직거래 유리</span>
-        </div>
-        <h3><a href="guides/holiday-parks.html" style="color:inherit;text-decoration:none;">BIG4·Discovery 자사몰 직거래 팁</a></h3>
-        <p>호주 로컬 캠핑장·캐빈 숙박은 아고다·부킹닷컴에 수수료가 붙거나 아예 객실이 안 풀립니다. 현지 3대 체인 자사몰과 멤버십 직거래가 정답입니다.</p>
-      </div>
-      <div class="mini-meta">
-        <div><strong>예약처:</strong> big4.com.au / discoveryholidayparks.com.au / nrmaparksandresorts.com.au</div>
-        <div><strong>오픈:</strong> 연중 (호주 학교 방학기간 조기 마감)</div>
-      </div>
-      <div class="btn-row">
-        <a href="guides/holiday-parks.html" class="btn-primary">노하우 보기</a>
-        <a href="#request" class="btn-secondary" onclick="prefillRequest('BIG4·Discovery 자사몰 직거래 팁')">문의하기</a>
-      </div>
-    </article>
-    <article class="card guide-card" data-state="전국 공통" data-cat="park" data-search="호주 현지인 필수 앱(wikicamps·campermate) &amp; 오수 처리(dump point) 가이드 전국 공통 호주 전역 · 로컬 앱 wikicamps australia / campermate / fuelmap 호주 아웃백과 해안도로는 통신이 끊기는 구간이 많습니다. 무료 캠핑장, 샤워장, 오수 처리(dump point)를 찾는 현지인 필수 루틴을 정리했습니다. 호주 차박 wikicamps campermate dump point 무료 캠핑장">
-      <div>
-        <div class="badge-row">
-          <span class="badge">호주 전역 · 로컬 앱</span>
-          <span class="badge ok">현지 필수</span>
-        </div>
-        <h3><a href="guides/campsite-apps.html" style="color:inherit;text-decoration:none;">WikiCamps·Dump Point 필수 노하우</a></h3>
+        <div class="badge-row"><span class="badge">호주 전역 · 로컬 앱</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/campsite-apps.html" style="color:inherit;text-decoration:none;">WikiCamps·Dump Point</a></h3>
         <p>호주 아웃백과 해안도로는 통신이 끊기는 구간이 많습니다. 무료 캠핑장, 샤워장, 오수 처리(Dump Point)를 찾는 현지인 필수 루틴을 정리했습니다.</p>
       </div>
       <div class="mini-meta">
         <div><strong>예약처:</strong> WikiCamps Australia / CamperMate / FuelMap</div>
-        <div><strong>오픈:</strong> 출발 전 앱 설치 및 오프라인 맵 다운로드</div>
+        <div><strong>포인트:</strong> 현지 필수</div>
       </div>
       <div class="btn-row">
-        <a href="guides/campsite-apps.html" class="btn-primary">노하우 보기</a>
-        <a href="#request" class="btn-secondary" onclick="prefillRequest('WikiCamps·Dump Point 필수 노하우')">문의하기</a>
+        <a href="guides/campsite-apps.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
       </div>
     </article>
-    <article class="card guide-card" data-state="NSW(시드니)" data-cat="national" data-search="nsw 국립공원(시드니·블루마운틴·저비스베이) 자사몰 예약 &amp; 차량 패스 nsw(시드니) nsw · 시드니·블루마운틴·바이런 nationalparks.nsw.gov.au 시드니 근교 블루마운틴, 저비스베이(booderee 포함), 포트스테판, 바이런베이 캠핑장은 호주 ota에 없고 nsw 국립공원 공식 사이트에서만 예약됩니다. 시드니 캠핑장 블루마운틴 저비스베이 nsw 국립공원 예약">
+    <article class="card guide-card" data-region="전국 공통" data-state="전국 공통" data-city="전국 공통" data-cat="park" data-search="호주 홀리데이 파크(big4·discovery·nrma) 자사몰 직거래 &amp; 멤버십 10% 할인 호주 전역 · 직거래 숙박 전국 공통 big4.com.au / discoveryholidayparks.com.au / nrmaparksandresorts.com.au 호주 로컬 캠핑장·캐빈 숙박은 아고다·부킹닷컴에 수수료가 붙거나 아예 객실이 안 풀립니다. 현지 3대 체인 자사몰과 멤버십 직거래가 정답입니다. 호주 캠핑장 big4 discovery parks nrma powered site 예약">
       <div>
-        <div class="badge-row">
-          <span class="badge">NSW · 시드니·블루마운틴·바이런</span>
-          <span class="badge warn">자사몰 전용</span>
-        </div>
-        <h3><a href="guides/nsw-parks.html" style="color:inherit;text-decoration:none;">NSW 국립공원(시드니·블루마운틴)</a></h3>
+        <div class="badge-row"><span class="badge">호주 전역 · 직거래 숙박</span><span class="badge ok">홀리데이 파크·캐빈</span></div>
+        <h3><a href="guides/holiday-parks.html" style="color:inherit;text-decoration:none;">BIG4·Discovery 직거래</a></h3>
+        <p>호주 로컬 캠핑장·캐빈 숙박은 아고다·부킹닷컴에 수수료가 붙거나 아예 객실이 안 풀립니다. 현지 3대 체인 자사몰과 멤버십 직거래가 정답입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> big4.com.au / discoveryholidayparks.com.au / nrmaparksandresorts.com.au</div>
+        <div><strong>포인트:</strong> 직거래 유리</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/holiday-parks.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="NSW(시드니)" data-state="NSW(시드니)" data-city="NSW(시드니)" data-cat="national" data-search="nsw 국립공원(시드니·블루마운틴·저비스베이) 자사몰 예약 &amp; 차량 패스 nsw · 시드니·블루마운틴·바이런 nsw(시드니) nationalparks.nsw.gov.au 시드니 근교 블루마운틴, 저비스베이(booderee 포함), 포트스테판, 바이런베이 캠핑장은 호주 ota에 없고 nsw 국립공원 공식 사이트에서만 예약됩니다. 시드니 캠핑장 블루마운틴 저비스베이 nsw 국립공원 예약">
+      <div>
+        <div class="badge-row"><span class="badge">NSW · 시드니·블루마운틴·바이런</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/nsw-parks.html" style="color:inherit;text-decoration:none;">NSW 국립공원</a></h3>
         <p>시드니 근교 블루마운틴, 저비스베이(Booderee 포함), 포트스테판, 바이런베이 캠핑장은 호주 OTA에 없고 NSW 국립공원 공식 사이트에서만 예약됩니다.</p>
       </div>
       <div class="mini-meta">
         <div><strong>예약처:</strong> nationalparks.nsw.gov.au</div>
-        <div><strong>오픈:</strong> 최대 6개월 전 오픈 (주말·공휴일 조기 마감)</div>
+        <div><strong>포인트:</strong> 자사몰 전용</div>
       </div>
       <div class="btn-row">
-        <a href="guides/nsw-parks.html" class="btn-primary">노하우 보기</a>
-        <a href="#request" class="btn-secondary" onclick="prefillRequest('NSW 국립공원(시드니·블루마운틴)')">문의하기</a>
+        <a href="guides/nsw-parks.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
       </div>
     </article>
-    <article class="card guide-card" data-state="VIC(멜버른)" data-cat="national" data-search="빅토리아주(그레이트 오션 로드·윌슨스 프로몬토리) parks victoria 예약 가이드 vic(멜버른) vic · 멜버른·그레이트오션로드 parks.vic.gov.au 멜버른 그레이트 오션 로드(아폴로베이·포트캠벨)와 윌슨스 프로몬토리 국립공원 캠핑장은 parks victoria 자사몰과 로컬 카라반 파크로 나뉘어 있습니다. 멜버른 그레이트오션로드 캠핑장 parks victoria 윌슨스 프로몬토리">
+    <article class="card guide-card" data-region="NT(울룰루)" data-state="NT(울룰루)" data-city="NT(울룰루)" data-cat="national" data-search="호주 울룰루(ayers rock) 캠핑장·킹스캐년·카카두 국립공원 가이드 nt · 울룰루·앨리스스프링스 nt(울룰루) parksaustralia.gov.au/uluru / ayersrockresort.com.au 울룰루 주변은 숙박 시설이 사실상 ayers rock resort 한 곳에 집중되어 있어, 자사몰 캠프그라운드 예약과 국립공원 패스 준비가 핵심입니다. 울룰루 캠핑카 에어즈락 캠프그라운드 킹스캐년 카카두">
       <div>
-        <div class="badge-row">
-          <span class="badge">VIC · 멜버른·그레이트오션로드</span>
-          <span class="badge warn">자사몰 전용</span>
-        </div>
-        <h3><a href="guides/vic-parks.html" style="color:inherit;text-decoration:none;">VIC 국립공원(그레이트 오션 로드)</a></h3>
-        <p>멜버른 그레이트 오션 로드(아폴로베이·포트캠벨)와 윌슨스 프로몬토리 국립공원 캠핑장은 Parks Victoria 자사몰과 로컬 카라반 파크로 나뉘어 있습니다.</p>
-      </div>
-      <div class="mini-meta">
-        <div><strong>예약처:</strong> parks.vic.gov.au</div>
-        <div><strong>오픈:</strong> 일반 6~12개월 전 / 윌슨스 성수기 추첨제</div>
-      </div>
-      <div class="btn-row">
-        <a href="guides/vic-parks.html" class="btn-primary">노하우 보기</a>
-        <a href="#request" class="btn-secondary" onclick="prefillRequest('VIC 국립공원(그레이트 오션 로드)')">문의하기</a>
-      </div>
-    </article>
-    <article class="card guide-card" data-state="QLD(케언즈·골드코스트)" data-cat="national" data-search="퀸즐랜드(qld) 국립공원 캠핑 &amp; 카가리(프레이저 아일랜드) 4wd 퍼밋 가이드 qld(케언즈·골드코스트) qld · 케언즈·브리즈번·카가리 parks.desi.qld.gov.au 골드코스트·케언즈·휘트선데이즈 및 카가리(프레이저 아일랜드) 해변 캠핑은 qld 주정부 사이트에서 &#x27;캠핑 퍼밋&#x27;과 &#x27;차량 퍼밋&#x27;을 따로 끊어야 합니다. 케언즈 골드코스트 캠핑장 퀸즐랜드 프레이저 아일랜드 카가리 퍼밋">
-      <div>
-        <div class="badge-row">
-          <span class="badge">QLD · 케언즈·브리즈번·카가리</span>
-          <span class="badge warn">퍼밋 별도 필수</span>
-        </div>
-        <h3><a href="guides/qld-parks.html" style="color:inherit;text-decoration:none;">QLD 국립공원 &amp; 프레이저(카가리) 허가</a></h3>
-        <p>골드코스트·케언즈·휘트선데이즈 및 카가리(프레이저 아일랜드) 해변 캠핑은 QLD 주정부 사이트에서 &#x27;캠핑 퍼밋&#x27;과 &#x27;차량 퍼밋&#x27;을 따로 끊어야 합니다.</p>
-      </div>
-      <div class="mini-meta">
-        <div><strong>예약처:</strong> parks.desi.qld.gov.au</div>
-        <div><strong>오픈:</strong> 최대 6개월~11개월 전 오픈</div>
-      </div>
-      <div class="btn-row">
-        <a href="guides/qld-parks.html" class="btn-primary">노하우 보기</a>
-        <a href="#request" class="btn-secondary" onclick="prefillRequest('QLD 국립공원 &amp; 프레이저(카가리) 허가')">문의하기</a>
-      </div>
-    </article>
-    <article class="card guide-card" data-state="WA(퍼스)" data-cat="national" data-search="서호주(퍼스·마가렛리버·칼바리·엑스머스) park stay wa 예약 노하우 wa(퍼스) wa · 퍼스·마가렛리버·엑스머스 exploreparks.dbca.wa.gov.au 서호주 로드트립의 핵심인 에스페란스(럭키베이), 마가렛리버, 닝갈루 리프(케이프 레인지) 캠핑장은 park stay wa 자사몰에서 180일 전 광클이 필요합니다. 서호주 퍼스 캠핑카 마가렛리버 엑스머스 럭키베이 park stay wa">
-      <div>
-        <div class="badge-row">
-          <span class="badge">WA · 퍼스·마가렛리버·엑스머스</span>
-          <span class="badge warn">180일 전 오픈</span>
-        </div>
-        <h3><a href="guides/wa-parks.html" style="color:inherit;text-decoration:none;">WA 서호주 Park Stay 예약 &amp; 루트</a></h3>
-        <p>서호주 로드트립의 핵심인 에스페란스(럭키베이), 마가렛리버, 닝갈루 리프(케이프 레인지) 캠핑장은 Park Stay WA 자사몰에서 180일 전 광클이 필요합니다.</p>
-      </div>
-      <div class="mini-meta">
-        <div><strong>예약처:</strong> exploreparks.dbca.wa.gov.au</div>
-        <div><strong>오픈:</strong> 방문일 정확히 180일 전 00:00(AWST) 오픈</div>
-      </div>
-      <div class="btn-row">
-        <a href="guides/wa-parks.html" class="btn-primary">노하우 보기</a>
-        <a href="#request" class="btn-secondary" onclick="prefillRequest('WA 서호주 Park Stay 예약 &amp; 루트')">문의하기</a>
-      </div>
-    </article>
-    <article class="card guide-card" data-state="TAS(태즈메이니아)" data-cat="national" data-search="태즈메이니아(크래들마운틴·와인글래스베이) 캠핑카·국립공원 패스 가이드 tas(태즈메이니아) tas · 크래들마운틴·프레이시넷 parks.tas.gov.au 호주 캠핑카 성지 태즈메이니아는 무료·저렴한 카운실 캠프사이트가 가장 많고, 국립공원 차량 패스(holiday pass) 1장으로 섬 전체를 돌 수 있습니다. 태즈메이니아 캠핑카 크래들마운틴 프레이시넷 베이오브파이어스">
-      <div>
-        <div class="badge-row">
-          <span class="badge">TAS · 크래들마운틴·프레이시넷</span>
-          <span class="badge ok">우회 쉬움</span>
-        </div>
-        <h3><a href="guides/tas-parks.html" style="color:inherit;text-decoration:none;">태즈메이니아 국립공원 &amp; 무료캠프</a></h3>
-        <p>호주 캠핑카 성지 태즈메이니아는 무료·저렴한 카운실 캠프사이트가 가장 많고, 국립공원 차량 패스(Holiday Pass) 1장으로 섬 전체를 돌 수 있습니다.</p>
-      </div>
-      <div class="mini-meta">
-        <div><strong>예약처:</strong> parks.tas.gov.au</div>
-        <div><strong>오픈:</strong> 국립공원 패스 상시 / 캠핑 성수기 6개월 전</div>
-      </div>
-      <div class="btn-row">
-        <a href="guides/tas-parks.html" class="btn-primary">노하우 보기</a>
-        <a href="#request" class="btn-secondary" onclick="prefillRequest('태즈메이니아 국립공원 &amp; 무료캠프')">문의하기</a>
-      </div>
-    </article>
-    <article class="card guide-card" data-state="NT(울룰루)" data-cat="national" data-search="호주 울룰루(ayers rock) 캠핑장·킹스캐년·카카두 국립공원 가이드 nt(울룰루) nt · 울룰루·앨리스스프링스 parksaustralia.gov.au/uluru / ayersrockresort.com.au 울룰루 주변은 숙박 시설이 사실상 ayers rock resort 한 곳에 집중되어 있어, 자사몰 캠프그라운드 예약과 국립공원 패스 준비가 핵심입니다. 울룰루 캠핑카 에어즈락 캠프그라운드 킹스캐년 카카두">
-      <div>
-        <div class="badge-row">
-          <span class="badge">NT · 울룰루·앨리스스프링스</span>
-          <span class="badge warn">사전 예약 필수</span>
-        </div>
-        <h3><a href="guides/nt-uluru.html" style="color:inherit;text-decoration:none;">울룰루·레드센터 캠핑 &amp; 리조트</a></h3>
+        <div class="badge-row"><span class="badge">NT · 울룰루·앨리스스프링스</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/nt-uluru.html" style="color:inherit;text-decoration:none;">울룰루·에어즈록</a></h3>
         <p>울룰루 주변은 숙박 시설이 사실상 Ayers Rock Resort 한 곳에 집중되어 있어, 자사몰 캠프그라운드 예약과 국립공원 패스 준비가 핵심입니다.</p>
       </div>
       <div class="mini-meta">
         <div><strong>예약처:</strong> parksaustralia.gov.au/uluru / ayersrockresort.com.au</div>
-        <div><strong>오픈:</strong> 성수기(5~9월) 3~6개월 전 예약</div>
+        <div><strong>포인트:</strong> 사전 예약 필수</div>
       </div>
       <div class="btn-row">
-        <a href="guides/nt-uluru.html" class="btn-primary">노하우 보기</a>
-        <a href="#request" class="btn-secondary" onclick="prefillRequest('울룰루·레드센터 캠핑 &amp; 리조트')">문의하기</a>
+        <a href="guides/nt-uluru.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
       </div>
     </article>
-        </div>
+    <article class="card guide-card" data-region="QLD(케언즈·골드코스트)" data-state="QLD(케언즈·골드코스트)" data-city="QLD(케언즈·골드코스트)" data-cat="national" data-search="퀸즐랜드(qld) 국립공원 캠핑 &amp; 카가리(프레이저 아일랜드) 4wd 퍼밋 가이드 qld · 케언즈·브리즈번·카가리 qld(케언즈·골드코스트) parks.desi.qld.gov.au 골드코스트·케언즈·휘트선데이즈 및 카가리(프레이저 아일랜드) 해변 캠핑은 qld 주정부 사이트에서 &#x27;캠핑 퍼밋&#x27;과 &#x27;차량 퍼밋&#x27;을 따로 끊어야 합니다. 케언즈 골드코스트 캠핑장 퀸즐랜드 프레이저 아일랜드 카가리 퍼밋">
+      <div>
+        <div class="badge-row"><span class="badge">QLD · 케언즈·브리즈번·카가리</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/qld-parks.html" style="color:inherit;text-decoration:none;">QLD 국립공원</a></h3>
+        <p>골드코스트·케언즈·휘트선데이즈 및 카가리(프레이저 아일랜드) 해변 캠핑은 QLD 주정부 사이트에서 &#x27;캠핑 퍼밋&#x27;과 &#x27;차량 퍼밋&#x27;을 따로 끊어야 합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> parks.desi.qld.gov.au</div>
+        <div><strong>포인트:</strong> 퍼밋 별도 필수</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/qld-parks.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="전국 공통" data-state="전국 공통" data-city="전국 공통" data-cat="campervan" data-search="호주 캠핑카 하루 $1~$5 편도 탁송(relocation) 예약 노하우 총정리 호주 전역 · 리로케이션 전국 공통 imoova / transfercar / britz·apollo 자사몰 호주 현지인들이 가장 잘 쓰는 꿀팁: 렌터카 회사가 차를 다른 도시로 옮겨야 할 때 하루 $1~$5에 내놓는 편도 탁송(relocation) 매물 잡는 법입니다. 호주 캠핑카 리로케이션 1달러 특가 imoova transfercar britz maui">
+      <div>
+        <div class="badge-row"><span class="badge">호주 전역 · 리로케이션</span><span class="badge ok">캠핑카·리로케이션</span></div>
+        <h3><a href="guides/relocation-deals.html" style="color:inherit;text-decoration:none;">$1~$5 편도 특가</a></h3>
+        <p>호주 현지인들이 가장 잘 쓰는 꿀팁: 렌터카 회사가 차를 다른 도시로 옮겨야 할 때 하루 $1~$5에 내놓는 편도 탁송(Relocation) 매물 잡는 법입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Imoova / Transfercar / Britz·Apollo 자사몰</div>
+        <div><strong>포인트:</strong> 가성비 최고</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/relocation-deals.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="TAS(태즈메이니아)" data-state="TAS(태즈메이니아)" data-city="TAS(태즈메이니아)" data-cat="national" data-search="태즈메이니아(크래들마운틴·와인글래스베이) 캠핑카·국립공원 패스 가이드 tas · 크래들마운틴·프레이시넷 tas(태즈메이니아) parks.tas.gov.au 호주 캠핑카 성지 태즈메이니아는 무료·저렴한 카운실 캠프사이트가 가장 많고, 국립공원 차량 패스(holiday pass) 1장으로 섬 전체를 돌 수 있습니다. 태즈메이니아 캠핑카 크래들마운틴 프레이시넷 베이오브파이어스">
+      <div>
+        <div class="badge-row"><span class="badge">TAS · 크래들마운틴·프레이시넷</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/tas-parks.html" style="color:inherit;text-decoration:none;">TAS 국립공원</a></h3>
+        <p>호주 캠핑카 성지 태즈메이니아는 무료·저렴한 카운실 캠프사이트가 가장 많고, 국립공원 차량 패스(Holiday Pass) 1장으로 섬 전체를 돌 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> parks.tas.gov.au</div>
+        <div><strong>포인트:</strong> 우회 쉬움</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/tas-parks.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="VIC(멜버른)" data-state="VIC(멜버른)" data-city="VIC(멜버른)" data-cat="national" data-search="빅토리아주(그레이트 오션 로드·윌슨스 프로몬토리) parks victoria 예약 가이드 vic · 멜버른·그레이트오션로드 vic(멜버른) parks.vic.gov.au 멜버른 그레이트 오션 로드(아폴로베이·포트캠벨)와 윌슨스 프로몬토리 국립공원 캠핑장은 parks victoria 자사몰과 로컬 카라반 파크로 나뉘어 있습니다. 멜버른 그레이트오션로드 캠핑장 parks victoria 윌슨스 프로몬토리">
+      <div>
+        <div class="badge-row"><span class="badge">VIC · 멜버른·그레이트오션로드</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/vic-parks.html" style="color:inherit;text-decoration:none;">VIC 그레이트오션로드</a></h3>
+        <p>멜버른 그레이트 오션 로드(아폴로베이·포트캠벨)와 윌슨스 프로몬토리 국립공원 캠핑장은 Parks Victoria 자사몰과 로컬 카라반 파크로 나뉘어 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> parks.vic.gov.au</div>
+        <div><strong>포인트:</strong> 자사몰 전용</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/vic-parks.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(퍼스)" data-state="WA(퍼스)" data-city="WA(퍼스)" data-cat="national" data-search="서호주(퍼스·마가렛리버·칼바리·엑스머스) park stay wa 예약 노하우 wa · 퍼스·마가렛리버·엑스머스 wa(퍼스) exploreparks.dbca.wa.gov.au 서호주 로드트립의 핵심인 에스페란스(럭키베이), 마가렛리버, 닝갈루 리프(케이프 레인지) 캠핑장은 park stay wa 자사몰에서 180일 전 광클이 필요합니다. 서호주 퍼스 캠핑카 마가렛리버 엑스머스 럭키베이 park stay wa">
+      <div>
+        <div class="badge-row"><span class="badge">WA · 퍼스·마가렛리버·엑스머스</span><span class="badge ok">직접 이용</span></div>
+        <h3><a href="guides/wa-parks.html" style="color:inherit;text-decoration:none;">서호주 Park Stay WA</a></h3>
+        <p>서호주 로드트립의 핵심인 에스페란스(럭키베이), 마가렛리버, 닝갈루 리프(케이프 레인지) 캠핑장은 Park Stay WA 자사몰에서 180일 전 광클이 필요합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> exploreparks.dbca.wa.gov.au</div>
+        <div><strong>포인트:</strong> 180일 전 오픈</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-parks.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(퍼스)" data-state="WA(퍼스)" data-city="WA(퍼스)" data-cat="rental" data-search="퍼스공항 dollar 렌터카 — 7일 렌트 실사용과 보험 함정 퍼스공항·렌터카 wa(퍼스) dollar car rental 호주 공식몰 퍼스공항 렌터카 카운터는 t1·t2 국제선과 t3·t4 국내선이 떨어져 있습니다. 반납 시간과 보험 면책 조건을 미리 확인하지 않으면 공항에서 30분을 잃습니다. 퍼스공항 렌터카 달러 dollar 서호주 보험">
+      <div>
+        <div class="badge-row"><span class="badge">퍼스공항·렌터카</span><span class="badge ok">직접 이용</span></div>
+        <h3><a href="guides/wa-perth-airport-dollar.html" style="color:inherit;text-decoration:none;">퍼스공항 Dollar 렌터카</a></h3>
+        <p>퍼스공항 렌터카 카운터는 T1·T2 국제선과 T3·T4 국내선이 떨어져 있습니다. 반납 시간과 보험 면책 조건을 미리 확인하지 않으면 공항에서 30분을 잃습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Dollar Car Rental 호주 공식몰</div>
+        <div><strong>포인트:</strong> 클룩 바우처 대비 공식몰 회원가가 하루 1~2만 원 저렴한 경우 있음</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-perth-airport-dollar.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(퍼스)" data-state="WA(퍼스)" data-city="WA(퍼스)" data-cat="city" data-search="퍼스 킹스파크 — 무료 전망대와 야생화 시즌 킹스파크 wa(퍼스) botanic gardens and parks authority 킹스파크는 퍼스 cbd를 내려다보는 도심 공원입니다. 9~11월 야생화 시즌에 가장 아름답고 입장은 무료입니다. 퍼스 킹스파크 식물원 무료 전망">
+      <div>
+        <div class="badge-row"><span class="badge">킹스파크</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-perth-kings-park.html" style="color:inherit;text-decoration:none;">킹스파크·식물원</a></h3>
+        <p>킹스파크는 퍼스 CBD를 내려다보는 도심 공원입니다. 9~11월 야생화 시즌에 가장 아름답고 입장은 무료입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Botanic Gardens and Parks Authority</div>
+        <div><strong>포인트:</strong> 입장 무료, 시내 도보·무료 CAT 버스</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-perth-kings-park.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(퍼스)" data-state="WA(퍼스)" data-city="WA(퍼스)" data-cat="city" data-search="퍼스 스완강 — 무료 cat 버스와 사우스퍼스 페리 스완강·사우스퍼스 wa(퍼스) transperth 퍼스는 스완강을 사이에 두고 cbd와 사우스퍼스가 나뉩니다. cat 버스는 무료이고 페리로 강을 건너는 코스가 짧습니다. 퍼스 스완강 cat 버스 사우스퍼스">
+      <div>
+        <div class="badge-row"><span class="badge">스완강·사우스퍼스</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-perth-swan-river.html" style="color:inherit;text-decoration:none;">스완강 페리·산책</a></h3>
+        <p>퍼스는 스완강을 사이에 두고 CBD와 사우스퍼스가 나뉩니다. CAT 버스는 무료이고 페리로 강을 건너는 코스가 짧습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Transperth</div>
+        <div><strong>포인트:</strong> CAT 버스 무료, 페리 2존 요금</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-perth-swan-river.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(퍼스)" data-state="WA(퍼스)" data-city="WA(퍼스)" data-cat="tour" data-search="로트네스트 익스프레스 — 노스포트 06시 출항 실사용 프리맨틀·로트네스트 페리 wa(퍼스) rottnest express 로트네스트 페리는 프리맨틀(노스포트·b shed)과 퍼스 barrack street에서 출발합니다. 노스포트 06:00 첫 배는 섬에서 가장 조용한 오전을 만들어 줍니다. 로트네스트 익스프레스 페리 노스포트 프리맨틀">
+      <div>
+        <div class="badge-row"><span class="badge">프리맨틀·로트네스트 페리</span><span class="badge ok">직접 이용</span></div>
+        <h3><a href="guides/wa-perth-rottnest-express.html" style="color:inherit;text-decoration:none;">로트네스트 익스프레스</a></h3>
+        <p>로트네스트 페리는 프리맨틀(노스포트·B Shed)과 퍼스 Barrack Street에서 출발합니다. 노스포트 06:00 첫 배는 섬에서 가장 조용한 오전을 만들어 줍니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Rottnest Express</div>
+        <div><strong>포인트:</strong> 이른 첫 배로 가면 자전거·해변을 인파 없이 쓸 수 있음</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-perth-rottnest-express.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(로트네스트)" data-state="WA(로트네스트)" data-city="WA(로트네스트)" data-cat="tour" data-search="로트네스트 아일랜드 익스플로러 — 쿼카코치 홉온홉오프 27달러 섬 순환버스 wa(로트네스트) quokka coaches (australian pinnacle tours) 로트네스트 섬은 자전거 아니면 이 순환버스가 유일한 대중교통입니다. 08:30 첫 차를 타면 주요 해변을 하루에 다 볼 수 있습니다. 로트네스트 쿼카코치 홉온홉오프 섬버스">
+      <div>
+        <div class="badge-row"><span class="badge">섬 순환버스</span><span class="badge ok">직접 이용</span></div>
+        <h3><a href="guides/wa-rottnest-quokka-hoho.html" style="color:inherit;text-decoration:none;">쿼카코치 홉온홉오프</a></h3>
+        <p>로트네스트 섬은 자전거 아니면 이 순환버스가 유일한 대중교통입니다. 08:30 첫 차를 타면 주요 해변을 하루에 다 볼 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Quokka Coaches (Australian Pinnacle Tours)</div>
+        <div><strong>포인트:</strong> 페리비 별도, 버스만 27호주달러로 섬 주요 해변 전부 커버</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-rottnest-quokka-hoho.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(퍼스)" data-state="WA(퍼스)" data-city="WA(퍼스)" data-cat="city" data-search="프리맨틀 마켓 — 주말 운영 시간과 먹거리 프리맨틀 마켓 wa(퍼스) fremantle markets 프리맨틀 마켓은 1897년부터 이어진 시장으로 금~일요일만 엽니다. 과일·치즈·수공예품이 한 건물에 모여 있습니다. 프리맨틀 마켓 주말 먹거리">
+      <div>
+        <div class="badge-row"><span class="badge">프리맨틀 마켓</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-fremantle-markets.html" style="color:inherit;text-decoration:none;">프리맨틀 마켓</a></h3>
+        <p>프리맨틀 마켓은 1897년부터 이어진 시장으로 금~일요일만 엽니다. 과일·치즈·수공예품이 한 건물에 모여 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Fremantle Markets</div>
+        <div><strong>포인트:</strong> 입장 무료, 현지 과일·치즈가 마트보다 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-fremantle-markets.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(퍼스)" data-state="WA(퍼스)" data-city="WA(퍼스)" data-cat="city" data-search="퍼스 대중교통 — smartrider 카드와 무료 cat 대중교통 wa(퍼스) transperth 퍼스는 기차·버스·페리가 transperth로 통합되어 있습니다. smartrider 카드를 쓰면 요금이 20% 할인되고 하루 상한도 적용됩니다. 퍼스 대중교통 smartrider cat 공항선">
+      <div>
+        <div class="badge-row"><span class="badge">대중교통</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-perth-transperth.html" style="color:inherit;text-decoration:none;">퍼스 SmartRider</a></h3>
+        <p>퍼스는 기차·버스·페리가 Transperth로 통합되어 있습니다. SmartRider 카드를 쓰면 요금이 20% 할인되고 하루 상한도 적용됩니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Transperth</div>
+        <div><strong>포인트:</strong> SmartRider 카드 등록 시 요금 20% 할인</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-perth-transperth.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(퍼스)" data-state="WA(퍼스)" data-city="WA(퍼스)" data-cat="rental" data-search="퍼스 cbd 주차 — 무료 구간과 앱 결제 시내 주차 wa(퍼스) city of perth parking 퍼스 시내 주차는 시간당 4~8호주달러로 비쌉니다. 주말·공휴일 무료 구역과 앱 결제를 알아두면 하루 3만 원을 아낍니다. 퍼스 주차 요금 easypark cbd">
+      <div>
+        <div class="badge-row"><span class="badge">시내 주차</span><span class="badge ok">렌터카·공항</span></div>
+        <h3><a href="guides/wa-perth-parking.html" style="color:inherit;text-decoration:none;">퍼스 CBD 주차</a></h3>
+        <p>퍼스 시내 주차는 시간당 4~8호주달러로 비쌉니다. 주말·공휴일 무료 구역과 앱 결제를 알아두면 하루 3만 원을 아낍니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> City of Perth Parking</div>
+        <div><strong>포인트:</strong> 일요일·공휴일 무료 주차 구역 활용</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-perth-parking.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(퍼스)" data-state="WA(퍼스)" data-city="WA(퍼스)" data-cat="tour" data-search="옵터스 스타디움 — 경기 관람과 스타디움 투어 옵터스 스타디움 wa(퍼스) optus stadium 옵터스 스타디움은 호주 최대급 경기장입니다. 비경기일에 스타디움 투어로 라커룸·루프탑을 볼 수 있습니다. 퍼스 옵터스 스타디움 투어 afl">
+      <div>
+        <div class="badge-row"><span class="badge">옵터스 스타디움</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-perth-optus-stadium.html" style="color:inherit;text-decoration:none;">옵터스 스타디움 투어</a></h3>
+        <p>옵터스 스타디움은 호주 최대급 경기장입니다. 비경기일에 스타디움 투어로 라커룸·루프탑을 볼 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Optus Stadium</div>
+        <div><strong>포인트:</strong> 투어 28호주달러, 경기일엔 기차 이용</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-perth-optus-stadium.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(로트네스트)" data-state="WA(로트네스트)" data-city="WA(로트네스트)" data-cat="tour" data-search="로트네스트 자전거 대여 — 전기 vs 일반, 22km 일주 섬 자전거 wa(로트네스트) rottnest island authority 자전거 대여 섬 일주는 22km이고 언덕이 많습니다. 일반 자전거는 하루 30호주달러, 전기자전거는 70호주달러 안팎입니다. 로트네스트 자전거 대여 전기자전거">
+      <div>
+        <div class="badge-row"><span class="badge">섬 자전거</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-rottnest-bike-hire.html" style="color:inherit;text-decoration:none;">로트네스트 자전거</a></h3>
+        <p>섬 일주는 22km이고 언덕이 많습니다. 일반 자전거는 하루 30호주달러, 전기자전거는 70호주달러 안팎입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Rottnest Island Authority 자전거 대여</div>
+        <div><strong>포인트:</strong> 전기자전거는 비싸지만 언덕이 많아 체력 절약</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-rottnest-bike-hire.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(로트네스트)" data-state="WA(로트네스트)" data-city="WA(로트네스트)" data-cat="city" data-search="로트네스트 핑키비치 — 스노클 장비 없이 즐기기 핑키비치·스노클 wa(로트네스트) rottnest island authority 핑키비치는 섬 남동쪽의 완만한 해변으로 스노클 입문에 좋습니다. 물이 얕고 파도가 약합니다. 로트네스트 핑키비치 스노클 해변">
+      <div>
+        <div class="badge-row"><span class="badge">핑키비치·스노클</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-rottnest-pinky-beach.html" style="color:inherit;text-decoration:none;">핑키비치 스노클</a></h3>
+        <p>핑키비치는 섬 남동쪽의 완만한 해변으로 스노클 입문에 좋습니다. 물이 얕고 파도가 약합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Rottnest Island Authority</div>
+        <div><strong>포인트:</strong> 스노클 대여 20호주달러, 해변은 무료</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-rottnest-pinky-beach.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(로트네스트)" data-state="WA(로트네스트)" data-city="WA(로트네스트)" data-cat="park" data-search="로트네스트 섬 숙박 — 새벽·일몰을 혼자 갖는 법 섬 숙박 wa(로트네스트) rottnest island authority / discovery rottnest 섬 숙박은 1박 30만 원부터로 비쌉니다. 대신 마지막 배가 떠난 뒤의 해변과 새벽 쿼카를 볼 수 있습니다. 로트네스트 섬 숙박 1박">
+      <div>
+        <div class="badge-row"><span class="badge">섬 숙박</span><span class="badge ok">홀리데이 파크·캐빈</span></div>
+        <h3><a href="guides/wa-rottnest-stay.html" style="color:inherit;text-decoration:none;">로트네스트 1박</a></h3>
+        <p>섬 숙박은 1박 30만 원부터로 비쌉니다. 대신 마지막 배가 떠난 뒤의 해변과 새벽 쿼카를 볼 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Rottnest Island Authority / Discovery Rottnest</div>
+        <div><strong>포인트:</strong> 섬 숙박은 비싸지만 데이투어 인파를 피하는 유일한 방법</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-rottnest-stay.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(로트네스트)" data-state="WA(로트네스트)" data-city="WA(로트네스트)" data-cat="city" data-search="로트네스트 쿼카 — 만지지도 먹이지도 말아야 하는 이유 섬 규칙 wa(로트네스트) rottnest island authority 쿼카는 사람을 무서워하지 않아 쉽게 다가갑니다. 하지만 먹이 제공·접촉은 벌금 대상이고, 쿼카에게는 치명적입니다. 로트네스트 쿼카 규칙 먹이 금지">
+      <div>
+        <div class="badge-row"><span class="badge">섬 규칙</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-rottnest-rules.html" style="color:inherit;text-decoration:none;">로트네스트 쿼카 규칙</a></h3>
+        <p>쿼카는 사람을 무서워하지 않아 쉽게 다가갑니다. 하지만 먹이 제공·접촉은 벌금 대상이고, 쿼카에게는 치명적입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Rottnest Island Authority</div>
+        <div><strong>포인트:</strong> 벌금 300호주달러, 셀피 거리 1m</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-rottnest-rules.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(퍼스)" data-state="WA(퍼스)" data-city="WA(퍼스)" data-cat="rental" data-search="퍼스공항에서 cbd까지 — 공항선 기차 vs 택시 퍼스공항 교통 wa(퍼스) transperth airport line 퍼스공항은 2022년 공항선이 개통해 cbd까지 기차로 20분입니다. 택시보다 10배 저렴합니다. 퍼스공항 공항선 기차 택시">
+      <div>
+        <div class="badge-row"><span class="badge">퍼스공항 교통</span><span class="badge ok">렌터카·공항</span></div>
+        <h3><a href="guides/wa-perth-airport-transfer.html" style="color:inherit;text-decoration:none;">퍼스공항 시내 이동</a></h3>
+        <p>퍼스공항은 2022년 공항선이 개통해 CBD까지 기차로 20분입니다. 택시보다 10배 저렴합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Transperth Airport Line</div>
+        <div><strong>포인트:</strong> 공항선 5호주달러, 택시 45~60호주달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-perth-airport-transfer.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(마가렛리버)" data-state="WA(마가렛리버)" data-city="WA(마가렛리버)" data-cat="city" data-search="마가렛리버 와이너리 — 시음료와 지정운전자 규칙 마가렛리버 와이너리 wa(마가렛리버) margaret river wine association 마가렛리버는 호주 3대 와인 산지입니다. 시음은 유료로 바뀌었고, 운전자는 반드시 시음하지 않아야 합니다. 마가렛리버 와이너리 시음 지정운전자">
+      <div>
+        <div class="badge-row"><span class="badge">마가렛리버 와이너리</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-margaret-river-wineries.html" style="color:inherit;text-decoration:none;">마가렛리버 와이너리</a></h3>
+        <p>마가렛리버는 호주 3대 와인 산지입니다. 시음은 유료로 바뀌었고, 운전자는 반드시 시음하지 않아야 합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Margaret River Wine Association</div>
+        <div><strong>포인트:</strong> 시음 1곳당 10~15호주달러, 3곳이면 충분</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-margaret-river-wineries.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(마가렛리버)" data-state="WA(마가렛리버)" data-city="WA(마가렛리버)" data-cat="city" data-search="던스보로 — 이글베이와 스노클 포인트 던스보로 wa(마가렛리버) city of busselton 던스보로는 마가렛리버 지역의 조용한 해변 마을입니다. 이글베이는 물이 잔잔해 가족 스노클에 좋습니다. 던스보로 이글베이 스노클 해변">
+      <div>
+        <div class="badge-row"><span class="badge">던스보로</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-dunsborough-beach.html" style="color:inherit;text-decoration:none;">던스보로 해변</a></h3>
+        <p>던스보로는 마가렛리버 지역의 조용한 해변 마을입니다. 이글베이는 물이 잔잔해 가족 스노클에 좋습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> City of Busselton</div>
+        <div><strong>포인트:</strong> 해변 무료, 주차 무료</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-dunsborough-beach.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(마가렛리버)" data-state="WA(마가렛리버)" data-city="WA(마가렛리버)" data-cat="tour" data-search="버셀턴 부두(jetty) — 1.8km 수상 기차와 해저관 버셀턴 부두 wa(마가렛리버) busselton jetty 남반구 최장 목조 부두 1.8km를 수상 기차로 달립니다. 끝에는 수심 8m 해저 관람관이 있습니다. 버셀턴 부두 수상기차 해저관">
+      <div>
+        <div class="badge-row"><span class="badge">버셀턴 부두</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-busselton-jetty.html" style="color:inherit;text-decoration:none;">버셀턴 부두 기차</a></h3>
+        <p>남반구 최장 목조 부두 1.8km를 수상 기차로 달립니다. 끝에는 수심 8m 해저 관람관이 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Busselton Jetty</div>
+        <div><strong>포인트:</strong> 기차+해저관 콤보 36호주달러, 도보는 4호주달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-busselton-jetty.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(마가렛리버)" data-state="WA(마가렛리버)" data-city="WA(마가렛리버)" data-cat="tour" data-search="마가렛리버 동굴 — 4개 동굴 중 하나만 고르기 동굴 wa(마가렛리버) margaret river caves 마가렛리버 지역에는 주얼·레이크·마무스·응기리 동굴이 있습니다. 가이드 투어와 자유 관람이 나뉩니다. 마가렛리버 동굴 주얼케이브 투어">
+      <div>
+        <div class="badge-row"><span class="badge">동굴</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-margaret-river-caves.html" style="color:inherit;text-decoration:none;">마가렛리버 동굴</a></h3>
+        <p>마가렛리버 지역에는 주얼·레이크·마무스·응기리 동굴이 있습니다. 가이드 투어와 자유 관람이 나뉩니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Margaret River Caves</div>
+        <div><strong>포인트:</strong> 동굴 1곳 22~25호주달러, 2곳 콤보 할인</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-margaret-river-caves.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(마가렛리버)" data-state="WA(마가렛리버)" data-city="WA(마가렛리버)" data-cat="tour" data-search="케이프 리웬 등대 — 인도양과 남극해가 만나는 곳 케이프 리웬 wa(마가렛리버) cape leeuwin lighthouse 호주 본토 최남서단 등대입니다. 인도양과 남극해가 만나는 지점 표지석이 있습니다. 케이프 리웬 등대 인도양 남극해">
+      <div>
+        <div class="badge-row"><span class="badge">케이프 리웬</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-cape-leeuwin.html" style="color:inherit;text-decoration:none;">케이프 리웬 등대</a></h3>
+        <p>호주 본토 최남서단 등대입니다. 인도양과 남극해가 만나는 지점 표지석이 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cape Leeuwin Lighthouse</div>
+        <div><strong>포인트:</strong> 등대 투어 20호주달러, 외부 전망 무료</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-cape-leeuwin.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(마가렛리버)" data-state="WA(마가렛리버)" data-city="WA(마가렛리버)" data-cat="city" data-search="얼링업 서핑 — 초보 강습과 파도 시간 얼링업 wa(마가렛리버) surfing wa / yallingup 얼링업은 서호주 서핑 성지입니다. 초보는 오전 파도가 잔잔한 시간에 강습을 받는 것이 좋습니다. 얼링업 서핑 강습 서호주">
+      <div>
+        <div class="badge-row"><span class="badge">얼링업</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-yallingup-surf.html" style="color:inherit;text-decoration:none;">얼링업 서핑</a></h3>
+        <p>얼링업은 서호주 서핑 성지입니다. 초보는 오전 파도가 잔잔한 시간에 강습을 받는 것이 좋습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Surfing WA / Yallingup</div>
+        <div><strong>포인트:</strong> 그룹 강습 60~80호주달러, 보드 대여 40호주달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-yallingup-surf.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(마가렛리버)" data-state="WA(마가렛리버)" data-city="WA(마가렛리버)" data-cat="park" data-search="마가렛리버 숙소 — 홀리데이 파크와 와이너리 스테이 숙소 wa(마가렛리버) summerstar / big4 / discovery 마가렛리버 숙소는 와이너리 스테이·캐빈·캠핑장으로 나뉩니다. 성수기엔 6개월 전 마감이 흔합니다. 마가렛리버 숙소 캐빈 홀리데이파크">
+      <div>
+        <div class="badge-row"><span class="badge">숙소</span><span class="badge ok">홀리데이 파크·캐빈</span></div>
+        <h3><a href="guides/wa-margaret-river-stay.html" style="color:inherit;text-decoration:none;">마가렛리버 숙소</a></h3>
+        <p>마가렛리버 숙소는 와이너리 스테이·캐빈·캠핑장으로 나뉩니다. 성수기엔 6개월 전 마감이 흔합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Summerstar / BIG4 / Discovery</div>
+        <div><strong>포인트:</strong> 캐빈은 2박 이상 예약 시 1박당 10~15% 할인</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-margaret-river-stay.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(마가렛리버)" data-state="WA(마가렛리버)" data-city="WA(마가렛리버)" data-cat="city" data-search="마가렛리버 먹거리 — 브루어리·치즈·초콜릿 코스 먹거리 wa(마가렛리버) margaret river 지역 상점 마가렛리버는 와인 외에 브루어리·치즈 공방·초콜릿 공장이 이어집니다. 가족 여행이면 이 코스가 더 인기입니다. 마가렛리버 브루어리 치즈 초콜릿">
+      <div>
+        <div class="badge-row"><span class="badge">먹거리</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-margaret-river-food.html" style="color:inherit;text-decoration:none;">마가렛리버 브루어리</a></h3>
+        <p>마가렛리버는 와인 외에 브루어리·치즈 공방·초콜릿 공장이 이어집니다. 가족 여행이면 이 코스가 더 인기입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Margaret River 지역 상점</div>
+        <div><strong>포인트:</strong> 브루어리 점심이 와이너리보다 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-margaret-river-food.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(올버니·덴마크)" data-state="WA(올버니·덴마크)" data-city="WA(올버니·덴마크)" data-cat="city" data-search="올버니 더 갭·내추럴 브리지 — 무료 절경 3곳 올버니 wa(올버니·덴마크) city of albany 올버니는 남해안 절경이 모인 도시입니다. the gap·natural bridge·blowholes가 차로 10분 거리에 있습니다. 올버니 더갭 내추럴브리지 절경">
+      <div>
+        <div class="badge-row"><span class="badge">올버니</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-albany-gap.html" style="color:inherit;text-decoration:none;">올버니 내추럴브리지</a></h3>
+        <p>올버니는 남해안 절경이 모인 도시입니다. The Gap·Natural Bridge·Blowholes가 차로 10분 거리에 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> City of Albany</div>
+        <div><strong>포인트:</strong> 입장 무료, 차로 10분 거리 3곳</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-albany-gap.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(올버니·덴마크)" data-state="WA(올버니·덴마크)" data-city="WA(올버니·덴마크)" data-cat="tour" data-search="앨버니 포경기지 박물관 — 6~10월 고래 관찰 앨버니 포경기지 wa(올버니·덴마크) discovery bay albany 옛 포경기지를 그대로 보존한 박물관입니다. 6~10월에는 해안에서 남방고래를 볼 수 있습니다. 앨버니 포경박물관 고래 관찰">
+      <div>
+        <div class="badge-row"><span class="badge">앨버니 포경기지</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-albany-whaling.html" style="color:inherit;text-decoration:none;">앨버니 포경박물관</a></h3>
+        <p>옛 포경기지를 그대로 보존한 박물관입니다. 6~10월에는 해안에서 남방고래를 볼 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Discovery Bay Albany</div>
+        <div><strong>포인트:</strong> 입장 32호주달러, 고래 시즌엔 가치 상승</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-albany-whaling.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(올버니·덴마크)" data-state="WA(올버니·덴마크)" data-city="WA(올버니·덴마크)" data-cat="city" data-search="덴마크 그린스풀 — 바위 사이 천연 수영장 덴마크 wa(올버니·덴마크) denmark visitor centre 그린스풀은 거대한 화강암 사이로 바닷물이 들어오는 천연 수영장입니다. 파도가 잔잔한 날만 입수 가능합니다. 덴마크 그린스풀 천연수영장">
+      <div>
+        <div class="badge-row"><span class="badge">덴마크</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-denmark-greens-pool.html" style="color:inherit;text-decoration:none;">그린스풀·엘리펀트록</a></h3>
+        <p>그린스풀은 거대한 화강암 사이로 바닷물이 들어오는 천연 수영장입니다. 파도가 잔잔한 날만 입수 가능합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Denmark Visitor Centre</div>
+        <div><strong>포인트:</strong> 무료, 오전 물때 방문</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-denmark-greens-pool.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(올버니·덴마크)" data-state="WA(올버니·덴마크)" data-city="WA(올버니·덴마크)" data-cat="tour" data-search="월폴 밸리 오브 자이언츠 — 나무 위 산책로 월폴·밸리오브자이언츠 wa(올버니·덴마크) valley of the giants 거대한 팅글 나무 위를 걷는 산책로입니다. 지상 40m 높이에서 숲을 내려다봅니다. 월폴 밸리오브자이언츠 트리톱워크">
+      <div>
+        <div class="badge-row"><span class="badge">월폴·밸리오브자이언츠</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-walpole-tree-top.html" style="color:inherit;text-decoration:none;">밸리오브자이언츠</a></h3>
+        <p>거대한 팅글 나무 위를 걷는 산책로입니다. 지상 40m 높이에서 숲을 내려다봅니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Valley of the Giants</div>
+        <div><strong>포인트:</strong> 트리톱워크 21호주달러, 콤보 32호주달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-walpole-tree-top.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(올버니·덴마크)" data-state="WA(올버니·덴마크)" data-city="WA(올버니·덴마크)" data-cat="tour" data-search="펨버튼 트램 — 목재 수송선로와 카리 나무 숲 펨버튼 wa(올버니·덴마크) pemberton tramway company 옛 목재 수송 철로를 달리는 트램입니다. 카리 나무 숲과 다리를 지나갑니다. 펨버튼 트램 카리숲">
+      <div>
+        <div class="badge-row"><span class="badge">펨버튼</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-pemberton-tram.html" style="color:inherit;text-decoration:none;">펨버튼 숲 트램</a></h3>
+        <p>옛 목재 수송 철로를 달리는 트램입니다. 카리 나무 숲과 다리를 지나갑니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Pemberton Tramway Company</div>
+        <div><strong>포인트:</strong> 왕복 1시간 30분, 30호주달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-pemberton-tram.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(올버니·덴마크)" data-state="WA(올버니·덴마크)" data-city="WA(올버니·덴마크)" data-cat="park" data-search="올버니 숙소 — 남해안 로드트립 중간 기착지 올버니 숙소 wa(올버니·덴마크) big4 / summerstar albany 올버니는 퍼스와 에스페란스 사이 중간 기착지로 숙박 수요가 몰립니다. 홀리데이 파크 캐빈이 실속입니다. 올버니 숙소 홀리데이파크 캐빈">
+      <div>
+        <div class="badge-row"><span class="badge">올버니 숙소</span><span class="badge ok">홀리데이 파크·캐빈</span></div>
+        <h3><a href="guides/wa-albany-stay.html" style="color:inherit;text-decoration:none;">올버니 홀리데이파크</a></h3>
+        <p>올버니는 퍼스와 에스페란스 사이 중간 기착지로 숙박 수요가 몰립니다. 홀리데이 파크 캐빈이 실속입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> BIG4 / Summerstar Albany</div>
+        <div><strong>포인트:</strong> 캐빈 2박 예약 시 세탁실 무료</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-albany-stay.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(올버니·덴마크)" data-state="WA(올버니·덴마크)" data-city="WA(올버니·덴마크)" data-cat="city" data-search="덴마크 와이너리 — 마가렛리버보다 조용한 시음 덴마크 와이너리 wa(올버니·덴마크) denmark wine region 덴마크는 남해안의 작은 와인 산지입니다. 규모는 작지만 시음실이 조용하고 가격이 합리적입니다. 덴마크 와이너리 시음 남해안">
+      <div>
+        <div class="badge-row"><span class="badge">덴마크 와이너리</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-denmark-wine.html" style="color:inherit;text-decoration:none;">덴마크 와이너리</a></h3>
+        <p>덴마크는 남해안의 작은 와인 산지입니다. 규모는 작지만 시음실이 조용하고 가격이 합리적입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Denmark Wine Region</div>
+        <div><strong>포인트:</strong> 시음 10호주달러, 마가렛리버보다 한적</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-denmark-wine.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(에스페란스)" data-state="WA(에스페란스)" data-city="WA(에스페란스)" data-cat="park" data-search="에스페란스 베이 홀리데이 파크 — 스튜디오 캐빈 실사용 에스페란스 베이 wa(에스페란스) summerstar tourist parks (esperance bay holiday park) 에스페란스 시내 중심, 162 dempster street에 있는 홀리데이 파크입니다. 스튜디오 캐빈은 2인 기준 주방·욕실이 갖춰져 있고 시내와 해변에 가깝습니다. 에스페란스 베이 홀리데이파크 summerstar 캐빈">
+      <div>
+        <div class="badge-row"><span class="badge">에스페란스 베이</span><span class="badge ok">직접 이용</span></div>
+        <h3><a href="guides/wa-esperance-bay-park.html" style="color:inherit;text-decoration:none;">에스페란스 베이 홀리데이파크</a></h3>
+        <p>에스페란스 시내 중심, 162 Dempster Street에 있는 홀리데이 파크입니다. 스튜디오 캐빈은 2인 기준 주방·욕실이 갖춰져 있고 시내와 해변에 가깝습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Summerstar Tourist Parks (Esperance Bay Holiday Park)</div>
+        <div><strong>포인트:</strong> 스튜디오 캐빈 1박 170호주달러대(2인, 시즌별 변동) — 에스페란스 시내 도보권</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-esperance-bay-park.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(에스페란스)" data-state="WA(에스페란스)" data-city="WA(에스페란스)" data-cat="national" data-search="럭키베이 — 캥거루 해변 캠핑 예약 180일 전쟁 럭키베이 wa(에스페란스) park stay wa (cape le grand national park) 럭키베이는 백사장에 캥거루가 있는 것으로 유명한 캠핑장입니다. 자리는 park stay wa에서 방문일 180일 전에 열립니다. 럭키베이 캠핑 예약 캥거루 해변">
+      <div>
+        <div class="badge-row"><span class="badge">럭키베이</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/wa-esperance-lucky-bay.html" style="color:inherit;text-decoration:none;">럭키베이 캠핑</a></h3>
+        <p>럭키베이는 백사장에 캥거루가 있는 것으로 유명한 캠핑장입니다. 자리는 Park Stay WA에서 방문일 180일 전에 열립니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Park Stay WA (Cape Le Grand National Park)</div>
+        <div><strong>포인트:</strong> 1박 15호주달러, 180일 전 오픈</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-esperance-lucky-bay.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(에스페란스)" data-state="WA(에스페란스)" data-city="WA(에스페란스)" data-cat="national" data-search="케이프 르 그랑 — 르 그랑 해변과 프렌치맨 피크 케이프 르 그랑 wa(에스페란스) cape le grand national park 케이프 르 그랑 국립공원은 에스페란스 최고의 해변들을 품고 있습니다. 르 그랑 해변은 흰 모래와 바위가 절경입니다. 케이프 르 그랑 르그랑해변 프렌치맨피크">
+      <div>
+        <div class="badge-row"><span class="badge">케이프 르 그랑</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/wa-esperance-le-grand.html" style="color:inherit;text-decoration:none;">케이프 르 그랑 해변</a></h3>
+        <p>케이프 르 그랑 국립공원은 에스페란스 최고의 해변들을 품고 있습니다. 르 그랑 해변은 흰 모래와 바위가 절경입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cape Le Grand National Park</div>
+        <div><strong>포인트:</strong> 차량 입장 17호주달러, 당일 여러 해변</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-esperance-le-grand.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(에스페란스)" data-state="WA(에스페란스)" data-city="WA(에스페란스)" data-cat="city" data-search="에스페란스 핑크레이크 — 물색이 진한 시기와 전망 핑크레이크 wa(에스페란스) lake hillier / pink lake esperance 에스페란스 근처에는 분홍빛 호수가 여러 곳 있습니다. 물색은 염도와 조류에 따라 계절마다 다릅니다. 에스페란스 핑크레이크 그레이트오션드라이브">
+      <div>
+        <div class="badge-row"><span class="badge">핑크레이크</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-esperance-pink-lake.html" style="color:inherit;text-decoration:none;">핑크레이크·그레이트오션드라이브</a></h3>
+        <p>에스페란스 근처에는 분홍빛 호수가 여러 곳 있습니다. 물색은 염도와 조류에 따라 계절마다 다릅니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Lake Hillier / Pink Lake Esperance</div>
+        <div><strong>포인트:</strong> 무료, 전망대에서 촬영</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-esperance-pink-lake.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(에스페란스)" data-state="WA(에스페란스)" data-city="WA(에스페란스)" data-cat="park" data-search="레이븐스소프 그린헤이븐 관광파크 — 이메일 직예약 실사용 레이븐스소프 wa(에스페란스) green haven tourist park 퍼스와 에스페란스 사이 레이븐스소프의 관광파크입니다. 공식 홈페이지 문의 폼으로 예약하면 중개 수수료가 없고 답장이 빠릅니다. 레이븐스소프 그린헤이븐 관광파크 예약">
+      <div>
+        <div class="badge-row"><span class="badge">레이븐스소프</span><span class="badge ok">직접 이용</span></div>
+        <h3><a href="guides/wa-ravensthorpe-greenhaven.html" style="color:inherit;text-decoration:none;">그린헤이븐 관광파크</a></h3>
+        <p>퍼스와 에스페란스 사이 레이븐스소프의 관광파크입니다. 공식 홈페이지 문의 폼으로 예약하면 중개 수수료가 없고 답장이 빠릅니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Green Haven Tourist Park</div>
+        <div><strong>포인트:</strong> 인스위트룸 1박 150호주달러대(2인), 중개 수수료 없음</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-ravensthorpe-greenhaven.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(에스페란스)" data-state="WA(에스페란스)" data-city="WA(에스페란스)" data-cat="city" data-search="에스페란스 주유·장보기 — 다음 도시까지 400km 대비 에스퍼란스 생활 wa(에스페란스) fuelwatch wa 에스페란스에서 퍼스까지 700km, 노스만 방면은 400km 무인 구간입니다. 출발 전 주유와 식수를 반드시 채우세요. 에스페란스 주유 장보기 아웃백">
+      <div>
+        <div class="badge-row"><span class="badge">에스퍼란스 생활</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-esperance-fuel-food.html" style="color:inherit;text-decoration:none;">에스페란스 주유·장보기</a></h3>
+        <p>에스페란스에서 퍼스까지 700km, 노스만 방면은 400km 무인 구간입니다. 출발 전 주유와 식수를 반드시 채우세요.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> FuelWatch WA</div>
+        <div><strong>포인트:</strong> 연료는 도시 밖보다 시내가 10~20센트 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-esperance-fuel-food.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(칼바리·제럴턴)" data-state="WA(칼바리·제럴턴)" data-city="WA(칼바리·제럴턴)" data-cat="city" data-search="칼바리 스카이워크 — 협곡 위 100m 전망대 무료 코스 칼바리 스카이워크 wa(칼바리·제럴턴) kalbarri skywalk (parks and wildlife wa) 칼바리 협곡 위로 뻗은 전망대 두 개가 있습니다. 입장은 무료이고 일몰 시간대가 가장 아름답습니다. 칼바리 스카이워크 협곡 무료">
+      <div>
+        <div class="badge-row"><span class="badge">칼바리 스카이워크</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-kalbarri-skywalk.html" style="color:inherit;text-decoration:none;">칼바리 스카이워크</a></h3>
+        <p>칼바리 협곡 위로 뻗은 전망대 두 개가 있습니다. 입장은 무료이고 일몰 시간대가 가장 아름답습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Kalbarri Skywalk (Parks and Wildlife WA)</div>
+        <div><strong>포인트:</strong> 스카이워크 무료, 국립공원 차량 입장료만</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-kalbarri-skywalk.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(칼바리·제럴턴)" data-state="WA(칼바리·제럴턴)" data-city="WA(칼바리·제럴턴)" data-cat="city" data-search="칼바리 네이처스 윈도우 — 절벽 바위 창과 해안 절경 칼바리 해안 wa(칼바리·제럴턴) kalbarri national park 파도가 바위를 뚫어 만든 자연 창입니다. 칼바리 해안 절벽 구간의 대표 포토스팟입니다. 칼바리 네이처스윈도우 해안절벽">
+      <div>
+        <div class="badge-row"><span class="badge">칼바리 해안</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-kalbarri-natures-window.html" style="color:inherit;text-decoration:none;">네이처스윈도우</a></h3>
+        <p>파도가 바위를 뚫어 만든 자연 창입니다. 칼바리 해안 절벽 구간의 대표 포토스팟입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Kalbarri National Park</div>
+        <div><strong>포인트:</strong> 무료, 차로 접근</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-kalbarri-natures-window.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(칼바리·제럴턴)" data-state="WA(칼바리·제럴턴)" data-city="WA(칼바리·제럴턴)" data-cat="tour" data-search="아브롤호스 제도 — 경비행기+보트 당일 투어 제럴턴·아브롤호스 wa(칼바리·제럴턴) abrolhos islands tours 제럴턴 앞바다의 산호 제도입니다. 경비행기로 이동해 스노클·낚시를 하는 당일 투어가 있습니다. 제럴턴 아브롤호스 투어 경비행기">
+      <div>
+        <div class="badge-row"><span class="badge">제럴턴·아브롤호스</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-geraldton-abrolhos.html" style="color:inherit;text-decoration:none;">아브롤호스 제도 투어</a></h3>
+        <p>제럴턴 앞바다의 산호 제도입니다. 경비행기로 이동해 스노클·낚시를 하는 당일 투어가 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Abrolhos Islands Tours</div>
+        <div><strong>포인트:</strong> 당일 투어 400호주달러 이상, 시즌 한정</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-geraldton-abrolhos.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(칼바리·제럴턴)" data-state="WA(칼바리·제럴턴)" data-city="WA(칼바리·제럴턴)" data-cat="city" data-search="주리엔베이 — 퍼스에서 2시간, 형제바다 스노클 주리엔베이 wa(칼바리·제럴턴) jurien bay tourist park 주리엔베이는 퍼스 북쪽 220km의 작은 해변 마을입니다. 바다사자 투어와 스노클로 유명합니다. 주리엔베이 바다사자 스노클">
+      <div>
+        <div class="badge-row"><span class="badge">주리엔베이</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-jurien-bay.html" style="color:inherit;text-decoration:none;">주리엔베이 해변</a></h3>
+        <p>주리엔베이는 퍼스 북쪽 220km의 작은 해변 마을입니다. 바다사자 투어와 스노클로 유명합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Jurien Bay Tourist Park</div>
+        <div><strong>포인트:</strong> 해변 무료, 투어는 100호주달러 내외</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-jurien-bay.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(칼바리·제럴턴)" data-state="WA(칼바리·제럴턴)" data-city="WA(칼바리·제럴턴)" data-cat="tour" data-search="제럴턴 — hmas 시드니 기념관과 해안 전망 제럴턴 시내 wa(칼바리·제럴턴) hmas sydney ii memorial 제럴턴은 서호주 중서부의 거점 도시입니다. hmas 시드니 기념관에서 인도양 일몰을 볼 수 있습니다. 제럴턴 hmas 시드니 기념관 일몰">
+      <div>
+        <div class="badge-row"><span class="badge">제럴턴 시내</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-geraldton-hmas.html" style="color:inherit;text-decoration:none;">제럴턴 HMAS 기념관</a></h3>
+        <p>제럴턴은 서호주 중서부의 거점 도시입니다. HMAS 시드니 기념관에서 인도양 일몰을 볼 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> HMAS Sydney II Memorial</div>
+        <div><strong>포인트:</strong> 무료, 일몰 시간대 최고</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-geraldton-hmas.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(샤크베이·카나번)" data-state="WA(샤크베이·카나번)" data-city="WA(샤크베이·카나번)" data-cat="tour" data-search="몽키미아 돌고래 먹이주기 — 시간대와 입장 몽키미아 wa(샤크베이·카나번) monkey mia dolphin resort / parks and wildlife 몽키미아는 야생 돌고래가 해변까지 오는 곳입니다. 먹이주기는 하루 1~2회, 공식 진행 요원이 통제합니다. 몽키미아 돌고래 먹이주기 샤크베이">
+      <div>
+        <div class="badge-row"><span class="badge">몽키미아</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-monkey-mia.html" style="color:inherit;text-decoration:none;">몽키미아 돌고래</a></h3>
+        <p>몽키미아는 야생 돌고래가 해변까지 오는 곳입니다. 먹이주기는 하루 1~2회, 공식 진행 요원이 통제합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Monkey Mia Dolphin Resort / Parks and Wildlife</div>
+        <div><strong>포인트:</strong> 리조트 숙박 시 먹이주기 우선 입장</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-monkey-mia.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(샤크베이·카나번)" data-state="WA(샤크베이·카나번)" data-city="WA(샤크베이·카나번)" data-cat="national" data-search="샤크베이 — 세계유산 스트로마톨라이트와 이글 블러프 샤크베이 wa(샤크베이·카나번) shark bay world heritage 샤크베이는 지구에서 가장 오래된 생명체 스트로마톨라이트가 사는 세계유산 지역입니다. 샤크베이 스트로마톨라이트 셸비치">
+      <div>
+        <div class="badge-row"><span class="badge">샤크베이</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/wa-shark-bay-ocean-park.html" style="color:inherit;text-decoration:none;">샤크베이 세계유산</a></h3>
+        <p>샤크베이는 지구에서 가장 오래된 생명체 스트로마톨라이트가 사는 세계유산 지역입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Shark Bay World Heritage</div>
+        <div><strong>포인트:</strong> 이글 블러프 무료, 국립공원 패스 활용</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-shark-bay-ocean-park.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(샤크베이·카나번)" data-state="WA(샤크베이·카나번)" data-city="WA(샤크베이·카나번)" data-cat="tour" data-search="카나번 — 우주추적국 박물관과 바나나 농장 카나번 wa(샤크베이·카나번) carnarvon space and technology museum 카나번은 아폴로 시대 우주 추적 기지가 있던 도시입니다. 박물관에서 당시 장비와 통신 체험을 할 수 있습니다. 카나번 우주박물관 바나나 농장">
+      <div>
+        <div class="badge-row"><span class="badge">카나번</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-carnarvon-space.html" style="color:inherit;text-decoration:none;">카나번 우주박물관</a></h3>
+        <p>카나번은 아폴로 시대 우주 추적 기지가 있던 도시입니다. 박물관에서 당시 장비와 통신 체험을 할 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Carnarvon Space and Technology Museum</div>
+        <div><strong>포인트:</strong> 입장 12호주달러, 1시간 코스</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-carnarvon-space.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(샤크베이·카나번)" data-state="WA(샤크베이·카나번)" data-city="WA(샤크베이·카나번)" data-cat="tour" data-search="코랄베이 — 해변에서 바로 닿는 닝갈루 리프 코랄베이 wa(샤크베이·카나번) coral bay visitor centre 코랄베이는 해변에서 수영만 해도 산호와 물고기를 볼 수 있는 곳입니다. 닝갈루 리프의 남쪽 입구입니다. 코랄베이 스노클 닝갈루">
+      <div>
+        <div class="badge-row"><span class="badge">코랄베이</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-coral-bay-ningaloo.html" style="color:inherit;text-decoration:none;">코랄베이 스노클</a></h3>
+        <p>코랄베이는 해변에서 수영만 해도 산호와 물고기를 볼 수 있는 곳입니다. 닝갈루 리프의 남쪽 입구입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Coral Bay Visitor Centre</div>
+        <div><strong>포인트:</strong> 해변 스노클 무료, 보트 투어 120호주달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-coral-bay-ningaloo.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(엑스머스·닝갈루)" data-state="WA(엑스머스·닝갈루)" data-city="WA(엑스머스·닝갈루)" data-cat="national" data-search="닝갈루 리프 — 해변별 입장료와 오이스터 스택 닝갈루 리프 wa(엑스머스·닝갈루) ningaloo marine park (parks and wildlife) 닝갈루는 호주 최대 산호초입니다. 엑스머스 북쪽 해변마다 입구가 있고 차량 입장권으로 모두 이용합니다. 닝갈루 리프 엑스머스 스노클 입장료">
+      <div>
+        <div class="badge-row"><span class="badge">닝갈루 리프</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/wa-exmouth-ningaloo.html" style="color:inherit;text-decoration:none;">닝갈루 리프 입장</a></h3>
+        <p>닝갈루는 호주 최대 산호초입니다. 엑스머스 북쪽 해변마다 입구가 있고 차량 입장권으로 모두 이용합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Ningaloo Marine Park (Parks and Wildlife)</div>
+        <div><strong>포인트:</strong> 차량 입장권 17호주달러로 여러 해변 이용</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-exmouth-ningaloo.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(엑스머스·닝갈루)" data-state="WA(엑스머스·닝갈루)" data-city="WA(엑스머스·닝갈루)" data-cat="tour" data-search="닝갈루 고래상어 투어 — 3~7월 시즌과 예약 고래상어 투어 wa(엑스머스·닝갈루) ningaloo whale shark tours 닝갈루는 고래상어를 만날 확률이 세계에서 가장 높은 곳입니다. 3~7월 시즌에 보트 투어가 운영됩니다. 닝갈루 고래상어 투어 엑스머스">
+      <div>
+        <div class="badge-row"><span class="badge">고래상어 투어</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-exmouth-whale-shark.html" style="color:inherit;text-decoration:none;">고래상어 스노클</a></h3>
+        <p>닝갈루는 고래상어를 만날 확률이 세계에서 가장 높은 곳입니다. 3~7월 시즌에 보트 투어가 운영됩니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Ningaloo Whale Shark Tours</div>
+        <div><strong>포인트:</strong> 비행기 관광+스노클 콤보는 400호주달러 이상</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-exmouth-whale-shark.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(엑스머스·닝갈루)" data-state="WA(엑스머스·닝갈루)" data-city="WA(엑스머스·닝갈루)" data-cat="national" data-search="케이프 레인지 국립공원 — 야디 크리크 협곡 케이프 레인지 wa(엑스머스·닝갈루) cape range national park 케이프 레인지는 닝갈루 리프와 맞닿은 협곡 국립공원입니다. 붉은 절벽과 에메랄드 바다가 대비됩니다. 케이프 레인지 야디크리크 협곡">
+      <div>
+        <div class="badge-row"><span class="badge">케이프 레인지</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/wa-cape-range.html" style="color:inherit;text-decoration:none;">케이프 레인지 협곡</a></h3>
+        <p>케이프 레인지는 닝갈루 리프와 맞닿은 협곡 국립공원입니다. 붉은 절벽과 에메랄드 바다가 대비됩니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cape Range National Park</div>
+        <div><strong>포인트:</strong> 차량 입장 17호주달러, 해변 무료 이용</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-cape-range.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(엑스머스·닝갈루)" data-state="WA(엑스머스·닝갈루)" data-city="WA(엑스머스·닝갈루)" data-cat="park" data-search="엑스머스 숙소 — 고래상어 시즌 6개월 전 예약 엑스머스 숙소 wa(엑스머스·닝갈루) rac exmouth cape holiday park / ningaloo lighthouse 엑스머스는 고래상어 시즌(3~7월)에 숙소가 완전히 매진됩니다. 캐빈·캠프장 모두 일찍 예약해야 합니다. 엑스머스 숙소 캐빈 고래상어 시즌">
+      <div>
+        <div class="badge-row"><span class="badge">엑스머스 숙소</span><span class="badge ok">홀리데이 파크·캐빈</span></div>
+        <h3><a href="guides/wa-exmouth-stay.html" style="color:inherit;text-decoration:none;">엑스머스 숙소</a></h3>
+        <p>엑스머스는 고래상어 시즌(3~7월)에 숙소가 완전히 매진됩니다. 캐빈·캠프장 모두 일찍 예약해야 합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> RAC Exmouth Cape Holiday Park / Ningaloo Lighthouse</div>
+        <div><strong>포인트:</strong> 캐빈은 시즌 6개월 전 마감, 캠프장은 3개월 전</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-exmouth-stay.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(카리지니)" data-state="WA(카리지니)" data-city="WA(카리지니)" data-cat="national" data-search="카리지니 — 협곡 4곳과 수영 지점 카리지니 협곡 wa(카리지니) karijini national park 카리지니는 25억 년 된 암석이 깎여 만들어진 협곡 국립공원입니다. 협곡마다 수영 지점이 있습니다. 카리지니 협곡 국립공원 수영">
+      <div>
+        <div class="badge-row"><span class="badge">카리지니 협곡</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/wa-karijini-gorges.html" style="color:inherit;text-decoration:none;">카리지니 협곡</a></h3>
+        <p>카리지니는 25억 년 된 암석이 깎여 만들어진 협곡 국립공원입니다. 협곡마다 수영 지점이 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Karijini National Park</div>
+        <div><strong>포인트:</strong> 차량 입장 17호주달러, 2박 권장</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-karijini-gorges.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(카리지니)" data-state="WA(카리지니)" data-city="WA(카리지니)" data-cat="national" data-search="카리지니 캠프장 — 사바나 캠프와 예약 카리지니 캠핑 wa(카리지니) karijini eco retreat / dales campground 카리지니 숙박은 국립공원 캠프장과 에코 리트리트로 나뉩니다. 캠프장은 저렴하지만 시설이 기본입니다. 카리지니 캠프장 dales 예약">
+      <div>
+        <div class="badge-row"><span class="badge">카리지니 캠핑</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/wa-karijini-camp.html" style="color:inherit;text-decoration:none;">카리지니 캠프장</a></h3>
+        <p>카리지니 숙박은 국립공원 캠프장과 에코 리트리트로 나뉩니다. 캠프장은 저렴하지만 시설이 기본입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Karijini Eco Retreat / Dales Campground</div>
+        <div><strong>포인트:</strong> Dales 캠프장 1박 11호주달러, 에코리트리트는 200호주달러 이상</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-karijini-camp.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(카리지니)" data-state="WA(카리지니)" data-city="WA(카리지니)" data-cat="tour" data-search="필바라 광산 투어 — 토머스 프라이스 채굴 현장 필바라 wa(카리지니) rio tinto pilbara mine tours 필바라는 호주 철광석 산업의 중심입니다. 토머스 프라이스에서 광산 투어가 운영됩니다. 필바라 광산 투어 토머스프라이스">
+      <div>
+        <div class="badge-row"><span class="badge">필바라</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-pilbara-tom-price.html" style="color:inherit;text-decoration:none;">필바라 광산 투어</a></h3>
+        <p>필바라는 호주 철광석 산업의 중심입니다. 토머스 프라이스에서 광산 투어가 운영됩니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Rio Tinto Pilbara Mine Tours</div>
+        <div><strong>포인트:</strong> 투어 50호주달러 내외, 사전 예약</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-pilbara-tom-price.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(브룸)" data-state="WA(브룸)" data-city="WA(브룸)" data-cat="city" data-search="브룸 케이블 비치 — 낙타 투어와 일몰 케이블비치 wa(브룸) cable beach 브룸 케이블 비치는 22km 백사장으로 유명합니다. 일몰 낙타 투어가 대표 체험입니다. 브룸 케이블비치 낙타 일몰">
+      <div>
+        <div class="badge-row"><span class="badge">케이블비치</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-broome-cable-beach.html" style="color:inherit;text-decoration:none;">브룸 케이블비치</a></h3>
+        <p>브룸 케이블 비치는 22km 백사장으로 유명합니다. 일몰 낙타 투어가 대표 체험입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cable Beach</div>
+        <div><strong>포인트:</strong> 낙타 투어 30~70호주달러, 해변 무료</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-broome-cable-beach.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(브룸)" data-state="WA(브룸)" data-city="WA(브룸)" data-cat="park" data-search="브룸 summerstar — 진주 산지의 홀리데이 파크 브룸 숙소 wa(브룸) summerstar broome vacation village 브룸의 대표 홀리데이 파크입니다. 건기 시즌엔 캐빈·캠프장 모두 몇 달 전 마감됩니다. 브룸 숙소 summerstar 캐빈">
+      <div>
+        <div class="badge-row"><span class="badge">브룸 숙소</span><span class="badge ok">홀리데이 파크·캐빈</span></div>
+        <h3><a href="guides/wa-broome-summerstar.html" style="color:inherit;text-decoration:none;">브룸 Summerstar</a></h3>
+        <p>브룸의 대표 홀리데이 파크입니다. 건기 시즌엔 캐빈·캠프장 모두 몇 달 전 마감됩니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Summerstar Broome Vacation Village</div>
+        <div><strong>포인트:</strong> 건기(5~9월) 6개월 전 예약, 우기는 절반 가격</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-broome-summerstar.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(브룸)" data-state="WA(브룸)" data-city="WA(브룸)" data-cat="tour" data-search="호리즌탈 폴스 — 수평 폭포와 경비행기 투어 호리즌탈 폴스 wa(브룸) horizontal falls adventures 호리즌탈 폴스는 조수 차이로 물이 수평으로 쏟아지는 곳입니다. 경비행기와 보트를 조합해야 볼 수 있습니다. 브룸 호리즌탈폴스 경비행기 투어">
+      <div>
+        <div class="badge-row"><span class="badge">호리즌탈 폴스</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-broome-horizontal-falls.html" style="color:inherit;text-decoration:none;">호리즌탈 폴스</a></h3>
+        <p>호리즌탈 폴스는 조수 차이로 물이 수평으로 쏟아지는 곳입니다. 경비행기와 보트를 조합해야 볼 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Horizontal Falls Adventures</div>
+        <div><strong>포인트:</strong> 경비행기+보트 투어 700호주달러 이상, 조수 시간대 중요</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-broome-horizontal-falls.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(브룸)" data-state="WA(브룸)" data-city="WA(브룸)" data-cat="tour" data-search="윌리 크릭 진주 농장 — 진주 양식 투어 진주 농장 wa(브룸) willie creek pearls 브룸은 세계적 진주 산지입니다. 윌리 크릭 농장 투어에서 양식 과정과 진주 채취를 볼 수 있습니다. 브룸 윌리크릭 진주 농장 투어">
+      <div>
+        <div class="badge-row"><span class="badge">진주 농장</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/wa-broome-pearls.html" style="color:inherit;text-decoration:none;">윌리 크릭 진주농장</a></h3>
+        <p>브룸은 세계적 진주 산지입니다. 윌리 크릭 농장 투어에서 양식 과정과 진주 채취를 볼 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Willie Creek Pearls</div>
+        <div><strong>포인트:</strong> 투어 35호주달러, 구매는 시내 쇼룸과 비교</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-broome-pearls.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(퍼스 남부)" data-state="WA(퍼스 남부)" data-city="WA(퍼스 남부)" data-cat="city" data-search="웨이브록 — 파도 모양 바위와 히든 밸리 웨이브록 wa(퍼스 남부) wave rock 높이 15m의 파도 모양 화강암입니다. 원주민 문화 유적 히든 밸리와 함께 보는 코스입니다. 웨이브록 하이든 파도바위">
+      <div>
+        <div class="badge-row"><span class="badge">웨이브록</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-wave-rock.html" style="color:inherit;text-decoration:none;">웨이브록</a></h3>
+        <p>높이 15m의 파도 모양 화강암입니다. 원주민 문화 유적 히든 밸리와 함께 보는 코스입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Wave Rock</div>
+        <div><strong>포인트:</strong> 입장 15호주달러, 퍼스에서 3시간 30분</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-wave-rock.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(퍼스 남부)" data-state="WA(퍼스 남부)" data-city="WA(퍼스 남부)" data-cat="national" data-search="피너클스 — 석회암 기둥 사막과 별 관측 피너클스 wa(퍼스 남부) nambung national park 모래사막에 수천 개의 석회암 기둥이 솟은 곳입니다. 낮보다 일몰과 별 관측이 압도적입니다. 피너클스 남붕국립공원 일몰 별">
+      <div>
+        <div class="badge-row"><span class="badge">피너클스</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/wa-pinnacles.html" style="color:inherit;text-decoration:none;">피너클스 사막</a></h3>
+        <p>모래사막에 수천 개의 석회암 기둥이 솟은 곳입니다. 낮보다 일몰과 별 관측이 압도적입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Nambung National Park</div>
+        <div><strong>포인트:</strong> 차량 입장 17호주달러, 일몰·별 관측 최고</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-pinnacles.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="WA(퍼스 남부)" data-state="WA(퍼스 남부)" data-city="WA(퍼스 남부)" data-cat="city" data-search="스완밸리 — 퍼스에서 30분, 반나절 와이너리 스완밸리 wa(퍼스 남부) swan valley visitor centre 퍼스 근교 와인·맥주·초콜릿 산지입니다. 차 없이 투어로도 반나절에 돌 수 있습니다. 스완밸리 와이너리 퍼스 근교">
+      <div>
+        <div class="badge-row"><span class="badge">스완밸리</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/wa-swan-valley.html" style="color:inherit;text-decoration:none;">스완밸리 와이너리</a></h3>
+        <p>퍼스 근교 와인·맥주·초콜릿 산지입니다. 차 없이 투어로도 반나절에 돌 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Swan Valley Visitor Centre</div>
+        <div><strong>포인트:</strong> 퍼스 시내에서 차로 30분, 시음 10호주달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-swan-valley.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="전국 공통" data-state="전국 공통" data-city="전국 공통" data-cat="rental" data-search="호주 아웃백 주유 — 로드하우스 가격과 연료 고르기 주유·로드하우스 전국 공통 fuelwatch (wa) / fuelcheck (nsw) 호주 아웃백은 주유소 간격이 200~400km입니다. 로드하우스는 리터당 2호주달러를 넘기도 합니다. 호주 주유 로드하우스 연료 가격">
+      <div>
+        <div class="badge-row"><span class="badge">주유·로드하우스</span><span class="badge ok">렌터카·공항</span></div>
+        <h3><a href="guides/au-fuel-roadhouse.html" style="color:inherit;text-decoration:none;">호주 주유·로드하우스</a></h3>
+        <p>호주 아웃백은 주유소 간격이 200~400km입니다. 로드하우스는 리터당 2호주달러를 넘기도 합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> FuelWatch (WA) / FuelCheck (NSW)</div>
+        <div><strong>포인트:</strong> 도시와 아웃백 기름값 차이 2배, 출발 전 만땅</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/au-fuel-roadhouse.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="전국 공통" data-state="전국 공통" data-city="전국 공통" data-cat="rental" data-search="호주 렌터카 보험 — 자기부담금 0원 만드는 조합 렌터카 보험 전국 공통 렌터카 브랜드 공식몰 / 외부 면책보험 호주 렌터카 기본 보험은 자기부담금이 3,000~5,500호주달러입니다. 카운터에서 파는 면책 축소는 비싸고, 외부 보험이 저렴합니다. 호주 렌터카 보험 면책 자기부담금">
+      <div>
+        <div class="badge-row"><span class="badge">렌터카 보험</span><span class="badge ok">렌터카·공항</span></div>
+        <h3><a href="guides/au-rental-insurance.html" style="color:inherit;text-decoration:none;">렌터카 보험·면책</a></h3>
+        <p>호주 렌터카 기본 보험은 자기부담금이 3,000~5,500호주달러입니다. 카운터에서 파는 면책 축소는 비싸고, 외부 보험이 저렴합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> 렌터카 브랜드 공식몰 / 외부 면책보험</div>
+        <div><strong>포인트:</strong> 카운터 보험(하루 30~40호주달러) 대신 외부 보험(하루 10호주달러)</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/au-rental-insurance.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="전국 공통" data-state="전국 공통" data-city="전국 공통" data-cat="rental" data-search="호주 해변 4wd — 타이어 공기압과 주행 허가 해변 주행 전국 공통 주별 국립공원청 (beach driving permit) 호주 해변은 4wd로 달릴 수 있는 곳이 많지만 허가와 타이어 공기압 감압이 필요합니다. 호주 해변 4wd 주행 허가 타이어">
+      <div>
+        <div class="badge-row"><span class="badge">해변 주행</span><span class="badge ok">렌터카·공항</span></div>
+        <h3><a href="guides/au-4wd-beach.html" style="color:inherit;text-decoration:none;">해안 4WD 허가</a></h3>
+        <p>호주 해변은 4WD로 달릴 수 있는 곳이 많지만 허가와 타이어 공기압 감압이 필요합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> 주별 국립공원청 (beach driving permit)</div>
+        <div><strong>포인트:</strong> 해변 주행 허가 1주 10~30호주달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/au-4wd-beach.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="전국 공통" data-state="전국 공통" data-city="전국 공통" data-cat="city" data-search="호주 해변 안전 — 깃발 사이에서만 수영해야 하는 이유 물놀이 안전 전국 공통 surf life saving australia 호주 해변 사고는 대부분 안전 깃발 밖에서 발생합니다. 빨강·노랑 깃발 사이에서만 수영하세요. 호주 해변 안전 깃발 이안류 해파리">
+      <div>
+        <div class="badge-row"><span class="badge">물놀이 안전</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/au-water-safety.html" style="color:inherit;text-decoration:none;">해변 안전·해파리</a></h3>
+        <p>호주 해변 사고는 대부분 안전 깃발 밖에서 발생합니다. 빨강·노랑 깃발 사이에서만 수영하세요.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Surf Life Saving Australia</div>
+        <div><strong>포인트:</strong> 무료 안전 수칙, 사고는 대부분 깃발 밖</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/au-water-safety.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="전국 공통" data-state="전국 공통" data-city="전국 공통" data-cat="city" data-search="호주 esim — 아웃백 신호와 데이터 용량 통신 전국 공통 telstra / optus / vodafone 호주는 도시 밖에서 통신이 끊깁니다. 아웃백 로드트립이면 telstra 망을 쓰는 esim이 안전합니다. 호주 esim 텔스트라 데이터 아웃백">
+      <div>
+        <div class="badge-row"><span class="badge">통신</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/au-sim-esim.html" style="color:inherit;text-decoration:none;">호주 eSIM·통신</a></h3>
+        <p>호주는 도시 밖에서 통신이 끊깁니다. 아웃백 로드트립이면 Telstra 망을 쓰는 eSIM이 안전합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Telstra / Optus / Vodafone</div>
+        <div><strong>포인트:</strong> Telstra 계열 eSIM이 아웃백 커버리지 최고</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/au-sim-esim.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="전국 공통" data-state="전국 공통" data-city="전국 공통" data-cat="city" data-search="호주 펍 음식 — 카운터 주문과 팁 문화 펍·먹거리 전국 공통 호주 펍 일반 호주 펍은 카운터에서 주문하고 번호표를 받습니다. 팁은 선택이고 보통 주지 않습니다. 호주 펍 음식 미트파이 팁">
+      <div>
+        <div class="badge-row"><span class="badge">펍·먹거리</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/au-pub-food.html" style="color:inherit;text-decoration:none;">호주 펍·미트파이</a></h3>
+        <p>호주 펍은 카운터에서 주문하고 번호표를 받습니다. 팁은 선택이고 보통 주지 않습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> 호주 펍 일반</div>
+        <div><strong>포인트:</strong> 펍 점심 특가 15~25호주달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/au-pub-food.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="전국 공통" data-state="전국 공통" data-city="전국 공통" data-cat="city" data-search="호주 입국 검역 — 라면·한과도 신고 대상 입국 검역 전국 공통 australian border force 호주는 식품·목재·흙 반입 규정이 엄격합니다. 라면·육포·한과도 신고해야 하며, 미신고 적발 시 벌금이 큽니다. 호주 입국 검역 식품 신고 벌금">
+      <div>
+        <div class="badge-row"><span class="badge">입국 검역</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/au-border-quarantine.html" style="color:inherit;text-decoration:none;">호주 입국 검역</a></h3>
+        <p>호주는 식품·목재·흙 반입 규정이 엄격합니다. 라면·육포·한과도 신고해야 하며, 미신고 적발 시 벌금이 큽니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Australian Border Force</div>
+        <div><strong>포인트:</strong> 신고하면 대부분 통과, 미신고는 2,600호주달러 벌금</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/au-border-quarantine.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="전국 공통" data-state="전국 공통" data-city="전국 공통" data-cat="rental" data-search="호주 운전 — 회전교차로·과속 카메라·캥거루 교통 규칙 전국 공통 주별 교통청 호주는 좌측 통행, 회전교차로 우선권, 엄격한 과속 단속이 특징입니다. 캥거루 충돌도 흔합니다. 호주 운전 회전교차로 과속 캥거루">
+      <div>
+        <div class="badge-row"><span class="badge">교통 규칙</span><span class="badge ok">렌터카·공항</span></div>
+        <h3><a href="guides/au-driving-rules.html" style="color:inherit;text-decoration:none;">호주 운전 규칙</a></h3>
+        <p>호주는 좌측 통행, 회전교차로 우선권, 엄격한 과속 단속이 특징입니다. 캥거루 충돌도 흔합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> 주별 교통청</div>
+        <div><strong>포인트:</strong> 과속 벌금 200~1,000호주달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/au-driving-rules.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="전국 공통" data-state="전국 공통" data-city="전국 공통" data-cat="national" data-search="호주 캠핑장 예절 — 소음·불·화장실 규칙 캠핑 예절 전국 공통 주별 국립공원청 호주 캠핑장은 소음·불 사용·폐기물 규칙이 엄격합니다. 무료 캠프장은 특히 규정을 지켜야 유지됩니다. 호주 캠핑장 예절 소음 화덕 딩고">
+      <div>
+        <div class="badge-row"><span class="badge">캠핑 예절</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/au-camping-etiquette.html" style="color:inherit;text-decoration:none;">캠핑장 예절</a></h3>
+        <p>호주 캠핑장은 소음·불 사용·폐기물 규칙이 엄격합니다. 무료 캠프장은 특히 규정을 지켜야 유지됩니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> 주별 국립공원청</div>
+        <div><strong>포인트:</strong> 무료 캠핑장도 규칙 위반 시 벌금</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/au-camping-etiquette.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="NSW(시드니)" data-state="NSW(시드니)" data-city="NSW(시드니)" data-cat="city" data-search="시드니 오페라하우스 — 투어 예약과 하버브리지 전망 오페라하우스·하버브리지 nsw(시드니) sydney opera house 오페라하우스는 가이드 투어로 내부를 볼 수 있습니다. 하버브리지는 무료 도보로 건널 수 있습니다. 시드니 오페라하우스 투어 하버브리지">
+      <div>
+        <div class="badge-row"><span class="badge">오페라하우스·하버브리지</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/nsw-sydney-opera.html" style="color:inherit;text-decoration:none;">오페라하우스·하버브리지</a></h3>
+        <p>오페라하우스는 가이드 투어로 내부를 볼 수 있습니다. 하버브리지는 무료 도보로 건널 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Sydney Opera House</div>
+        <div><strong>포인트:</strong> 가이드 투어 45호주달러, 공연 티켓은 별도</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/nsw-sydney-opera.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="NSW(시드니)" data-state="NSW(시드니)" data-city="NSW(시드니)" data-cat="national" data-search="블루마운틴 — 3자매봉과 시닉월드 케이블카 블루마운틴 nsw(시드니) blue mountains national park 시드니에서 기차로 2시간, 유칼립투스 안개가 만드는 푸른 산입니다. 3자매봉과 케이블카가 대표적입니다. 블루마운틴 3자매봉 시닉월드">
+      <div>
+        <div class="badge-row"><span class="badge">블루마운틴</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/nsw-blue-mountains.html" style="color:inherit;text-decoration:none;">블루마운틴 3자매봉</a></h3>
+        <p>시드니에서 기차로 2시간, 유칼립투스 안개가 만드는 푸른 산입니다. 3자매봉과 케이블카가 대표적입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Blue Mountains National Park</div>
+        <div><strong>포인트:</strong> 공원 무료, 시닉월드 패스 55호주달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/nsw-blue-mountains.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="NSW(시드니)" data-state="NSW(시드니)" data-city="NSW(시드니)" data-cat="city" data-search="본다이-쿠지 해안 산책 — 6km 절벽 코스 본다이 nsw(시드니) waverley council 본다이에서 쿠지까지 절벽을 따라 걷는 6km 코스입니다. 시드니에서 가장 유명한 해안 산책로입니다. 본다이 쿠지 해안 산책 시드니">
+      <div>
+        <div class="badge-row"><span class="badge">본다이</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/nsw-bondi-coastal.html" style="color:inherit;text-decoration:none;">본다이 해안 산책</a></h3>
+        <p>본다이에서 쿠지까지 절벽을 따라 걷는 6km 코스입니다. 시드니에서 가장 유명한 해안 산책로입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Waverley Council</div>
+        <div><strong>포인트:</strong> 무료, 버스로 접근</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/nsw-bondi-coastal.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="NSW(시드니)" data-state="NSW(시드니)" data-city="NSW(시드니)" data-cat="tour" data-search="시드니 페리 — 오팔카드 대신 컨택리스 카드 페리·오팔 nsw(시드니) transport for nsw 시드니 교통은 오팔카드 또는 컨택리스 카드로 결제합니다. 페리는 맨리·와이니드 정원 코스가 인기입니다. 시드니 페리 오팔카드 컨택리스 맨리">
+      <div>
+        <div class="badge-row"><span class="badge">페리·오팔</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/nsw-sydney-ferry.html" style="color:inherit;text-decoration:none;">시드니 페리·오팔카드</a></h3>
+        <p>시드니 교통은 오팔카드 또는 컨택리스 카드로 결제합니다. 페리는 맨리·와이니드 정원 코스가 인기입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Transport for NSW</div>
+        <div><strong>포인트:</strong> 오팔카드 없이 해외 카드 태그 가능, 일요일 상한 8.9호주달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/nsw-sydney-ferry.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="NSW(시드니)" data-state="NSW(시드니)" data-city="NSW(시드니)" data-cat="city" data-search="헌터밸리 — 시드니에서 2시간, 와이너리 반나절 헌터밸리 nsw(시드니) hunter valley wine country 시드니 근교 최대 와인 산지입니다. 차 없이 투어버스로 와이너리·치즈 공방을 돌 수 있습니다. 헌터밸리 와이너리 시드니 근교">
+      <div>
+        <div class="badge-row"><span class="badge">헌터밸리</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/nsw-hunter-valley.html" style="color:inherit;text-decoration:none;">헌터밸리 와이너리</a></h3>
+        <p>시드니 근교 최대 와인 산지입니다. 차 없이 투어버스로 와이너리·치즈 공방을 돌 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Hunter Valley Wine Country</div>
+        <div><strong>포인트:</strong> 시음 10~15호주달러, 투어버스 이용</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/nsw-hunter-valley.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="NSW(시드니)" data-state="NSW(시드니)" data-city="NSW(시드니)" data-cat="national" data-search="저비스베이 — 화이트샌즈와 보더리 국립공원 저비스베이 nsw(시드니) booderee national park 저비스베이는 시드니에서 3시간, 백사장과 맑은 물로 유명합니다. 보더리 국립공원이 함께 있습니다. 저비스베이 화이트샌즈 보더리">
+      <div>
+        <div class="badge-row"><span class="badge">저비스베이</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/nsw-jervis-bay.html" style="color:inherit;text-decoration:none;">저비스베이·화이트샌즈</a></h3>
+        <p>저비스베이는 시드니에서 3시간, 백사장과 맑은 물로 유명합니다. 보더리 국립공원이 함께 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Booderee National Park</div>
+        <div><strong>포인트:</strong> 보더리 입장 13호주달러, 3일 유효</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/nsw-jervis-bay.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="VIC(멜버른)" data-state="VIC(멜버른)" data-city="VIC(멜버른)" data-cat="city" data-search="멜버른 cbd — 골목 커피와 무료 트램 구역 멜버른 cbd vic(멜버른) city of melbourne 멜버른은 골목(laneway) 카페와 스트리트 아트가 유명합니다. cbd 트램은 무료 구역이 있습니다. 멜버른 cbd 골목 커피 무료트램">
+      <div>
+        <div class="badge-row"><span class="badge">멜버른 CBD</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/vic-melbourne-cbd.html" style="color:inherit;text-decoration:none;">멜버른 골목·커피</a></h3>
+        <p>멜버른은 골목(laneway) 카페와 스트리트 아트가 유명합니다. CBD 트램은 무료 구역이 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> City of Melbourne</div>
+        <div><strong>포인트:</strong> CBD 트램 무료, 커피 4~5호주달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/vic-melbourne-cbd.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="VIC(멜버른)" data-state="VIC(멜버른)" data-city="VIC(멜버른)" data-cat="tour" data-search="그레이트오션로드 — 12사도상과 1박 동선 그레이트오션로드 vic(멜버른) visit great ocean road 멜버른에서 3시간, 해안 절벽과 12사도상이 이어지는 드라이브 코스입니다. 당일치는 왕복 6시간이라 1박을 권합니다. 그레이트오션로드 12사도상 1박">
+      <div>
+        <div class="badge-row"><span class="badge">그레이트오션로드</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/vic-great-ocean-road.html" style="color:inherit;text-decoration:none;">그레이트오션로드 1박</a></h3>
+        <p>멜버른에서 3시간, 해안 절벽과 12사도상이 이어지는 드라이브 코스입니다. 당일치는 왕복 6시간이라 1박을 권합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Visit Great Ocean Road</div>
+        <div><strong>포인트:</strong> 당일치기보다 1박이 절경 시간대 확보</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/vic-great-ocean-road.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="VIC(멜버른)" data-state="VIC(멜버른)" data-city="VIC(멜버른)" data-cat="tour" data-search="필립아일랜드 — 펭귄 퍼레이드 예약과 좌석 필립아일랜드 vic(멜버른) phillip island nature parks 해질 무렵 작은 펭귄들이 해변으로 올라오는 퍼레이드입니다. 좌석 등급과 예약 시간이 중요합니다. 필립아일랜드 펭귄퍼레이드 예약">
+      <div>
+        <div class="badge-row"><span class="badge">필립아일랜드</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/vic-phillip-island.html" style="color:inherit;text-decoration:none;">필립아일랜드 펭귄</a></h3>
+        <p>해질 무렵 작은 펭귄들이 해변으로 올라오는 퍼레이드입니다. 좌석 등급과 예약 시간이 중요합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Phillip Island Nature Parks</div>
+        <div><strong>포인트:</strong> 일반석 30호주달러, 지상석(Underground)은 80호주달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/vic-phillip-island.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="VIC(멜버른)" data-state="VIC(멜버른)" data-city="VIC(멜버른)" data-cat="national" data-search="그램피언스 — 절벽 전망과 원주민 암각화 그램피언스 vic(멜버른) grampians national park 멜버른에서 3시간, 기암 절벽과 원주민 암각화가 있는 국립공원입니다. 그램피언스 국립공원 할스갭">
+      <div>
+        <div class="badge-row"><span class="badge">그램피언스</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/vic-grampians.html" style="color:inherit;text-decoration:none;">그램피언스 국립공원</a></h3>
+        <p>멜버른에서 3시간, 기암 절벽과 원주민 암각화가 있는 국립공원입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Grampians National Park</div>
+        <div><strong>포인트:</strong> 차량 입장 무료, 2박 권장</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/vic-grampians.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="VIC(멜버른)" data-state="VIC(멜버른)" data-city="VIC(멜버른)" data-cat="city" data-search="멜버른 마이키(myki) — 카드 구매와 무료 구역 교통 vic(멜버른) ptv (public transport victoria) 멜버른 대중교통은 마이키 카드로 결제합니다. cbd 무료 트램 구역을 벗어나면 태그가 필요합니다. 멜버른 마이키 트램 무료구역">
+      <div>
+        <div class="badge-row"><span class="badge">교통</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/vic-melbourne-tram.html" style="color:inherit;text-decoration:none;">멜버른 마이키</a></h3>
+        <p>멜버른 대중교통은 마이키 카드로 결제합니다. CBD 무료 트램 구역을 벗어나면 태그가 필요합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> PTV (Public Transport Victoria)</div>
+        <div><strong>포인트:</strong> 마이키 카드 6호주달러, 2시간·일일 상한</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/vic-melbourne-tram.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="QLD(케언즈·골드코스트)" data-state="QLD(케언즈·골드코스트)" data-city="QLD(케언즈·골드코스트)" data-cat="tour" data-search="케언즈 그레이트 배리어 리프 — 외곽 리프 vs 내곽 그레이트배리어리프 qld(케언즈·골드코스트) klook / 케언즈 리프 투어사 케언즈 리프 투어는 내곽(그린섬·피츠로이)과 외곽(아진코트·노르만 리프)으로 나뉩니다. 외곽이 산호 상태가 좋습니다. 케언즈 그레이트배리어리프 투어 클룩">
+      <div>
+        <div class="badge-row"><span class="badge">그레이트배리어리프</span><span class="badge ok">직접 이용</span></div>
+        <h3><a href="guides/qld-cairns-gbr.html" style="color:inherit;text-decoration:none;">그레이트배리어리프 투어</a></h3>
+        <p>케언즈 리프 투어는 내곽(그린섬·피츠로이)과 외곽(아진코트·노르만 리프)으로 나뉩니다. 외곽이 산호 상태가 좋습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Klook / 케언즈 리프 투어사</div>
+        <div><strong>포인트:</strong> 외곽 리프(Outer Reef) 투어가 산호 상태·투명도 모두 우수</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/qld-cairns-gbr.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="QLD(케언즈·골드코스트)" data-state="QLD(케언즈·골드코스트)" data-city="QLD(케언즈·골드코스트)" data-cat="rental" data-search="케언즈 avis — 시내 지점 픽업과 쿠란다 드라이브 케언즈 렌터카 qld(케언즈·골드코스트) avis australia 케언즈는 공항과 시내 모두 렌터카 지점이 있습니다. 시내 지점에서 받으면 공항 셔틀을 기다리지 않아도 됩니다. 케언즈 렌터카 avis 시내지점">
+      <div>
+        <div class="badge-row"><span class="badge">케언즈 렌터카</span><span class="badge ok">직접 이용</span></div>
+        <h3><a href="guides/qld-cairns-avis.html" style="color:inherit;text-decoration:none;">케언즈 Avis 렌터카</a></h3>
+        <p>케언즈는 공항과 시내 모두 렌터카 지점이 있습니다. 시내 지점에서 받으면 공항 셔틀을 기다리지 않아도 됩니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Avis Australia</div>
+        <div><strong>포인트:</strong> 공항 지점보다 시내 지점이 대기 짧고 요금 동일</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/qld-cairns-avis.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="QLD(케언즈·골드코스트)" data-state="QLD(케언즈·골드코스트)" data-city="QLD(케언즈·골드코스트)" data-cat="tour" data-search="골드코스트 테마파크 — 멀티패스와 방문 순서 골드코스트 qld(케언즈·골드코스트) village roadshow theme parks 골드코스트는 영화월드·시월드·wet&#x27;n&#x27;wild가 한 회사입니다. 멀티패스로 묶으면 저렴합니다. 골드코스트 테마파크 영화월드 시월드">
+      <div>
+        <div class="badge-row"><span class="badge">골드코스트</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/qld-gold-coast-theme.html" style="color:inherit;text-decoration:none;">골드코스트 테마파크</a></h3>
+        <p>골드코스트는 영화월드·시월드·Wet&#x27;n&#x27;Wild가 한 회사입니다. 멀티패스로 묶으면 저렴합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Village Roadshow Theme Parks</div>
+        <div><strong>포인트:</strong> 3일 멀티패스가 개별 티켓보다 30% 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/qld-gold-coast-theme.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="QLD(케언즈·골드코스트)" data-state="QLD(케언즈·골드코스트)" data-city="QLD(케언즈·골드코스트)" data-cat="national" data-search="k&#x27;gari(프레이저 아일랜드) — 4wd 투어와 딩고 규칙 프레이저 아일랜드 qld(케언즈·골드코스트) k&#x27;gari (fraser island) 세계 최대 모래섬입니다. 4wd만 다닐 수 있고, 딩고 주의 규칙이 엄격합니다. 프레이저섬 k&#x27;gari 4wd 딩고">
+      <div>
+        <div class="badge-row"><span class="badge">프레이저 아일랜드</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/qld-kgari.html" style="color:inherit;text-decoration:none;">K&#x27;gari 프레이저섬</a></h3>
+        <p>세계 최대 모래섬입니다. 4WD만 다닐 수 있고, 딩고 주의 규칙이 엄격합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> K&#x27;gari (Fraser Island)</div>
+        <div><strong>포인트:</strong> 당일 투어 200호주달러 이상, 2일 투어 권장</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/qld-kgari.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="QLD(케언즈·골드코스트)" data-state="QLD(케언즈·골드코스트)" data-city="QLD(케언즈·골드코스트)" data-cat="tour" data-search="휘트선데이즈 — 화이트헤이븐 비치와 1박 항해 휘트선데이즈 qld(케언즈·골드코스트) whitsundays tourism 74개 섬으로 이루어진 휘트선데이즈는 항해·스노클 여행지입니다. 화이트헤이븐 비치는 세계 최고 백사장 중 하나입니다. 휘트선데이즈 화이트헤이븐 항해">
+      <div>
+        <div class="badge-row"><span class="badge">휘트선데이즈</span><span class="badge ok">투어·체험·페리</span></div>
+        <h3><a href="guides/qld-whitsundays.html" style="color:inherit;text-decoration:none;">휘트선데이즈 항해</a></h3>
+        <p>74개 섬으로 이루어진 휘트선데이즈는 항해·스노클 여행지입니다. 화이트헤이븐 비치는 세계 최고 백사장 중 하나입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Whitsundays Tourism</div>
+        <div><strong>포인트:</strong> 당일 비행기 투어 300호주달러, 2박 항해 600호주달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/qld-whitsundays.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="QLD(케언즈·골드코스트)" data-state="QLD(케언즈·골드코스트)" data-city="QLD(케언즈·골드코스트)" data-cat="city" data-search="브리즈번 — 사우스뱅크와 무료 페리 브리즈번 qld(케언즈·골드코스트) brisbane city council 브리즈번은 강을 따라 도심이 이어집니다. 사우스뱅크 인공 해변과 시티캣 페리가 무료입니다. 브리즈번 사우스뱅크 시티캣">
+      <div>
+        <div class="badge-row"><span class="badge">브리즈번</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/qld-brisbane-cbd.html" style="color:inherit;text-decoration:none;">브리즈번 사우스뱅크</a></h3>
+        <p>브리즈번은 강을 따라 도심이 이어집니다. 사우스뱅크 인공 해변과 시티캣 페리가 무료입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Brisbane City Council</div>
+        <div><strong>포인트:</strong> 시티캣 페리 무료 구간, 사우스뱅크 무료</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/qld-brisbane-cbd.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="TAS(태즈메이니아)" data-state="TAS(태즈메이니아)" data-city="TAS(태즈메이니아)" data-cat="national" data-search="크래들마운틴 — 셔틀 예약과 서킷 트랙 크래들마운틴 tas(태즈메이니아) parks tasmania 태즈메이니아의 상징인 산입니다. 성수기엔 셔틀버스로만 입장할 수 있습니다. 크래들마운틴 셔틀 서킷트랙">
+      <div>
+        <div class="badge-row"><span class="badge">크래들마운틴</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/tas-cradle-mountain.html" style="color:inherit;text-decoration:none;">크래들마운틴</a></h3>
+        <p>태즈메이니아의 상징인 산입니다. 성수기엔 셔틀버스로만 입장할 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Parks Tasmania</div>
+        <div><strong>포인트:</strong> 공원 패스 45호주달러(차량), 셔틀 필수</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/tas-cradle-mountain.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="TAS(태즈메이니아)" data-state="TAS(태즈메이니아)" data-city="TAS(태즈메이니아)" data-cat="national" data-search="태즈메이니아 이스트코스트 — 베이오브파이어스와 빈스 이스트코스트 tas(태즈메이니아) east coast tasmania 콜스베이·빈스·베이오브파이어스가 이어지는 해안 드라이브 코스입니다. 굴과 해산물이 유명합니다. 태즈메이니아 이스트코스트 빈스 굴">
+      <div>
+        <div class="badge-row"><span class="badge">이스트코스트</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/tas-east-coast.html" style="color:inherit;text-decoration:none;">태즈메이니아 이스트코스트</a></h3>
+        <p>콜스베이·빈스·베이오브파이어스가 이어지는 해안 드라이브 코스입니다. 굴과 해산물이 유명합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> East Coast Tasmania</div>
+        <div><strong>포인트:</strong> 캠프장 1박 15~25호주달러, 무료 캠프도 많음</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/tas-east-coast.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="TAS(태즈메이니아)" data-state="TAS(태즈메이니아)" data-city="TAS(태즈메이니아)" data-cat="city" data-search="호바트 — 살라만카 마켓과 mona 호바트 tas(태즈메이니아) mona / hobart 호바트는 작은 항구 도시입니다. 살라만카 마켓(토요일)과 mona 미술관이 핵심입니다. 호바트 살라만카 mona 미술관">
+      <div>
+        <div class="badge-row"><span class="badge">호바트</span><span class="badge ok">도시·먹거리</span></div>
+        <h3><a href="guides/tas-hobart.html" style="color:inherit;text-decoration:none;">호바트 살라만카</a></h3>
+        <p>호바트는 작은 항구 도시입니다. 살라만카 마켓(토요일)과 MONA 미술관이 핵심입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> MONA / Hobart</div>
+        <div><strong>포인트:</strong> MONA 입장 39호주달러, 페리 별도</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/tas-hobart.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="NT(울룰루)" data-state="NT(울룰루)" data-city="NT(울룰루)" data-cat="national" data-search="울룰루 — 일출·일몰 전망대와 입장권 울룰루·카타츄타 nt(울룰루) parks australia (uluru-kata tjuta) 울룰루는 호주 중앙 사막의 거대한 바위입니다. 일출·일몰 전망대와 별 관측이 핵심입니다. 울룰루 일출 일몰 입장권 카타츄타">
+      <div>
+        <div class="badge-row"><span class="badge">울룰루·카타츄타</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/nt-uluru-kata.html" style="color:inherit;text-decoration:none;">울룰루 일출·일몰</a></h3>
+        <p>울룰루는 호주 중앙 사막의 거대한 바위입니다. 일출·일몰 전망대와 별 관측이 핵심입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Parks Australia (Uluru-Kata Tjuta)</div>
+        <div><strong>포인트:</strong> 3일 입장권 38호주달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/nt-uluru-kata.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="NT(울룰루)" data-state="NT(울룰루)" data-city="NT(울룰루)" data-cat="national" data-search="카카두 — 4wd 필요 구간과 원주민 암화 카카두·다윈 nt(울룰루) parks australia (kakadu) 다윈에서 3시간, 습지·폭포·원주민 암화가 있는 거대한 국립공원입니다. 카카두 국립공원 다윈 우비르폭포">
+      <div>
+        <div class="badge-row"><span class="badge">카카두·다윈</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/nt-kakadu.html" style="color:inherit;text-decoration:none;">카카두 국립공원</a></h3>
+        <p>다윈에서 3시간, 습지·폭포·원주민 암화가 있는 거대한 국립공원입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Parks Australia (Kakadu)</div>
+        <div><strong>포인트:</strong> 7일 패스 25호주달러, 우기엔 일부 폐쇄</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/nt-kakadu.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="SA(애들레이드)" data-state="SA(애들레이드)" data-city="SA(애들레이드)" data-cat="national" data-search="플린더스 산맥 — 윌페나 파운드와 호주 유산 플린더스 산맥 sa(애들레이드) flinders ranges / ikara-flinders ranges np 애들레이드에서 5시간, 8억 년 된 지층이 드러난 산맥입니다. 윌페나 파운드가 핵심입니다. 플린더스 산맥 윌페나파운드 사우스호주">
+      <div>
+        <div class="badge-row"><span class="badge">플린더스 산맥</span><span class="badge ok">국립공원·캠핑장</span></div>
+        <h3><a href="guides/sa-flinders.html" style="color:inherit;text-decoration:none;">플린더스 산맥</a></h3>
+        <p>애들레이드에서 5시간, 8억 년 된 지층이 드러난 산맥입니다. 윌페나 파운드가 핵심입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Flinders Ranges / Ikara-Flinders Ranges NP</div>
+        <div><strong>포인트:</strong> 차량 입장 13호주달러, 2박 권장</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/sa-flinders.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    </div>
       </div>
     </section>
 
@@ -303,6 +1638,30 @@
           <button type="submit" class="btn-primary">문의 접수하기</button>
           <div id="formResult" class="form-result" hidden></div>
         </form>
+      </div>
+    </section>
+
+    <section id="report" class="section section-alt">
+      <div class="container narrow">
+        <div class="section-head">
+          <h2>모두가 만드는 현지인처럼 여행하기 — 로컬 노하우·예약 비법 제보</h2>
+          <span class="muted">fortus0080@gmail.com 으로 접수됩니다</span>
+        </div>
+        <p class="muted" style="margin:0 0 14px;">중국·호주·멕시코 칸쿤 외에 다녀오신 나라의 <strong>현지 자사몰, 예약 비법, 바가지 방어 노하우</strong>를 알려주세요. 채택된 제보는 새 국가·지역 가이드로 정리해 이 포털에 올립니다.</p>
+        <form action="https://formsubmit.co/fortus0080@gmail.com" method="POST" class="card form-card">
+          <input type="hidden" name="_subject" value="[모두가 만드는 현지인처럼 여행하기] 새 로컬 노하우 제보" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_next" value="https://fortus0080-ctrl.github.io/chinapass/australia/index.html#report-done" />
+          <input type="hidden" name="접수경로" value="오지캠프(australia) 포털 제보 폼" />
+          <div class="form-row"><label>국가 / 도시명</label><input name="국가_도시" required placeholder="예: 일본 오사카, 스위스 인터라켄, 아이슬란드, 베트남 다낭" /></div>
+          <div class="form-row"><label>공식 자사몰·예약처 URL</label><input name="공식_예약처_URL" placeholder="예: https://www.example.com (모르면 비워두셔도 됩니다)" /></div>
+          <div class="form-row"><label>현지인 예약 비법·꿀팁</label><textarea name="제보_내용" rows="4" required placeholder="어디서, 어떻게 예약하면 얼마나 아끼는지 / 바가지 피하는 방법 / 현장에서 통한 팁"></textarea></div>
+          <div class="form-row"><label>제보자 닉네임·회신 연락처 (선택)</label><input name="제보자_연락처" placeholder="닉네임 또는 이메일·카톡 ID" /></div>
+          <button type="submit" class="btn-primary">제보 보내기</button>
+        </form>
+        <div id="report-done" class="card" hidden style="margin-top:14px;border-left:4px solid #047857;background:#f0fdf4;">
+          <p style="margin:0;color:#065f46;font-weight:600;">✅ 제보가 접수되었습니다. 확인 후 새 지역 가이드로 정리해 올리겠습니다.</p>
+        </div>
       </div>
     </section>
   </main>

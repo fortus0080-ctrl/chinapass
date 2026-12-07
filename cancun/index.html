@@ -7,75 +7,1569 @@
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <header class="topbar"><div class="container topbar-inner"><a href="../index.html" class="logo"><span class="logo-badge">MX</span><span>칸쿤다이렉트</span></a><nav class="nav-links"><a href="#guides">자사몰 직거래</a><a href="#tips">바가지 방어</a><a href="#request" class="nav-cta">견적 비교 문의</a></nav></div></header>
+  <header class="topbar"><div class="container topbar-inner"><a href="../index.html" class="logo"><span class="logo-badge">MX</span><span>칸쿤다이렉트</span></a><nav class="nav-links">
+        <a href="#report">제보</a><a href="#guides">자사몰 직거래</a><a href="#tips">바가지 방어</a><a href="#request" class="nav-cta">견적 비교 문의</a></nav></div></header>
   <main>
     <section class="hero"><div class="container">
       <span class="hero-pill">칸쿤 신혼여행 · 자사몰 직거래 허브</span>
       <h1>여행사 거품 뺀 칸쿤,<br />호텔·테마파크 자사몰에서 바로 잡으세요</h1>
       <p class="hero-sub">스칼렛(Xcaret)·하얏트 지바·르블랑·아틀리에 공식몰 혜택부터<br />공항 픽업 정찰제 셔틀과 팁 노하우까지 한국어로 정리했습니다.</p>
       <div class="search-box"><input id="searchInput" type="search" placeholder="예: 스칼렛, 하얏트 지바, 르블랑, 공항 픽업, 팁..." /><button id="searchClear" type="button" class="btn-ghost" hidden>지우기</button></div>
-      <div class="category-chips" id="categoryChips">
-        <button type="button" class="chip active" data-cat="all">전체</button>
-        <button type="button" class="chip" data-cat="hotel">올인클루시브 호텔</button>
-        <button type="button" class="chip" data-cat="park">테마파크</button>
-        <button type="button" class="chip" data-cat="transport">공항 픽업·교통</button>
-        <button type="button" class="chip" data-cat="tour">투어·팁 노하우</button>
+            <div class="category-chips" id="stateChips" style="margin-bottom:10px;">
+          <button type="button" class="chip active" data-region="전체">전체</button>
+          <button type="button" class="chip" data-region="공항·교통">공항·교통</button>
+          <button type="button" class="chip" data-region="전역(팁·결제)">전역(팁·결제)</button>
+          <button type="button" class="chip" data-region="리비에라 마야">리비에라 마야</button>
+          <button type="button" class="chip" data-region="칸쿤 호텔존">칸쿤 호텔존</button>
+          <button type="button" class="chip" data-region="여인의 섬·코즈멜">여인의 섬·코즈멜</button>
+          <button type="button" class="chip" data-region="플라야 무헤레스">플라야 무헤레스</button>
+          <button type="button" class="chip" data-region="툴룸">툴룸</button>
+          <button type="button" class="chip" data-region="플라야 델 카르멘">플라야 델 카르멘</button>
+          <button type="button" class="chip" data-region="코스타 무헤레스">코스타 무헤레스</button>
+          <button type="button" class="chip" data-region="세노떼·유적">세노떼·유적</button>
+          <button type="button" class="chip" data-region="액티비티">액티비티</button>
+      </div><div class="category-chips" id="categoryChips">
+          <button type="button" class="chip active" data-cat="all">유형 전체</button>
+          <button type="button" class="chip" data-cat="hotel">올인클루시브 호텔</button>
+          <button type="button" class="chip" data-cat="park">테마파크</button>
+          <button type="button" class="chip" data-cat="transport">공항 픽업·교통</button>
+          <button type="button" class="chip" data-cat="tour">투어·액티비티</button>
+          <button type="button" class="chip" data-cat="money">팁·결제·안전</button>
+          <button type="button" class="chip" data-cat="site">유적·세노떼</button>
       </div>
     </div></section>
-    <section id="guides" class="section"><div class="container"><div class="section-head"><h2>칸쿤 공식 자사몰 직거래 가이드</h2><span id="resultCount" class="muted">6개 가이드</span></div><div id="guideGrid" class="guide-grid">    <article class="card guide-card" data-cat="hotel" data-search="칸쿤 호텔 스칼렛(hotel xcaret) 자사몰 직거래 &amp; 무료 테마파크 포함 구조 리비에라 마야 · 스칼렛 hotel xcaret 공식 자사몰 신혼여행사 패키지 대신 공식 자사몰에서 예약해야 하는 대표 리조트. 숙박 시 스칼렛·셀하·익스플로르 등 전 테마파크와 공항 셔틀이 무제한 무료입니다. 칸쿤 신혼여행 호텔 스칼렛 아르떼 자사몰 직거래 올인클루시브">
-      <div>
-        <div class="badge-row"><span class="badge">리비에라 마야 · 스칼렛</span><span class="badge ok">올인클루시브 호텔</span></div>
-        <h3><a href="guides/hotel-xcaret.html" style="color:inherit;text-decoration:none;">호텔 스칼렛 메히코/아르떼 자사몰</a></h3>
-        <p>신혼여행사 패키지 대신 공식 자사몰에서 예약해야 하는 대표 리조트. 숙박 시 스칼렛·셀하·익스플로르 등 전 테마파크와 공항 셔틀이 무제한 무료입니다.</p>
-      </div>
-      <div class="mini-meta"><div><strong>공식몰:</strong> Hotel Xcaret 공식 자사몰</div><div><strong>혜택:</strong> 테마파크 8곳 입장권+왕복 셔틀+식사 전원 포함 (1인 약 $150~$200/일 절약)</div></div>
-      <div class="btn-row"><a href="guides/hotel-xcaret.html" class="btn-primary">자사몰 직거래 보기</a><a href="#request" class="btn-secondary">견적 비교</a></div>
-    </article>
-    <article class="card guide-card" data-cat="hotel" data-search="칸쿤 호텔존 인기 리조트(하얏트 지바·르블랑·아틀리에) 자사몰 vs 패키지 비교 칸쿤 호텔존 hyatt / palace resorts / atelier 공식몰 한국 신혼여행사가 가장 많이 파는 하얏트 지바·질라라, 르블랑, 아틀리에 플라야 무헤레스를 공식 자사몰에서 무료 취소 조건으로 직접 예약하는 법입니다. 칸쿤 하얏트 지바 르블랑 아틀리에 자사몰 신혼여행 바가지">
-      <div>
-        <div class="badge-row"><span class="badge">칸쿤 호텔존</span><span class="badge ok">올인클루시브 호텔</span></div>
-        <h3><a href="guides/hyatt-ziva-leblanc.html" style="color:inherit;text-decoration:none;">하얏트 지바 · 르블랑 · 아틀리에 직거래</a></h3>
-        <p>한국 신혼여행사가 가장 많이 파는 하얏트 지바·질라라, 르블랑, 아틀리에 플라야 무헤레스를 공식 자사몰에서 무료 취소 조건으로 직접 예약하는 법입니다.</p>
-      </div>
-      <div class="mini-meta"><div><strong>공식몰:</strong> Hyatt / Palace Resorts / Atelier 공식몰</div><div><strong>혜택:</strong> 공식 멤버십 요금(Member Rate) + 리조트 크레딧($500~$1,500) 직수령</div></div>
-      <div class="btn-row"><a href="guides/hyatt-ziva-leblanc.html" class="btn-primary">자사몰 직거래 보기</a><a href="#request" class="btn-secondary">견적 비교</a></div>
-    </article>
-    <article class="card guide-card" data-cat="park" data-search="칸쿤 테마파크(xcaret·xel-há·xplor) 공식 자사몰 10~25% 할인 예매법 리비에라 마야 grupo xcaret 공식 홈페이지 칸쿤 현지 투어 부스나 한국 대행에서 정가 다 주고 사면 손해입니다. 공식 자사몰 사전 예매+콤보 할인을 쓰면 픽업 버스까지 공식 정찰제로 이용합니다. 칸쿤 스칼렛 셀하 익스플로르 자사몰 할인 티켓 예약">
-      <div>
-        <div class="badge-row"><span class="badge">리비에라 마야</span><span class="badge ok">테마파크</span></div>
-        <h3><a href="guides/xcaret-parks.html" style="color:inherit;text-decoration:none;">스칼렛·셀하·익스플로르 자사몰 25% 할인</a></h3>
-        <p>칸쿤 현지 투어 부스나 한국 대행에서 정가 다 주고 사면 손해입니다. 공식 자사몰 사전 예매+콤보 할인을 쓰면 픽업 버스까지 공식 정찰제로 이용합니다.</p>
-      </div>
-      <div class="mini-meta"><div><strong>공식몰:</strong> Grupo Xcaret 공식 홈페이지</div><div><strong>혜택:</strong> 7일 전 10% + 21일 전 15% + 2파크 이상 콤보 최대 25% 즉시 할인</div></div>
-      <div class="btn-row"><a href="guides/xcaret-parks.html" class="btn-primary">자사몰 직거래 보기</a><a href="#request" class="btn-secondary">견적 비교</a></div>
-    </article>
-    <article class="card guide-card" data-cat="transport" data-search="칸쿤 공항(cun) 택시 바가지 피하기 — 현지 공식 프라이빗 셔틀 자사몰 칸쿤 공항(cun) usa transfers / canada transfers 칸쿤 공항 도착 게이트 밖 &#x27;상어존(shark tank)&#x27; 호객 택시에 걸리면 편도 $120 이상 바가지를 씁니다. 북미·현지 검증된 정찰제 셔틀 자사몰 직예약이 필수입니다. 칸쿤 공항 픽업 셔틀 usa transfers 택시 바가지">
+    <section id="guides" class="section"><div class="container"><div class="section-head"><h2>칸쿤 공식 자사몰 직거래 가이드</h2><span id="resultCount" class="muted">102개 가이드</span></div><div id="guideGrid" class="guide-grid">
+    <article class="card guide-card" data-region="공항·교통" data-state="공항·교통" data-city="공항·교통" data-cat="transport" data-search="칸쿤 공항(cun) 택시 바가지 피하기 — 현지 공식 프라이빗 셔틀 자사몰 칸쿤 공항(cun) 공항·교통 usa transfers / canada transfers (https://www.usatransfers.com/ / https://www.canadatransfers.com/) 칸쿤 공항 도착 게이트 밖 &#x27;상어존(shark tank)&#x27; 호객 택시에 걸리면 편도 $120 이상 바가지를 씁니다. 북미·현지 검증된 정찰제 셔틀 자사몰 직예약이 필수입니다. 칸쿤 공항 픽업 셔틀 usa transfers 택시 바가지">
       <div>
         <div class="badge-row"><span class="badge">칸쿤 공항(CUN)</span><span class="badge ok">공항 픽업·교통</span></div>
-        <h3><a href="guides/airport-shuttle.html" style="color:inherit;text-decoration:none;">칸쿤 공항 바가지 없는 정찰제 셔틀</a></h3>
+        <h3><a href="guides/airport-shuttle.html" style="color:inherit;text-decoration:none;">공항 정찰제 셔틀</a></h3>
         <p>칸쿤 공항 도착 게이트 밖 &#x27;상어존(Shark Tank)&#x27; 호객 택시에 걸리면 편도 $120 이상 바가지를 씁니다. 북미·현지 검증된 정찰제 셔틀 자사몰 직예약이 필수입니다.</p>
       </div>
-      <div class="mini-meta"><div><strong>공식몰:</strong> USA Transfers / Canada Transfers</div><div><strong>혜택:</strong> 공항 현장 택시($100~$150) 대신 왕복 $65~$85 정찰제 프라이빗 밴</div></div>
-      <div class="btn-row"><a href="guides/airport-shuttle.html" class="btn-primary">자사몰 직거래 보기</a><a href="#request" class="btn-secondary">견적 비교</a></div>
-    </article>
-    <article class="card guide-card" data-cat="tour" data-search="여인의 섬 페리(ultramar) 직거래 &amp; 치첸이트사·세노떼 투어 바가지 줄이기 여인의 섬 · 치첸이트사 ultramar 공식 페리 사이트 여인의 섬이나 치첸이트사는 비싼 한국어 전용 투어 대신, 호텔존 시내버스와 ultramar 페리 자사몰, 현지 정찰제 투어를 조합하면 비용을 절반 이하로 줄일 수 있습니다. 여인의 섬 페리 울트라마르 골프카트 치첸이트사 세노떼">
-      <div>
-        <div class="badge-row"><span class="badge">여인의 섬 · 치첸이트사</span><span class="badge ok">섬 투어·세노떼</span></div>
-        <h3><a href="guides/isla-mujeres.html" style="color:inherit;text-decoration:none;">여인의 섬 페리(Ultramar) &amp; 골프카트</a></h3>
-        <p>여인의 섬이나 치첸이트사는 비싼 한국어 전용 투어 대신, 호텔존 시내버스와 Ultramar 페리 자사몰, 현지 정찰제 투어를 조합하면 비용을 절반 이하로 줄일 수 있습니다.</p>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> USA Transfers / Canada Transfers (https://www.usatransfers.com/ / https://www.canadatransfers.com/)</div>
+        <div><strong>포인트:</strong> 공항 현장 택시($100~$150) 대신 왕복 $65~$85 정찰제 프라이빗 밴</div>
       </div>
-      <div class="mini-meta"><div><strong>공식몰:</strong> Ultramar 공식 페리 사이트</div><div><strong>혜택:</strong> 호텔존 R1/R2 버스($1) + Ultramar 페리 직예매로 1인 $30 이내 자유여행</div></div>
-      <div class="btn-row"><a href="guides/isla-mujeres.html" class="btn-primary">자사몰 직거래 보기</a><a href="#request" class="btn-secondary">견적 비교</a></div>
+      <div class="btn-row">
+        <a href="guides/airport-shuttle.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
     </article>
-    <article class="card guide-card" data-cat="tour" data-search="칸쿤 신혼여행 팁 문화(usd vs 페소) &amp; 현지 결제 바가지 방어 노하우 칸쿤 전역 현지 정찰제 &amp; 팁 기준 칸쿤은 달러가 통하지만 일반 식당·택시·투어에서 달러로 내면 불리한 환율을 적용합니다. 올인클루시브 팁 적정 금액과 결제 팁을 정리했습니다. 칸쿤 팁 문화 달러 페소 환전 신혼여행 주의사항">
+    <article class="card guide-card" data-region="전역(팁·결제)" data-state="전역(팁·결제)" data-city="전역(팁·결제)" data-cat="money" data-search="칸쿤 신혼여행 팁 문화(usd vs 페소) &amp; 현지 결제 바가지 방어 노하우 칸쿤 전역 전역(팁·결제) 현지 정찰제 &amp; 팁 기준 (공식 현장 가이드) 칸쿤은 달러가 통하지만 일반 식당·택시·투어에서 달러로 내면 불리한 환율을 적용합니다. 올인클루시브 팁 적정 금액과 결제 팁을 정리했습니다. 칸쿤 팁 문화 달러 페소 환전 신혼여행 주의사항">
       <div>
-        <div class="badge-row"><span class="badge">칸쿤 전역</span><span class="badge ok">현지 팁·결제 노하우</span></div>
-        <h3><a href="guides/cancun-tipping.html" style="color:inherit;text-decoration:none;">칸쿤 페소 환전·팁·바가지 체크리스트</a></h3>
+        <div class="badge-row"><span class="badge">칸쿤 전역</span><span class="badge ok">팁·결제·안전</span></div>
+        <h3><a href="guides/cancun-tipping.html" style="color:inherit;text-decoration:none;">페소·팁·바가지</a></h3>
         <p>칸쿤은 달러가 통하지만 일반 식당·택시·투어에서 달러로 내면 불리한 환율을 적용합니다. 올인클루시브 팁 적정 금액과 결제 팁을 정리했습니다.</p>
       </div>
-      <div class="mini-meta"><div><strong>공식몰:</strong> 현지 정찰제 &amp; 팁 기준</div><div><strong>혜택:</strong> 달러 이중환전 손해 막고 1달러/20페소 지폐 준비로 팁 과다 지출 방지</div></div>
-      <div class="btn-row"><a href="guides/cancun-tipping.html" class="btn-primary">자사몰 직거래 보기</a><a href="#request" class="btn-secondary">견적 비교</a></div>
-    </article></div></div></section>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> 현지 정찰제 &amp; 팁 기준 (공식 현장 가이드)</div>
+        <div><strong>포인트:</strong> 달러 이중환전 손해 막고 1달러/20페소 지폐 준비로 팁 과다 지출 방지</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-tipping.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="리비에라 마야" data-state="리비에라 마야" data-city="리비에라 마야" data-cat="hotel" data-search="칸쿤 호텔 스칼렛(hotel xcaret) 자사몰 직거래 &amp; 무료 테마파크 포함 구조 리비에라 마야 · 스칼렛 리비에라 마야 hotel xcaret 공식 자사몰 신혼여행사 패키지 대신 공식 자사몰에서 예약해야 하는 대표 리조트. 숙박 시 스칼렛·셀하·익스플로르 등 전 테마파크와 공항 셔틀이 무제한 무료입니다. 칸쿤 신혼여행 호텔 스칼렛 아르떼 자사몰 직거래 올인클루시브">
+      <div>
+        <div class="badge-row"><span class="badge">리비에라 마야 · 스칼렛</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/hotel-xcaret.html" style="color:inherit;text-decoration:none;">호텔 스칼렛 자사몰</a></h3>
+        <p>신혼여행사 패키지 대신 공식 자사몰에서 예약해야 하는 대표 리조트. 숙박 시 스칼렛·셀하·익스플로르 등 전 테마파크와 공항 셔틀이 무제한 무료입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Hotel Xcaret 공식 자사몰</div>
+        <div><strong>포인트:</strong> 테마파크 8곳 입장권+왕복 셔틀+식사 전원 포함 (1인 약 $150~$200/일 절약)</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/hotel-xcaret.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="hotel" data-search="칸쿤 호텔존 인기 리조트(하얏트 지바·르블랑·아틀리에) 자사몰 vs 패키지 비교 칸쿤 호텔존 칸쿤 호텔존 hyatt / palace resorts / atelier 공식몰 (https://www.hyatt.com/ / https://www.leblancsparesorts.com/) 한국 신혼여행사가 가장 많이 파는 하얏트 지바·질라라, 르블랑, 아틀리에 플라야 무헤레스를 공식 자사몰에서 무료 취소 조건으로 직접 예약하는 법입니다. 칸쿤 하얏트 지바 르블랑 아틀리에 자사몰 신혼여행 바가지">
+      <div>
+        <div class="badge-row"><span class="badge">칸쿤 호텔존</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/hyatt-ziva-leblanc.html" style="color:inherit;text-decoration:none;">하얏트 지바·르블랑</a></h3>
+        <p>한국 신혼여행사가 가장 많이 파는 하얏트 지바·질라라, 르블랑, 아틀리에 플라야 무헤레스를 공식 자사몰에서 무료 취소 조건으로 직접 예약하는 법입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Hyatt / Palace Resorts / Atelier 공식몰 (https://www.hyatt.com/ / https://www.leblancsparesorts.com/)</div>
+        <div><strong>포인트:</strong> 공식 멤버십 요금(Member Rate) + 리조트 크레딧($500~$1,500) 직수령</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/hyatt-ziva-leblanc.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="여인의 섬·코즈멜" data-state="여인의 섬·코즈멜" data-city="여인의 섬·코즈멜" data-cat="tour" data-search="여인의 섬 페리(ultramar) 직거래 &amp; 치첸이트사·세노떼 투어 바가지 줄이기 여인의 섬 · 치첸이트사 여인의 섬·코즈멜 ultramar 공식 페리 사이트 여인의 섬이나 치첸이트사는 비싼 한국어 전용 투어 대신, 호텔존 시내버스와 ultramar 페리 자사몰, 현지 정찰제 투어를 조합하면 비용을 절반 이하로 줄일 수 있습니다. 여인의 섬 페리 울트라마르 골프카트 치첸이트사 세노떼">
+      <div>
+        <div class="badge-row"><span class="badge">여인의 섬 · 치첸이트사</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/isla-mujeres.html" style="color:inherit;text-decoration:none;">여인의 섬 페리</a></h3>
+        <p>여인의 섬이나 치첸이트사는 비싼 한국어 전용 투어 대신, 호텔존 시내버스와 Ultramar 페리 자사몰, 현지 정찰제 투어를 조합하면 비용을 절반 이하로 줄일 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Ultramar 공식 페리 사이트</div>
+        <div><strong>포인트:</strong> 호텔존 R1/R2 버스($1) + Ultramar 페리 직예매로 1인 $30 이내 자유여행</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/isla-mujeres.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="리비에라 마야" data-state="리비에라 마야" data-city="리비에라 마야" data-cat="park" data-search="칸쿤 테마파크(xcaret·xel-há·xplor) 공식 자사몰 10~25% 할인 예매법 리비에라 마야 리비에라 마야 grupo xcaret 공식 홈페이지 칸쿤 현지 투어 부스나 한국 대행에서 정가 다 주고 사면 손해입니다. 공식 자사몰 사전 예매+콤보 할인을 쓰면 픽업 버스까지 공식 정찰제로 이용합니다. 칸쿤 스칼렛 셀하 익스플로르 자사몰 할인 티켓 예약">
+      <div>
+        <div class="badge-row"><span class="badge">리비에라 마야</span><span class="badge ok">테마파크</span></div>
+        <h3><a href="guides/xcaret-parks.html" style="color:inherit;text-decoration:none;">스칼렛·셀하·익스플로르</a></h3>
+        <p>칸쿤 현지 투어 부스나 한국 대행에서 정가 다 주고 사면 손해입니다. 공식 자사몰 사전 예매+콤보 할인을 쓰면 픽업 버스까지 공식 정찰제로 이용합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Grupo Xcaret 공식 홈페이지</div>
+        <div><strong>포인트:</strong> 7일 전 10% + 21일 전 15% + 2파크 이상 콤보 최대 25% 즉시 할인</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/xcaret-parks.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="hotel" data-search="칸쿤 호텔존 구역 — km 표기와 해변·파도 차이 호텔존 구역 칸쿤 호텔존 cancun hotel zone 지도 칸쿤 호텔존은 &#x27;km&#x27; 단위로 위치를 표기합니다. 같은 호텔존이라도 파도·해변 폭·소음이 구역마다 다릅니다. 칸쿤 호텔존 km 구역 지도">
+      <div>
+        <div class="badge-row"><span class="badge">호텔존 구역</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/cancun-hotel-zone-map.html" style="color:inherit;text-decoration:none;">호텔존 구역 지도</a></h3>
+        <p>칸쿤 호텔존은 &#x27;km&#x27; 단위로 위치를 표기합니다. 같은 호텔존이라도 파도·해변 폭·소음이 구역마다 다릅니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cancun Hotel Zone 지도</div>
+        <div><strong>포인트:</strong> km 9~17이 파도 잔잔, 북쪽은 라군 뷰</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-hotel-zone-map.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="hotel" data-search="칸쿤 올인클루시브 — 포함·불포함 항목 확인 체크리스트 올인클루시브 칸쿤 호텔존 각 리조트 공식 자사몰 칸쿤 올인클루시브는 식사·음료·활동이 포함되지만 스파·특별 레스토랑·룸서비스는 유료인 경우가 많습니다. 칸쿤 올인클루시브 포함 항목 체크">
+      <div>
+        <div class="badge-row"><span class="badge">올인클루시브</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/cancun-all-inclusive-tips.html" style="color:inherit;text-decoration:none;">올인클루시브 체크</a></h3>
+        <p>칸쿤 올인클루시브는 식사·음료·활동이 포함되지만 스파·특별 레스토랑·룸서비스는 유료인 경우가 많습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> 각 리조트 공식 자사몰</div>
+        <div><strong>포인트:</strong> &#x27;All Inclusive&#x27;라도 스파·와인·룸서비스는 유료</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-all-inclusive-tips.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="hotel" data-search="크리스탈 그랜드 칸쿤 — 가성비 올인클루시브 km 8.5 칸쿤 호텔존 krystal grand cancun 호텔존 남단 km 8.5에 위치한 올인클루시브 리조트입니다. 라군과 바다 사이에 있어 두 뷰를 모두 가집니다. 칸쿤 크리스탈 그랜드 올인클루시브">
+      <div>
+        <div class="badge-row"><span class="badge">km 8.5</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/cancun-krystal-grand.html" style="color:inherit;text-decoration:none;">크리스탈 그랜드</a></h3>
+        <p>호텔존 남단 km 8.5에 위치한 올인클루시브 리조트입니다. 라군과 바다 사이에 있어 두 뷰를 모두 가집니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Krystal Grand Cancun</div>
+        <div><strong>포인트:</strong> 공식몰 얼리버드 요금이 OTA보다 10~20% 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-krystal-grand.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="hotel" data-search="칸쿤 문팰리스·선팰리스 — palace 멤버 혜택 km 14 · 문팰리스 칸쿤 호텔존 palace resorts 팰리스 리조트는 무료 멤버십(palace elite) 가입으로 회원 요금과 크레딧을 받을 수 있습니다. 칸쿤 문팰리스 선팰리스 팰리스리조트">
+      <div>
+        <div class="badge-row"><span class="badge">km 14 · 문팰리스</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/cancun-palace-resorts.html" style="color:inherit;text-decoration:none;">문팰리스·선팰리스</a></h3>
+        <p>팰리스 리조트는 무료 멤버십(Palace Elite) 가입으로 회원 요금과 크레딧을 받을 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Palace Resorts</div>
+        <div><strong>포인트:</strong> 무료 멤버십 가입만으로 리조트 크레딧·레이트 할인</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-palace-resorts.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="hotel" data-search="riu 칸쿤 — 두 호텔 이동 사용과 파티 성향 km 5~8 칸쿤 호텔존 riu hotels &amp; resorts 호텔존 km 5~8의 대형 올인클루시브입니다. 활기찬 분위기와 야간 엔터테인먼트가 강점입니다. 칸쿤 riu 올인클루시브 호텔">
+      <div>
+        <div class="badge-row"><span class="badge">km 5~8</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/cancun-riu.html" style="color:inherit;text-decoration:none;">RIU 칸쿤</a></h3>
+        <p>호텔존 km 5~8의 대형 올인클루시브입니다. 활기찬 분위기와 야간 엔터테인먼트가 강점입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> RIU Hotels &amp; Resorts</div>
+        <div><strong>포인트:</strong> RIU 칸쿤·RIU 팰리스 상호 이용 가능 조건 확인</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-riu.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="hotel" data-search="이베로스타 칸쿤 — 가족형 올인클루시브와 키즈클럽 km 17 칸쿤 호텔존 iberostar hotels 호텔존 km 17의 가족형 리조트입니다. 키즈클럽과 워터파크가 있어 아이 동반 여행에 적합합니다. 칸쿤 이베로스타 가족 호텔">
+      <div>
+        <div class="badge-row"><span class="badge">km 17</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/cancun-iberostar.html" style="color:inherit;text-decoration:none;">이베로스타 칸쿤</a></h3>
+        <p>호텔존 km 17의 가족형 리조트입니다. 키즈클럽과 워터파크가 있어 아이 동반 여행에 적합합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Iberostar Hotels</div>
+        <div><strong>포인트:</strong> 키즈클럽·워터파크 포함으로 아이 동반 가성비</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-iberostar.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="hotel" data-search="칸쿤 골프 리조트 — 그린피 포함 여부 확인 km 15 칸쿤 호텔존 palace resorts golf 칸쿤에는 리조트 부속 골프장이 여럿 있습니다. 올인클루시브에 그린피가 포함되는 패키지가 있습니다. 칸쿤 골프 리조트 그린피">
+      <div>
+        <div class="badge-row"><span class="badge">km 15</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/cancun-moon-palace.html" style="color:inherit;text-decoration:none;">문팰리스 골프</a></h3>
+        <p>칸쿤에는 리조트 부속 골프장이 여럿 있습니다. 올인클루시브에 그린피가 포함되는 패키지가 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Palace Resorts Golf</div>
+        <div><strong>포인트:</strong> 그린피 포함 패키지가 개별 결제보다 40% 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-moon-palace.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="hotel" data-search="드림스 리비에라 칸쿤 — 무제한 액티비티 포함 푸에르토 모렐로스 인근 칸쿤 호텔존 dreams resorts 가족형 올인클루시브 브랜드로, 아이 동반 여행에 특화된 프로그램이 있습니다. 칸쿤 드림스 리조트 가족">
+      <div>
+        <div class="badge-row"><span class="badge">푸에르토 모렐로스 인근</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/cancun-dreams-riviera.html" style="color:inherit;text-decoration:none;">드림스 리비에라</a></h3>
+        <p>가족형 올인클루시브 브랜드로, 아이 동반 여행에 특화된 프로그램이 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Dreams Resorts</div>
+        <div><strong>포인트:</strong> Explorer&#x27;s Club으로 아이 동반 혜택</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-dreams-riviera.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="site" data-search="칸쿤 해변 — 카리브해 쪽과 라군 쪽 차이 해변·파도 칸쿤 호텔존 cancun 해변 정보 칸쿤 호텔존 동쪽은 카리브해 파도, 서쪽은 라군의 잔잔한 물입니다. 수영 목적이면 동쪽 해변 구역을 고르세요. 칸쿤 해변 파도 라군 수영">
+      <div>
+        <div class="badge-row"><span class="badge">해변·파도</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/cancun-hotel-zone-beach.html" style="color:inherit;text-decoration:none;">호텔존 해변 파도</a></h3>
+        <p>칸쿤 호텔존 동쪽은 카리브해 파도, 서쪽은 라군의 잔잔한 물입니다. 수영 목적이면 동쪽 해변 구역을 고르세요.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cancun 해변 정보</div>
+        <div><strong>포인트:</strong> 해변 폭과 파도는 위치에 따라 크게 다름</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-hotel-zone-beach.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="tour" data-search="칸쿤 나이트라이프 — 코코봉고 예약과 드레스코드 나이트라이프 칸쿤 호텔존 coco bongo 칸쿤의 대표 나이트클럽은 코코봉고입니다. 입장권 등급(일반·골드·프론트로우)과 드레스코드가 있습니다. 칸쿤 코코봉고 나이트클럽 예약">
+      <div>
+        <div class="badge-row"><span class="badge">나이트라이프</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/cancun-nightlife.html" style="color:inherit;text-decoration:none;">코코봉고·나이트클럽</a></h3>
+        <p>칸쿤의 대표 나이트클럽은 코코봉고입니다. 입장권 등급(일반·골드·프론트로우)과 드레스코드가 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Coco Bongo</div>
+        <div><strong>포인트:</strong> 온라인 사전 예매가 현장보다 20~30% 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-nightlife.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="site" data-search="칸쿤 니추프테 라군 — 잔잔한 물과 카약 니추프테 라군 칸쿤 호텔존 laguna nichupté 호텔존과 시내 사이의 라군입니다. 파도가 없어 카약·패들보드·선셋 크루즈에 적합합니다. 칸쿤 니추프테 라군 카약">
+      <div>
+        <div class="badge-row"><span class="badge">니추프테 라군</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/cancun-lagoon.html" style="color:inherit;text-decoration:none;">니추프테 라군</a></h3>
+        <p>호텔존과 시내 사이의 라군입니다. 파도가 없어 카약·패들보드·선셋 크루즈에 적합합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Laguna Nichupté</div>
+        <div><strong>포인트:</strong> 카약·패들보드 대여 300~500페소</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-lagoon.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="hotel" data-search="칸쿤 시내(엘센트로) 숙소 — 호텔존 대비 절반 가격 엘센트로 시내 칸쿤 호텔존 cancun centro 호텔 칸쿤 시내는 현지인 생활권으로 식당·마트·버스가 저렴합니다. 해변은 버스로 20분입니다. 칸쿤 시내 숙소 엘센트로 버스">
+      <div>
+        <div class="badge-row"><span class="badge">엘센트로 시내</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/cancun-downtown.html" style="color:inherit;text-decoration:none;">칸쿤 시내 숙소</a></h3>
+        <p>칸쿤 시내는 현지인 생활권으로 식당·마트·버스가 저렴합니다. 해변은 버스로 20분입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cancun Centro 호텔</div>
+        <div><strong>포인트:</strong> 시내 호텔 1박이 호텔존의 40~60%</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-downtown.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="hotel" data-search="칸쿤 공항 근처 숙소 — 이른 출국편 대비 공항 근처 칸쿤 호텔존 cancun airport hotels 새벽 출국편이면 공항 근처 숙소가 안전합니다. 호텔존에서 공항까지 30~40분 걸립니다. 칸쿤 공항 근처 호텔 새벽 출국">
+      <div>
+        <div class="badge-row"><span class="badge">공항 근처</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/cancun-airport-hotel.html" style="color:inherit;text-decoration:none;">공항 근처 1박</a></h3>
+        <p>새벽 출국편이면 공항 근처 숙소가 안전합니다. 호텔존에서 공항까지 30~40분 걸립니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cancun Airport Hotels</div>
+        <div><strong>포인트:</strong> 공항 5분 거리 호텔로 새벽 출국 대비</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-airport-hotel.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="money" data-search="칸쿤 리조트 추가 요금 — 리조트피·환경세 확인 추가 요금 칸쿤 호텔존 각 리조트 정책 칸쿤 숙박에는 리조트피·환경세·서비스 차지가 붙을 수 있습니다. 올인클루시브라도 별도인 경우가 있습니다. 칸쿤 리조트피 환경세 추가요금">
+      <div>
+        <div class="badge-row"><span class="badge">추가 요금</span><span class="badge ok">팁·결제·안전</span></div>
+        <h3><a href="guides/cancun-resort-fees.html" style="color:inherit;text-decoration:none;">리조트피·세금</a></h3>
+        <p>칸쿤 숙박에는 리조트피·환경세·서비스 차지가 붙을 수 있습니다. 올인클루시브라도 별도인 경우가 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> 각 리조트 정책</div>
+        <div><strong>포인트:</strong> 예약 화면의 총액에 리조트피 포함 여부 확인</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-resort-fees.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="hotel" data-search="칸쿤 성수기 — 미국 스프링브레이크와 허리케인 시즌 성수기 칸쿤 호텔존 cancun 여행 시기 칸쿤은 미국 스프링브레이크(3~4월)와 연말에 가격이 급등합니다. 허리케인 시즌(6~11월)은 저렴하지만 위험이 있습니다. 칸쿤 성수기 스프링브레이크 허리케인">
+      <div>
+        <div class="badge-row"><span class="badge">성수기</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/cancun-spring-break.html" style="color:inherit;text-decoration:none;">칸쿤 성수기 피하기</a></h3>
+        <p>칸쿤은 미국 스프링브레이크(3~4월)와 연말에 가격이 급등합니다. 허리케인 시즌(6~11월)은 저렴하지만 위험이 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cancun 여행 시기</div>
+        <div><strong>포인트:</strong> 3월 중순~4월 초, 12월 말은 가격 2배</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-spring-break.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="hotel" data-search="칸쿤 성인 전용 리조트 — 르블랑·시크릿 비교 성인 전용 칸쿤 호텔존 le blanc / secrets 신혼여행이라면 성인 전용 리조트가 조용합니다. 르블랑(팰리스)·시크릿(하얏트)이 대표적입니다. 칸쿤 성인전용 르블랑 시크릿">
+      <div>
+        <div class="badge-row"><span class="badge">성인 전용</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/cancun-adults-only.html" style="color:inherit;text-decoration:none;">성인 전용 리조트</a></h3>
+        <p>신혼여행이라면 성인 전용 리조트가 조용합니다. 르블랑(팰리스)·시크릿(하얏트)이 대표적입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Le Blanc / Secrets</div>
+        <div><strong>포인트:</strong> 성인 전용은 조용하지만 가격 20~30% 높음</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-adults-only.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="tour" data-search="칸쿤 리조트 스파 — 크레딧 사용과 예약 시간 스파 칸쿤 호텔존 각 리조트 스파 칸쿤 리조트 스파는 80~200달러로 비쌉니다. 패키지에 포함된 크레딧을 스파에 쓰는 것이 효율적입니다. 칸쿤 리조트 스파 크레딧">
+      <div>
+        <div class="badge-row"><span class="badge">스파</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/cancun-spa.html" style="color:inherit;text-decoration:none;">리조트 스파 예약</a></h3>
+        <p>칸쿤 리조트 스파는 80~200달러로 비쌉니다. 패키지에 포함된 크레딧을 스파에 쓰는 것이 효율적입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> 각 리조트 스파</div>
+        <div><strong>포인트:</strong> 리조트 크레딧은 스파에서 쓰는 것이 가장 남는 장사</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-spa.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="칸쿤 호텔존" data-state="칸쿤 호텔존" data-city="칸쿤 호텔존" data-cat="tour" data-search="아이와 칸쿤 — 워터파크·키즈클럽 활용 아이 동반 칸쿤 호텔존 각 리조트 키즈 프로그램 칸쿤은 가족 여행지로 키즈클럽과 워터파크가 잘 갖춰져 있습니다. 리조트 선택이 만족도를 좌우합니다. 칸쿤 아이 동반 키즈클럽 워터파크">
+      <div>
+        <div class="badge-row"><span class="badge">아이 동반</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/cancun-family-waterpark.html" style="color:inherit;text-decoration:none;">아이와 칸쿤</a></h3>
+        <p>칸쿤은 가족 여행지로 키즈클럽과 워터파크가 잘 갖춰져 있습니다. 리조트 선택이 만족도를 좌우합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> 각 리조트 키즈 프로그램</div>
+        <div><strong>포인트:</strong> 키즈클럽 무료 리조트를 고르면 액티비티 비용 절감</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-family-waterpark.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="플라야 무헤레스" data-state="플라야 무헤레스" data-city="플라야 무헤레스" data-cat="site" data-search="플라야 무헤레스 — 칸쿤에서 20분, 잔잔한 바다 플라야 무헤레스 플라야 무헤레스 isla mujeres ferry / playa mujeres 플라야 무헤레스는 칸쿤 북쪽의 조용한 해변 지역입니다. 파도가 잔잔하고 대형 리조트가 모여 있습니다. 플라야 무헤레스 칸쿤 북쪽 해변">
+      <div>
+        <div class="badge-row"><span class="badge">플라야 무헤레스</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/cancun-playa-mujeres.html" style="color:inherit;text-decoration:none;">플라야 무헤레스 해변</a></h3>
+        <p>플라야 무헤레스는 칸쿤 북쪽의 조용한 해변 지역입니다. 파도가 잔잔하고 대형 리조트가 모여 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Isla Mujeres Ferry / Playa Mujeres</div>
+        <div><strong>포인트:</strong> 칸쿤보다 조용하고 가격은 비슷</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-playa-mujeres.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="플라야 무헤레스" data-state="플라야 무헤레스" data-city="플라야 무헤레스" data-cat="hotel" data-search="플라야 무헤레스 리조트 — 올인클루시브 선택 기준 리조트 플라야 무헤레스 atelier / dreams playa mujeres / trs 플라야 무헤레스에는 아틀리에·드림스·trs 등 대형 리조트가 있습니다. 조용한 휴양에 적합합니다. 플라야 무헤레스 리조트 아틀리에 드림스">
+      <div>
+        <div class="badge-row"><span class="badge">리조트</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/cancun-playa-mujeres-hotel.html" style="color:inherit;text-decoration:none;">플라야 무헤레스 리조트</a></h3>
+        <p>플라야 무헤레스에는 아틀리에·드림스·TRS 등 대형 리조트가 있습니다. 조용한 휴양에 적합합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Atelier / Dreams Playa Mujeres / TRS</div>
+        <div><strong>포인트:</strong> 신축 리조트는 시설 좋지만 주변 편의시설 없음</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-playa-mujeres-hotel.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="플라야 무헤레스" data-state="플라야 무헤레스" data-city="플라야 무헤레스" data-cat="site" data-search="콘토이 섬 — 하루 200명 제한 국립공원 콘토이 섬 플라야 무헤레스 isla contoy (conanp) 콘토이 섬은 멕시코 국립공원으로 하루 방문 인원이 제한됩니다. 새와 맹그로브 생태가 핵심입니다. 콘토이 섬 국립공원 투어">
+      <div>
+        <div class="badge-row"><span class="badge">콘토이 섬</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/cancun-isla-contoy.html" style="color:inherit;text-decoration:none;">콘토이 섬 투어</a></h3>
+        <p>콘토이 섬은 멕시코 국립공원으로 하루 방문 인원이 제한됩니다. 새와 맹그로브 생태가 핵심입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Isla Contoy (CONANP)</div>
+        <div><strong>포인트:</strong> 투어 100달러 내외, 방문 인원 제한</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-isla-contoy.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="플라야 무헤레스" data-state="플라야 무헤레스" data-city="플라야 무헤레스" data-cat="transport" data-search="푸에르토 후아레스 페리 — 여인의 섬 가는 법 페리 플라야 무헤레스 ultramar / gran puerto 여인의 섬으로 가는 페리는 푸에르토 후아레스(gran puerto)에서 출발합니다. 20분 거리입니다. 푸에르토 후아레스 페리 여인의 섬">
+      <div>
+        <div class="badge-row"><span class="badge">페리</span><span class="badge ok">공항 픽업·교통</span></div>
+        <h3><a href="guides/cancun-playa-mujeres-ferry.html" style="color:inherit;text-decoration:none;">푸에르토 후아레스 페리</a></h3>
+        <p>여인의 섬으로 가는 페리는 푸에르토 후아레스(Gran Puerto)에서 출발합니다. 20분 거리입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Ultramar / Gran Puerto</div>
+        <div><strong>포인트:</strong> 페리 왕복 500페소 내외, 20분</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-playa-mujeres-ferry.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="플라야 무헤레스" data-state="플라야 무헤레스" data-city="플라야 무헤레스" data-cat="tour" data-search="플라야 무헤레스 저녁 — 리조트 밖 식당 찾기 저녁 플라야 무헤레스 playa mujeres 지역 플라야 무헤레스는 리조트 중심 지역이라 외부 식당이 적습니다. 저녁은 리조트 내 레스토랑 예약이 현실적입니다. 플라야 무헤레스 저녁 레스토랑">
+      <div>
+        <div class="badge-row"><span class="badge">저녁</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/cancun-playa-mujeres-nightlife.html" style="color:inherit;text-decoration:none;">플라야 무헤레스 저녁</a></h3>
+        <p>플라야 무헤레스는 리조트 중심 지역이라 외부 식당이 적습니다. 저녁은 리조트 내 레스토랑 예약이 현실적입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Playa Mujeres 지역</div>
+        <div><strong>포인트:</strong> 리조트 외식은 비싸고 선택지가 적음</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-playa-mujeres-nightlife.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="플라야 무헤레스" data-state="플라야 무헤레스" data-city="플라야 무헤레스" data-cat="site" data-search="플라야 무헤레스 해변 — 조류와 산책로 해변 플라야 무헤레스 playa mujeres 플라야 무헤레스 해변은 모래가 곱고 물이 잔잔합니다. 리조트 구역과 공공 구역이 나뉩니다. 플라야 무헤레스 해변 산책">
+      <div>
+        <div class="badge-row"><span class="badge">해변</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/cancun-playa-mujeres-beach.html" style="color:inherit;text-decoration:none;">플라야 무헤레스 해변</a></h3>
+        <p>플라야 무헤레스 해변은 모래가 곱고 물이 잔잔합니다. 리조트 구역과 공공 구역이 나뉩니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Playa Mujeres</div>
+        <div><strong>포인트:</strong> 무료 공공 해변 구역 확인</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-playa-mujeres-beach.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="플라야 무헤레스" data-state="플라야 무헤레스" data-city="플라야 무헤레스" data-cat="tour" data-search="플라야 무헤레스에서 여인의 섬 당일치기 당일치기 플라야 무헤레스 ultramar / 투어사 플라야 무헤레스에서 여인의 섬까지는 차로 20분+페리 20분입니다. 자유여행이 투어보다 저렴합니다. 여인의 섬 당일치기 골프카트">
+      <div>
+        <div class="badge-row"><span class="badge">당일치기</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/cancun-playa-mujeres-day-trip.html" style="color:inherit;text-decoration:none;">플라야 무헤레스 당일치기</a></h3>
+        <p>플라야 무헤레스에서 여인의 섬까지는 차로 20분+페리 20분입니다. 자유여행이 투어보다 저렴합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Ultramar / 투어사</div>
+        <div><strong>포인트:</strong> 페리+골프카트 자유여행이 투어보다 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-playa-mujeres-day-trip.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="플라야 무헤레스" data-state="플라야 무헤레스" data-city="플라야 무헤레스" data-cat="money" data-search="플라야 무헤레스 식비 — 올인클루시브 vs 외식 식사 플라야 무헤레스 지역 식당 플라야 무헤레스 주변 외식은 선택지가 적고 비쌉니다. 올인클루시브 포함 식사가 실속입니다. 플라야 무헤레스 식비 올인클루시브">
+      <div>
+        <div class="badge-row"><span class="badge">식사</span><span class="badge ok">팁·결제·안전</span></div>
+        <h3><a href="guides/cancun-playa-mujeres-food.html" style="color:inherit;text-decoration:none;">플라야 무헤레스 식비</a></h3>
+        <p>플라야 무헤레스 주변 외식은 선택지가 적고 비쌉니다. 올인클루시브 포함 식사가 실속입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> 지역 식당</div>
+        <div><strong>포인트:</strong> 외식 1인 20~35달러, 올인클루시브가 유리</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-playa-mujeres-food.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="리비에라 마야" data-state="리비에라 마야" data-city="리비에라 마야" data-cat="site" data-search="아쿠말 — 거북이와 함께 스노클하는 조건 아쿠말 리비에라 마야 akumal (생태보호구역) 아쿠말 해변은 바다거북이 해초를 먹는 곳입니다. 보호구역이라 가이드 없이 입수할 수 없습니다. 아쿠말 거북이 스노클 리비에라마야">
+      <div>
+        <div class="badge-row"><span class="badge">아쿠말</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/rm-akumal.html" style="color:inherit;text-decoration:none;">아쿠말 거북이 스노클</a></h3>
+        <p>아쿠말 해변은 바다거북이 해초를 먹는 곳입니다. 보호구역이라 가이드 없이 입수할 수 없습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Akumal (생태보호구역)</div>
+        <div><strong>포인트:</strong> 가이드 동반 필수 구역, 1인 400~700페소</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/rm-akumal.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="리비에라 마야" data-state="리비에라 마야" data-city="리비에라 마야" data-cat="park" data-search="셀하(xel-há) — 올인클루시브 자연공원 예약 셀하 리비에라 마야 grupo xcaret (xel-há) 셀하는 라군과 바다가 만나는 자연 수족관입니다. 스노클·튜빙·식사가 포함된 올인클루시브형 공원입니다. 셀하 xel-ha 공원 할인 예약">
+      <div>
+        <div class="badge-row"><span class="badge">셀하</span><span class="badge ok">테마파크</span></div>
+        <h3><a href="guides/rm-xel-ha.html" style="color:inherit;text-decoration:none;">셀하(Xel-Há) 공원</a></h3>
+        <p>셀하는 라군과 바다가 만나는 자연 수족관입니다. 스노클·튜빙·식사가 포함된 올인클루시브형 공원입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Grupo Xcaret (Xel-Há)</div>
+        <div><strong>포인트:</strong> 21일 전 예매 15%, 2파크 콤보 최대 25% 할인</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/rm-xel-ha.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="리비에라 마야" data-state="리비에라 마야" data-city="리비에라 마야" data-cat="park" data-search="익스플로르 — 지하 강 래프팅과 atv 익스플로르 리비에라 마야 grupo xcaret (xplor) 익스플로르는 지하 강 래프팅·짚라인·atv가 포함된 액티비티 공원입니다. 체력 소모가 큽니다. 익스플로르 xplor 액티비티 공원">
+      <div>
+        <div class="badge-row"><span class="badge">익스플로르</span><span class="badge ok">테마파크</span></div>
+        <h3><a href="guides/rm-xplor.html" style="color:inherit;text-decoration:none;">익스플로르(Xplor)</a></h3>
+        <p>익스플로르는 지하 강 래프팅·짚라인·ATV가 포함된 액티비티 공원입니다. 체력 소모가 큽니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Grupo Xcaret (Xplor)</div>
+        <div><strong>포인트:</strong> Xplor Fuego 야간권이 주간보다 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/rm-xplor.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="리비에라 마야" data-state="리비에라 마야" data-city="리비에라 마야" data-cat="park" data-search="센세스 — 감각 체험 공원과 아이 동반 센세스 리비에라 마야 grupo xcaret (xenses) 센세스는 착시·감각 체험 위주의 공원입니다. 물놀이 비중이 적어 아이·어른 모두 즐깁니다. 센세스 xenses 감각 공원">
+      <div>
+        <div class="badge-row"><span class="badge">센세스</span><span class="badge ok">테마파크</span></div>
+        <h3><a href="guides/rm-xenses.html" style="color:inherit;text-decoration:none;">센세스(Xenses)</a></h3>
+        <p>센세스는 착시·감각 체험 위주의 공원입니다. 물놀이 비중이 적어 아이·어른 모두 즐깁니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Grupo Xcaret (Xenses)</div>
+        <div><strong>포인트:</strong> 반나절 코스, 오후권 할인</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/rm-xenses.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="리비에라 마야" data-state="리비에라 마야" data-city="리비에라 마야" data-cat="park" data-search="쇼시밀코 — 밤에 즐기는 보트 파티와 멕시코 음악 쇼시밀코 리비에라 마야 grupo xcaret (xoximilco) 쇼시밀코는 밤에 보트를 타고 멕시코 음악·음식·술을 즐기는 프로그램입니다. 쇼시밀코 xoximilco 야간 보트">
+      <div>
+        <div class="badge-row"><span class="badge">쇼시밀코</span><span class="badge ok">테마파크</span></div>
+        <h3><a href="guides/rm-xoximilco.html" style="color:inherit;text-decoration:none;">쇼시밀코(밤 유람)</a></h3>
+        <p>쇼시밀코는 밤에 보트를 타고 멕시코 음악·음식·술을 즐기는 프로그램입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Grupo Xcaret (Xoximilco)</div>
+        <div><strong>포인트:</strong> 성인 중심, 음료 포함</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/rm-xoximilco.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="리비에라 마야" data-state="리비에라 마야" data-city="리비에라 마야" data-cat="park" data-search="제노테스(xenotes) — 세노테 4곳 스노클 투어 세노테 투어 리비에라 마야 grupo xcaret (xenotes) 네 가지 형태의 세노테(동굴·개방형·반개방형·고대)를 하루에 도는 투어입니다. 제노테스 xenotes 세노테 투어">
+      <div>
+        <div class="badge-row"><span class="badge">세노테 투어</span><span class="badge ok">테마파크</span></div>
+        <h3><a href="guides/rm-xenotes.html" style="color:inherit;text-decoration:none;">세노테 4곳 투어</a></h3>
+        <p>네 가지 형태의 세노테(동굴·개방형·반개방형·고대)를 하루에 도는 투어입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Grupo Xcaret (Xenotes)</div>
+        <div><strong>포인트:</strong> 픽업+식사 포함, 개별 이동보다 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/rm-xenotes.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="리비에라 마야" data-state="리비에라 마야" data-city="리비에라 마야" data-cat="park" data-search="자바지 — 짚라인·래프팅·카약 풀데이 자바지 리비에라 마야 grupo xcaret (xavage) 자바지는 모터보트·짚라인·래프팅 등 강도 높은 액티비티 공원입니다. 선택형 티켓입니다. 자바지 xavage 액티비티 공원">
+      <div>
+        <div class="badge-row"><span class="badge">자바지</span><span class="badge ok">테마파크</span></div>
+        <h3><a href="guides/rm-xavage.html" style="color:inherit;text-decoration:none;">자바지(Xavage)</a></h3>
+        <p>자바지는 모터보트·짚라인·래프팅 등 강도 높은 액티비티 공원입니다. 선택형 티켓입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Grupo Xcaret (Xavage)</div>
+        <div><strong>포인트:</strong> 액티비티 선택형 티켓, 4개 이상이 이득</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/rm-xavage.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="리비에라 마야" data-state="리비에라 마야" data-city="리비에라 마야" data-cat="park" data-search="셀카렛(xcaret) 공원 — 밤 공연까지 하루 코스 셀카렛 공원 리비에라 마야 grupo xcaret (parque xcaret) 셀카렛은 지하 강·동물원·해변·밤 공연이 모두 있는 대형 공원입니다. 하루 종일 필요합니다. 셀카렛 xcaret 공원 공연">
+      <div>
+        <div class="badge-row"><span class="badge">셀카렛 공원</span><span class="badge ok">테마파크</span></div>
+        <h3><a href="guides/rm-xcaret-park.html" style="color:inherit;text-decoration:none;">셀카렛 본공원</a></h3>
+        <p>셀카렛은 지하 강·동물원·해변·밤 공연이 모두 있는 대형 공원입니다. 하루 종일 필요합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Grupo Xcaret (Parque Xcaret)</div>
+        <div><strong>포인트:</strong> Plus 패스(식사·락커 포함)가 개별 결제보다 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/rm-xcaret-park.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="리비에라 마야" data-state="리비에라 마야" data-city="리비에라 마야" data-cat="site" data-search="푸에르토 모렐로스 — 페리와 조용한 해변 푸에르토 모렐로스 리비에라 마야 puerto morelos 푸에르토 모렐로스는 작은 어촌 마을입니다. 리프가 가까워 해변 스노클이 가능합니다. 푸에르토 모렐로스 리프 스노클">
+      <div>
+        <div class="badge-row"><span class="badge">푸에르토 모렐로스</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/rm-puerto-morelos.html" style="color:inherit;text-decoration:none;">푸에르토 모렐로스</a></h3>
+        <p>푸에르토 모렐로스는 작은 어촌 마을입니다. 리프가 가까워 해변 스노클이 가능합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Puerto Morelos</div>
+        <div><strong>포인트:</strong> 칸쿤보다 조용하고 숙박비 20% 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/rm-puerto-morelos.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="리비에라 마야" data-state="리비에라 마야" data-city="리비에라 마야" data-cat="hotel" data-search="바르셀로 리비에라 마야 — 가족·성인 구역 분리 바르셀로 리비에라 마야 barceló hotels 바르셀로는 대형 올인클루시브 체인으로, 가족형과 성인 전용(adults only) 구역이 나뉩니다. 바르셀로 리비에라마야 올인클루시브">
+      <div>
+        <div class="badge-row"><span class="badge">바르셀로</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/rm-barcelo.html" style="color:inherit;text-decoration:none;">바르셀로 리비에라</a></h3>
+        <p>바르셀로는 대형 올인클루시브 체인으로, 가족형과 성인 전용(Adults Only) 구역이 나뉩니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Barceló Hotels</div>
+        <div><strong>포인트:</strong> Barceló Rewards 무료 가입으로 요금 할인</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/rm-barcelo.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="리비에라 마야" data-state="리비에라 마야" data-city="리비에라 마야" data-cat="hotel" data-search="그랜드 팔라디움 — 대형 리조트 동선과 예약 그랜드 팔라디움 리비에라 마야 grand palladium riviera maya 그랜드 팔라디움은 여러 구역이 연결된 대형 리조트입니다. 구역별 혜택과 이동 거리를 확인해야 합니다. 그랜드 팔라디움 리비에라마야">
+      <div>
+        <div class="badge-row"><span class="badge">그랜드 팔라디움</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/rm-grand-palladium.html" style="color:inherit;text-decoration:none;">그랜드 팔라디움</a></h3>
+        <p>그랜드 팔라디움은 여러 구역이 연결된 대형 리조트입니다. 구역별 혜택과 이동 거리를 확인해야 합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Grand Palladium Riviera Maya</div>
+        <div><strong>포인트:</strong> 패밀리 셀렉션 vs 화이트 샌드 차이 확인</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/rm-grand-palladium.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="리비에라 마야" data-state="리비에라 마야" data-city="리비에라 마야" data-cat="site" data-search="리비에라 마야 세노테 — 렌터카로 도는 3곳 세노테 로드 리비에라 마야 cenotes riviera maya 툴룸-코바 사이 도로에 세노테가 밀집해 있습니다. 렌터카로 3곳을 도는 코스가 효율적입니다. 리비에라마야 세노테 렌터카 코스">
+      <div>
+        <div class="badge-row"><span class="badge">세노테 로드</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/rm-cenote-route.html" style="color:inherit;text-decoration:none;">세노테 로드 드라이브</a></h3>
+        <p>툴룸-코바 사이 도로에 세노테가 밀집해 있습니다. 렌터카로 3곳을 도는 코스가 효율적입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cenotes Riviera Maya</div>
+        <div><strong>포인트:</strong> 입장 150~350페소, 렌터카로 이동</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/rm-cenote-route.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="리비에라 마야" data-state="리비에라 마야" data-city="리비에라 마야" data-cat="hotel" data-search="리비에라 마야 리조트 — 자사몰 vs 여행사 비교법 리조트 비교 리비에라 마야 각 리조트 공식몰 리비에라 마야 리조트는 여행사 패키지가 많지만, 항공 직구+자사몰 예약이 더 유연하고 저렴한 경우가 있습니다. 리비에라마야 리조트 자사몰 비교">
+      <div>
+        <div class="badge-row"><span class="badge">리조트 비교</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/rm-resort-compare.html" style="color:inherit;text-decoration:none;">리비에라 마야 리조트 비교</a></h3>
+        <p>리비에라 마야 리조트는 여행사 패키지가 많지만, 항공 직구+자사몰 예약이 더 유연하고 저렴한 경우가 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> 각 리조트 공식몰</div>
+        <div><strong>포인트:</strong> 항공+호텔 패키지 대신 항공 직구+호텔 자사몰</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/rm-resort-compare.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="툴룸" data-state="툴룸" data-city="툴룸" data-cat="site" data-search="툴룸 유적 — 절벽 위 마야 도시와 입장 시간 툴룸 유적 툴룸 inah tulum 카리브해 절벽 위에 세워진 마야 유적입니다. 오전 일찍 가야 단체관광객을 피할 수 있습니다. 툴룸 유적 마야 절벽 입장">
+      <div>
+        <div class="badge-row"><span class="badge">툴룸 유적</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/tulum-ruins.html" style="color:inherit;text-decoration:none;">툴룸 유적</a></h3>
+        <p>카리브해 절벽 위에 세워진 마야 유적입니다. 오전 일찍 가야 단체관광객을 피할 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> INAH Tulum</div>
+        <div><strong>포인트:</strong> 입장 95페소, 오전 8시 개장 직후</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/tulum-ruins.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="툴룸" data-state="툴룸" data-city="툴룸" data-cat="site" data-search="툴룸 비치클럽 — 최소 주문과 예약 비치클럽 툴룸 tulum beach clubs 툴룸 해변은 비치클럽이 점령하고 있습니다. 무료 공공 해변은 적고, 클럽은 최소 주문이 있습니다. 툴룸 비치클럽 최소주문 예약">
+      <div>
+        <div class="badge-row"><span class="badge">비치클럽</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/tulum-beach-clubs.html" style="color:inherit;text-decoration:none;">툴룸 비치클럽</a></h3>
+        <p>툴룸 해변은 비치클럽이 점령하고 있습니다. 무료 공공 해변은 적고, 클럽은 최소 주문이 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Tulum Beach Clubs</div>
+        <div><strong>포인트:</strong> 최소 주문 500~1,500페소, 예약 필수</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/tulum-beach-clubs.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="툴룸" data-state="툴룸" data-city="툴룸" data-cat="site" data-search="툴룸 세노테 — 그란 세노테·칼라베라 비교 세노테 툴룸 gran cenote / cenote calavera 툴룸 시내 근처에 세노테가 여러 곳 있습니다. 그란 세노테는 거북이, 칼라베라는 독특한 구멍 구조로 유명합니다. 툴룸 세노테 그란세노테 칼라베라">
+      <div>
+        <div class="badge-row"><span class="badge">세노테</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/tulum-cenotes.html" style="color:inherit;text-decoration:none;">툴룸 세노테 3곳</a></h3>
+        <p>툴룸 시내 근처에 세노테가 여러 곳 있습니다. 그란 세노테는 거북이, 칼라베라는 독특한 구멍 구조로 유명합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Gran Cenote / Cenote Calavera</div>
+        <div><strong>포인트:</strong> 입장 250~500페소, 오전이 한적</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/tulum-cenotes.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="툴룸" data-state="툴룸" data-city="툴룸" data-cat="hotel" data-search="툴룸 부티크 호텔 — 전기·물 사정 확인 부티크 호텔 툴룸 tulum boutique hotels 툴룸 해변 구역 부티크 호텔은 발전기·태양광을 쓰는 곳이 많아 에어컨·온수가 약할 수 있습니다. 툴룸 부티크 호텔 해변 숙소">
+      <div>
+        <div class="badge-row"><span class="badge">부티크 호텔</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/tulum-boutique.html" style="color:inherit;text-decoration:none;">툴룸 부티크 호텔</a></h3>
+        <p>툴룸 해변 구역 부티크 호텔은 발전기·태양광을 쓰는 곳이 많아 에어컨·온수가 약할 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Tulum Boutique Hotels</div>
+        <div><strong>포인트:</strong> 해변 구역 호텔은 전력·온수 불안정, 시내가 안정적</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/tulum-boutique.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="툴룸" data-state="툴룸" data-city="툴룸" data-cat="site" data-search="바칼라르 — 7색 호수와 1박 코스 바칼라르 툴룸 bacalar (pueblo mágico) 바칼라르는 물색이 여러 단계로 변하는 석호 마을입니다. 툴룸에서 차로 2시간 거리입니다. 바칼라르 석호 7색 호수">
+      <div>
+        <div class="badge-row"><span class="badge">바칼라르</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/tulum-bacalar.html" style="color:inherit;text-decoration:none;">바칼라르 호수</a></h3>
+        <p>바칼라르는 물색이 여러 단계로 변하는 석호 마을입니다. 툴룸에서 차로 2시간 거리입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Bacalar (Pueblo Mágico)</div>
+        <div><strong>포인트:</strong> 툴룸에서 2시간, 1박 권장</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/tulum-bacalar.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="툴룸" data-state="툴룸" data-city="툴룸" data-cat="site" data-search="시안칸 — 세계유산 생물권 투어 시안칸 툴룸 sian ka&#x27;an (conanp) 시안칸은 맹그로브·석호·마야 유적이 있는 생물권보호구역입니다. 허가된 투어만 입장합니다. 시안칸 생물권 투어 툴룸">
+      <div>
+        <div class="badge-row"><span class="badge">시안칸</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/tulum-sian-kaan.html" style="color:inherit;text-decoration:none;">시안칸 생물권</a></h3>
+        <p>시안칸은 맹그로브·석호·마야 유적이 있는 생물권보호구역입니다. 허가된 투어만 입장합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Sian Ka&#x27;an (CONANP)</div>
+        <div><strong>포인트:</strong> 투어 100~150달러, 허가 가이드만 입장</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/tulum-sian-kaan.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="툴룸" data-state="툴룸" data-city="툴룸" data-cat="tour" data-search="툴룸 요가 — 해변 클래스와 워크인 요가·웰니스 툴룸 tulum yoga studios 툴룸은 요가·웰니스 여행지로 유명합니다. 해변 스튜디오에서 일출 클래스가 열립니다. 툴룸 요가 해변 클래스">
+      <div>
+        <div class="badge-row"><span class="badge">요가·웰니스</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/tulum-yoga.html" style="color:inherit;text-decoration:none;">툴룸 요가</a></h3>
+        <p>툴룸은 요가·웰니스 여행지로 유명합니다. 해변 스튜디오에서 일출 클래스가 열립니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Tulum Yoga Studios</div>
+        <div><strong>포인트:</strong> 1회 250~400페소, 아침 클래스</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/tulum-yoga.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="툴룸" data-state="툴룸" data-city="툴룸" data-cat="tour" data-search="툴룸 먹거리 — 시내 타코 거리와 가격 먹거리 툴룸 tulum centro 툴룸 해변 식당은 비싸고, 시내(센트로) 타코 거리는 저렴합니다. 같은 재료로 3배 차이가 납니다. 툴룸 타코 세비체 시내 맛집">
+      <div>
+        <div class="badge-row"><span class="badge">먹거리</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/tulum-food.html" style="color:inherit;text-decoration:none;">툴룸 타코·세비체</a></h3>
+        <p>툴룸 해변 식당은 비싸고, 시내(센트로) 타코 거리는 저렴합니다. 같은 재료로 3배 차이가 납니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Tulum Centro</div>
+        <div><strong>포인트:</strong> 시내 타코 30~50페소, 해변은 3배</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/tulum-food.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="툴룸" data-state="툴룸" data-city="툴룸" data-cat="site" data-search="코바 — 자전거로 도는 정글 속 유적 코바 유적 툴룸 inah cobá 코바는 정글 속에 넓게 퍼진 유적입니다. 자전거로 돌면 2시간에 주요 피라미드를 볼 수 있습니다. 코바 유적 자전거 툴룸 근교">
+      <div>
+        <div class="badge-row"><span class="badge">코바 유적</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/tulum-coba.html" style="color:inherit;text-decoration:none;">코바 유적</a></h3>
+        <p>코바는 정글 속에 넓게 퍼진 유적입니다. 자전거로 돌면 2시간에 주요 피라미드를 볼 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> INAH Cobá</div>
+        <div><strong>포인트:</strong> 입장 95페소, 자전거 대여 100페소</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/tulum-coba.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="툴룸" data-state="툴룸" data-city="툴룸" data-cat="transport" data-search="트렌 마야 — 툴룸-칸쿤 공항 연결 트렌 마야 툴룸 tren maya 트렌 마야는 유카탄 반도를 잇는 철도입니다. 칸쿤 공항과 툴룸을 연결합니다. 트렌마야 툴룸 칸쿤공항 기차">
+      <div>
+        <div class="badge-row"><span class="badge">트렌 마야</span><span class="badge ok">공항 픽업·교통</span></div>
+        <h3><a href="guides/tulum-tren-maya.html" style="color:inherit;text-decoration:none;">트렌 마야 기차</a></h3>
+        <p>트렌 마야는 유카탄 반도를 잇는 철도입니다. 칸쿤 공항과 툴룸을 연결합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Tren Maya</div>
+        <div><strong>포인트:</strong> 공항-툴룸 구간 항공료보다 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/tulum-tren-maya.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="툴룸" data-state="툴룸" data-city="툴룸" data-cat="tour" data-search="툴룸 주변 투어 — 유적+세노테 조합 고르기 투어 툴룸 tulum tours 툴룸 반나절 투어는 유적·세노테·해변을 묶습니다. 조합에 따라 이동 시간이 크게 다릅니다. 툴룸 투어 유적 세노테 조합">
+      <div>
+        <div class="badge-row"><span class="badge">투어</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/tulum-pdc-tour.html" style="color:inherit;text-decoration:none;">툴룸 주변 투어</a></h3>
+        <p>툴룸 반나절 투어는 유적·세노테·해변을 묶습니다. 조합에 따라 이동 시간이 크게 다릅니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Tulum Tours</div>
+        <div><strong>포인트:</strong> 유적+세노테 콤보가 개별 예약보다 20% 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/tulum-pdc-tour.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="플라야 델 카르멘" data-state="플라야 델 카르멘" data-city="플라야 델 카르멘" data-cat="tour" data-search="플라야 델 카르멘 5번가 — 야간 산책과 가격대 5번가 플라야 델 카르멘 quinta avenida 플라야 델 카르멘의 중심 거리입니다. 식당·상점·바가 이어지고 밤늦게까지 활기찹니다. 플라야델카르멘 5번가 거리">
+      <div>
+        <div class="badge-row"><span class="badge">5번가</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/pdc-5th-avenue.html" style="color:inherit;text-decoration:none;">5번가 거리</a></h3>
+        <p>플라야 델 카르멘의 중심 거리입니다. 식당·상점·바가 이어지고 밤늦게까지 활기찹니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Quinta Avenida</div>
+        <div><strong>포인트:</strong> 입구보다 골목 안쪽이 20~30% 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/pdc-5th-avenue.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="플라야 델 카르멘" data-state="플라야 델 카르멘" data-city="플라야 델 카르멘" data-cat="transport" data-search="플라야 델 카르멘-코즈멜 페리 — 45분 노선 코즈멜 페리 플라야 델 카르멘 ultramar / winjet 플라야 델 카르멘 부두에서 코즈멜까지 페리로 45분입니다. 코즈멜 스노클 당일치기가 가능합니다. 플라야 코즈멜 페리 울트라마">
+      <div>
+        <div class="badge-row"><span class="badge">코즈멜 페리</span><span class="badge ok">공항 픽업·교통</span></div>
+        <h3><a href="guides/pdc-ferry-cozumel.html" style="color:inherit;text-decoration:none;">코즈멜 페리</a></h3>
+        <p>플라야 델 카르멘 부두에서 코즈멜까지 페리로 45분입니다. 코즈멜 스노클 당일치기가 가능합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Ultramar / Winjet</div>
+        <div><strong>포인트:</strong> 왕복 500페소, 코즈멜 당일치기</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/pdc-ferry-cozumel.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="플라야 델 카르멘" data-state="플라야 델 카르멘" data-city="플라야 델 카르멘" data-cat="hotel" data-search="플라야 델 카르멘 숙소 — 5번가 vs 해변 숙소 플라야 델 카르멘 playa del carmen hotels 플라야 델 카르멘은 5번가 중심가와 해변 구역으로 나뉩니다. 중심가는 편리하지만 밤에 시끄럽습니다. 플라야델카르멘 숙소 5번가">
+      <div>
+        <div class="badge-row"><span class="badge">숙소</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/pdc-hotel.html" style="color:inherit;text-decoration:none;">플라야 델 카르멘 숙소</a></h3>
+        <p>플라야 델 카르멘은 5번가 중심가와 해변 구역으로 나뉩니다. 중심가는 편리하지만 밤에 시끄럽습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Playa del Carmen Hotels</div>
+        <div><strong>포인트:</strong> 5번가 블록 안쪽이 조용하고 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/pdc-hotel.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="플라야 델 카르멘" data-state="플라야 델 카르멘" data-city="플라야 델 카르멘" data-cat="transport" data-search="플라야 델 카르멘에서 셀카렛 공원 가기 셀카렛 이동 플라야 델 카르멘 grupo xcaret 셔틀 플라야 델 카르멘에서 셀카렛 공원까지 차로 20분입니다. 공원 셔틀을 예약하면 왕복이 편합니다. 플라야 셀카렛 셔틀 이동">
+      <div>
+        <div class="badge-row"><span class="badge">셀카렛 이동</span><span class="badge ok">공항 픽업·교통</span></div>
+        <h3><a href="guides/pdc-xcaret-shuttle.html" style="color:inherit;text-decoration:none;">셀카렛 셔틀</a></h3>
+        <p>플라야 델 카르멘에서 셀카렛 공원까지 차로 20분입니다. 공원 셔틀을 예약하면 왕복이 편합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Grupo Xcaret 셔틀</div>
+        <div><strong>포인트:</strong> 공원 셔틀이 개별 택시보다 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/pdc-xcaret-shuttle.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="플라야 델 카르멘" data-state="플라야 델 카르멘" data-city="플라야 델 카르멘" data-cat="money" data-search="플라야 델 카르멘 장보기 — 월마트·시장 가격 장보기 플라야 델 카르멘 walmart / mercado 플라야 델 카르멘에는 대형 마트와 현지 시장이 있습니다. 물·과일·간식은 마트에서 사는 것이 저렴합니다. 플라야델카르멘 장보기 마트 시장">
+      <div>
+        <div class="badge-row"><span class="badge">장보기</span><span class="badge ok">팁·결제·안전</span></div>
+        <h3><a href="guides/pdc-grocery.html" style="color:inherit;text-decoration:none;">플라야 장보기</a></h3>
+        <p>플라야 델 카르멘에는 대형 마트와 현지 시장이 있습니다. 물·과일·간식은 마트에서 사는 것이 저렴합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Walmart / Mercado</div>
+        <div><strong>포인트:</strong> 대형마트가 5번가보다 40% 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/pdc-grocery.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="플라야 델 카르멘" data-state="플라야 델 카르멘" data-city="플라야 델 카르멘" data-cat="site" data-search="플라야 델 카르멘 세노테 — 반나절 3곳 세노테 플라야 델 카르멘 riviera maya cenotes 플라야 델 카르멘 주변에 세노테가 많습니다. 반나절 투어로 3곳을 도는 상품이 일반적입니다. 플라야 세노테 반나절 투어">
+      <div>
+        <div class="badge-row"><span class="badge">세노테</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/pdc-cenote-tour.html" style="color:inherit;text-decoration:none;">플라야 세노테 투어</a></h3>
+        <p>플라야 델 카르멘 주변에 세노테가 많습니다. 반나절 투어로 3곳을 도는 상품이 일반적입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Riviera Maya Cenotes</div>
+        <div><strong>포인트:</strong> 반나절 투어 40~60달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/pdc-cenote-tour.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="플라야 델 카르멘" data-state="플라야 델 카르멘" data-city="플라야 델 카르멘" data-cat="site" data-search="플라야 델 카르멘 비치클럽 — 최소 주문 비교 비치클럽 플라야 델 카르멘 playa del carmen beach clubs 플라야 델 카르멘 해변은 비치클럽이 많습니다. 최소 주문 금액과 선베드 조건이 다릅니다. 플라야델카르멘 비치클럽 최소주문">
+      <div>
+        <div class="badge-row"><span class="badge">비치클럽</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/pdc-beach-club.html" style="color:inherit;text-decoration:none;">플라야 비치클럽</a></h3>
+        <p>플라야 델 카르멘 해변은 비치클럽이 많습니다. 최소 주문 금액과 선베드 조건이 다릅니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Playa del Carmen Beach Clubs</div>
+        <div><strong>포인트:</strong> 최소 주문 300~800페소, 평일 할인</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/pdc-beach-club.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="코스타 무헤레스" data-state="코스타 무헤레스" data-city="코스타 무헤레스" data-cat="hotel" data-search="코스타 무헤레스 — 조용한 올인클루시브 리조트 코스타 무헤레스 costa mujeres resorts 코스타 무헤레스는 칸쿤 북쪽 해안의 조용한 리조트 지역입니다. 가격이 상대적으로 낮습니다. 코스타무헤레스 리조트 올인클루시브">
+      <div>
+        <div class="badge-row"><span class="badge">리조트</span><span class="badge ok">올인클루시브 호텔</span></div>
+        <h3><a href="guides/costa-mujeres-hotel.html" style="color:inherit;text-decoration:none;">코스타 무헤레스 리조트</a></h3>
+        <p>코스타 무헤레스는 칸쿤 북쪽 해안의 조용한 리조트 지역입니다. 가격이 상대적으로 낮습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Costa Mujeres Resorts</div>
+        <div><strong>포인트:</strong> 칸쿤보다 20~30% 저렴하고 한적</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/costa-mujeres-hotel.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="코스타 무헤레스" data-state="코스타 무헤레스" data-city="코스타 무헤레스" data-cat="transport" data-search="코스타 무헤레스 교통 — 공항·여인의 섬 접근 페리·이동 코스타 무헤레스 ultramar / 공항 셔틀 코스타 무헤레스는 공항에서 30분, 여인의 섬 페리 터미널에서 20분 거리입니다. 코스타무헤레스 공항 셔틀 여인의섬">
+      <div>
+        <div class="badge-row"><span class="badge">페리·이동</span><span class="badge ok">공항 픽업·교통</span></div>
+        <h3><a href="guides/costa-mujeres-ferry.html" style="color:inherit;text-decoration:none;">코스타 무헤레스 이동</a></h3>
+        <p>코스타 무헤레스는 공항에서 30분, 여인의 섬 페리 터미널에서 20분 거리입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Ultramar / 공항 셔틀</div>
+        <div><strong>포인트:</strong> 공항 셔틀 사전 예약으로 30% 절약</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/costa-mujeres-ferry.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="코스타 무헤레스" data-state="코스타 무헤레스" data-city="코스타 무헤레스" data-cat="site" data-search="코스타 무헤레스 해변 — 파도와 산책 해변 코스타 무헤레스 costa mujeres 코스타 무헤레스 해변은 파도가 잔잔하고 모래가 고운 편입니다. 리조트별 해변 구역이 나뉩니다. 코스타무헤레스 해변 산책">
+      <div>
+        <div class="badge-row"><span class="badge">해변</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/costa-mujeres-beach.html" style="color:inherit;text-decoration:none;">코스타 무헤레스 해변</a></h3>
+        <p>코스타 무헤레스 해변은 파도가 잔잔하고 모래가 고운 편입니다. 리조트별 해변 구역이 나뉩니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Costa Mujeres</div>
+        <div><strong>포인트:</strong> 리조트 해변 무료, 공공 구역 확인</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/costa-mujeres-beach.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="여인의 섬·코즈멜" data-state="여인의 섬·코즈멜" data-city="여인의 섬·코즈멜" data-cat="site" data-search="여인의 섬 플라야 노르테 — 섬에서 가장 잔잔한 해변 플라야 노르테 여인의 섬·코즈멜 isla mujeres 플라야 노르테는 섬 북쪽의 얕고 잔잔한 해변입니다. 섬에서 수영하기 가장 좋은 곳입니다. 여인의 섬 플라야노르테 해변">
+      <div>
+        <div class="badge-row"><span class="badge">플라야 노르테</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/isla-playa-norte.html" style="color:inherit;text-decoration:none;">여인의 섬 플라야 노르테</a></h3>
+        <p>플라야 노르테는 섬 북쪽의 얕고 잔잔한 해변입니다. 섬에서 수영하기 가장 좋은 곳입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Isla Mujeres</div>
+        <div><strong>포인트:</strong> 해변 무료, 선베드 대여 200페소</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/isla-playa-norte.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="여인의 섬·코즈멜" data-state="여인의 섬·코즈멜" data-city="여인의 섬·코즈멜" data-cat="transport" data-search="여인의 섬 골프카트 — 대여 조건과 일주 코스 골프카트 여인의 섬·코즈멜 isla mujeres golf cart rentals 여인의 섬은 작아 골프카트로 30분이면 일주합니다. 운전면허증과 보증금이 필요합니다. 여인의 섬 골프카트 대여 운전면허">
+      <div>
+        <div class="badge-row"><span class="badge">골프카트</span><span class="badge ok">공항 픽업·교통</span></div>
+        <h3><a href="guides/isla-golf-cart.html" style="color:inherit;text-decoration:none;">여인의 섬 골프카트</a></h3>
+        <p>여인의 섬은 작아 골프카트로 30분이면 일주합니다. 운전면허증과 보증금이 필요합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Isla Mujeres Golf Cart Rentals</div>
+        <div><strong>포인트:</strong> 1일 800~1,200페소, 4인 탑승 가능</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/isla-golf-cart.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="여인의 섬·코즈멜" data-state="여인의 섬·코즈멜" data-city="여인의 섬·코즈멜" data-cat="transport" data-search="코즈멜 페리 — 플라야에서 45분, 결항 대비 코즈멜 페리 여인의 섬·코즈멜 ultramar / winjet 코즈멜은 플라야 델 카르멘에서 페리로 45분입니다. 오후엔 파도로 결항이 생깁니다. 코즈멜 페리 플라야 45분">
+      <div>
+        <div class="badge-row"><span class="badge">코즈멜 페리</span><span class="badge ok">공항 픽업·교통</span></div>
+        <h3><a href="guides/cozumel-ferry.html" style="color:inherit;text-decoration:none;">코즈멜 페리</a></h3>
+        <p>코즈멜은 플라야 델 카르멘에서 페리로 45분입니다. 오후엔 파도로 결항이 생깁니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Ultramar / Winjet</div>
+        <div><strong>포인트:</strong> 왕복권 구매, 오전 출발이 안전</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cozumel-ferry.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="여인의 섬·코즈멜" data-state="여인의 섬·코즈멜" data-city="여인의 섬·코즈멜" data-cat="tour" data-search="코즈멜 스노클 — 팔랑카르 리프와 해변 입수 코즈멜 스노클 여인의 섬·코즈멜 cozumel reef tours 코즈멜은 카리브해 최고의 스노클 포인트입니다. 팔랑카르 리프는 보트로만 접근합니다. 코즈멜 스노클 팔랑카르 리프">
+      <div>
+        <div class="badge-row"><span class="badge">코즈멜 스노클</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/cozumel-snorkel.html" style="color:inherit;text-decoration:none;">코즈멜 스노클</a></h3>
+        <p>코즈멜은 카리브해 최고의 스노클 포인트입니다. 팔랑카르 리프는 보트로만 접근합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cozumel Reef Tours</div>
+        <div><strong>포인트:</strong> 보트 투어 50~80달러, 해변 스노클 무료</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cozumel-snorkel.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="여인의 섬·코즈멜" data-state="여인의 섬·코즈멜" data-city="여인의 섬·코즈멜" data-cat="transport" data-search="코즈멜 크루즈항 — 산미구엘 시내와 세관 크루즈항 여인의 섬·코즈멜 puerta maya / punta langosta 코즈멜에는 크루즈 부두가 여러 개 있습니다. 부두마다 시내까지 거리와 셔틀 유무가 다릅니다. 코즈멜 크루즈항 산미구엘">
+      <div>
+        <div class="badge-row"><span class="badge">크루즈항</span><span class="badge ok">공항 픽업·교통</span></div>
+        <h3><a href="guides/cozumel-cruise-port.html" style="color:inherit;text-decoration:none;">코즈멜 크루즈항</a></h3>
+        <p>코즈멜에는 크루즈 부두가 여러 개 있습니다. 부두마다 시내까지 거리와 셔틀 유무가 다릅니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Puerta Maya / Punta Langosta</div>
+        <div><strong>포인트:</strong> 항구별 시내 접근 거리 다름</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cozumel-cruise-port.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="여인의 섬·코즈멜" data-state="여인의 섬·코즈멜" data-city="여인의 섬·코즈멜" data-cat="site" data-search="푼타 수르 — 섬 남단 절벽과 마야 유적 푼타 수르 여인의 섬·코즈멜 punta sur (isla mujeres) 여인의 섬 남단 절벽 공원입니다. 마야 여신 유적과 절벽 전망이 있습니다. 여인의 섬 푼타수르 절벽 유적">
+      <div>
+        <div class="badge-row"><span class="badge">푼타 수르</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/isla-punta-sur.html" style="color:inherit;text-decoration:none;">여인의 섬 푼타 수르</a></h3>
+        <p>여인의 섬 남단 절벽 공원입니다. 마야 여신 유적과 절벽 전망이 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Punta Sur (Isla Mujeres)</div>
+        <div><strong>포인트:</strong> 입장 100페소 내외</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/isla-punta-sur.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="여인의 섬·코즈멜" data-state="여인의 섬·코즈멜" data-city="여인의 섬·코즈멜" data-cat="tour" data-search="여인의 섬 돌고래 체험 — 윤리적 선택 기준 돌고래 체험 여인의 섬·코즈멜 dolphin discovery 여인의 섬에는 돌고래 체험 시설이 있습니다. 프로그램과 사진 비용이 따로 붙습니다. 여인의 섬 돌고래 체험">
+      <div>
+        <div class="badge-row"><span class="badge">돌고래 체험</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/isla-dolphin.html" style="color:inherit;text-decoration:none;">여인의 섬 돌고래</a></h3>
+        <p>여인의 섬에는 돌고래 체험 시설이 있습니다. 프로그램과 사진 비용이 따로 붙습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Dolphin Discovery</div>
+        <div><strong>포인트:</strong> 프로그램별 100~200달러, 사진 별도</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/isla-dolphin.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="세노떼·유적" data-state="세노떼·유적" data-city="세노떼·유적" data-cat="site" data-search="치첸이트사 — 쿠쿨칸 피라미드와 입장 시간 치첸이트사 세노떼·유적 inah chichén itzá 세계 신7대 불가사의 중 하나인 마야 피라미드입니다. 정오엔 더위와 인파가 절정입니다. 치첸이트사 쿠쿨칸 입장료">
+      <div>
+        <div class="badge-row"><span class="badge">치첸이트사</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/chichen-itza.html" style="color:inherit;text-decoration:none;">치첸이트사</a></h3>
+        <p>세계 신7대 불가사의 중 하나인 마야 피라미드입니다. 정오엔 더위와 인파가 절정입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> INAH Chichén Itzá</div>
+        <div><strong>포인트:</strong> 입장 600페소 내외, 오전 8시 개장</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/chichen-itza.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="세노떼·유적" data-state="세노떼·유적" data-city="세노떼·유적" data-cat="transport" data-search="치첸이트사 투어 — 호텔 픽업과 세노테 포함 치첸 투어 세노떼·유적 취소·메이투안 투어 치첸이트사는 칸쿤에서 왕복 5시간입니다. 투어로 가면 픽업·점심·세노테가 포함됩니다. 치첸이트사 투어 픽업 세노테">
+      <div>
+        <div class="badge-row"><span class="badge">치첸 투어</span><span class="badge ok">공항 픽업·교통</span></div>
+        <h3><a href="guides/chichen-tour-pickup.html" style="color:inherit;text-decoration:none;">치첸 투어 픽업</a></h3>
+        <p>치첸이트사는 칸쿤에서 왕복 5시간입니다. 투어로 가면 픽업·점심·세노테가 포함됩니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> 취소·메이투안 투어</div>
+        <div><strong>포인트:</strong> 투어 40~60달러, 입장료 포함 여부 확인</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/chichen-tour-pickup.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="세노떼·유적" data-state="세노떼·유적" data-city="세노떼·유적" data-cat="site" data-search="도스 오호스 — 두 개의 눈, 스노클 코스 도스 오호스 세노떼·유적 cenote dos ojos 도스 오호스는 두 개의 동굴 입구가 이어진 세노테입니다. 스노클로 동굴 사이를 이동합니다. 도스오호스 세노테 스노클">
+      <div>
+        <div class="badge-row"><span class="badge">도스 오호스</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/cenote-dos-ojos.html" style="color:inherit;text-decoration:none;">도스오호스 세노테</a></h3>
+        <p>도스 오호스는 두 개의 동굴 입구가 이어진 세노테입니다. 스노클로 동굴 사이를 이동합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cenote Dos Ojos</div>
+        <div><strong>포인트:</strong> 입장 350~500페소, 스노클 장비 대여</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cenote-dos-ojos.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="세노떼·유적" data-state="세노떼·유적" data-city="세노떼·유적" data-cat="site" data-search="익킬 — 치첸이트사 옆 원형 세노테 익킬 세노떼·유적 cenote ik kil 익킬은 원형으로 뚫린 세노테로, 넝쿨이 늘어진 모습이 인상적입니다. 치첸이트사에서 5분 거리입니다. 익킬 세노테 치첸이트사">
+      <div>
+        <div class="badge-row"><span class="badge">익킬</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/cenote-ik-kil.html" style="color:inherit;text-decoration:none;">익킬 세노테</a></h3>
+        <p>익킬은 원형으로 뚫린 세노테로, 넝쿨이 늘어진 모습이 인상적입니다. 치첸이트사에서 5분 거리입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cenote Ik Kil</div>
+        <div><strong>포인트:</strong> 입장 250페소, 치첸 투어 코스에 포함</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cenote-ik-kil.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="세노떼·유적" data-state="세노떼·유적" data-city="세노떼·유적" data-cat="site" data-search="그란 세노테 — 툴룸 근처 거북이 세노테 그란 세노테 세노떼·유적 gran cenote 툴룸 시내에서 5분 거리的大型 세노테입니다. 동굴과 개방 구역이 이어지고 거북이가 삽니다. 그란세노테 툴룸 거북이">
+      <div>
+        <div class="badge-row"><span class="badge">그란 세노테</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/gran-cenote.html" style="color:inherit;text-decoration:none;">그란 세노테</a></h3>
+        <p>툴룸 시내에서 5분 거리的大型 세노테입니다. 동굴과 개방 구역이 이어지고 거북이가 삽니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Gran Cenote</div>
+        <div><strong>포인트:</strong> 입장 500페소, 오전 방문</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/gran-cenote.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="세노떼·유적" data-state="세노떼·유적" data-city="세노떼·유적" data-cat="site" data-search="욱스말 — 푸크 양식 마야 유적 욱스말 세노떼·유적 inah uxmal 욱스말은 푸크 양식의 곡선 건축이 특징인 유적입니다. 치첸이트사보다 한적합니다. 욱스말 유적 푸크 양식">
+      <div>
+        <div class="badge-row"><span class="badge">욱스말</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/uxmal.html" style="color:inherit;text-decoration:none;">욱스말 유적</a></h3>
+        <p>욱스말은 푸크 양식의 곡선 건축이 특징인 유적입니다. 치첸이트사보다 한적합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> INAH Uxmal</div>
+        <div><strong>포인트:</strong> 입장 500페소 내외, 메리다에서 1시간 30분</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/uxmal.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="세노떼·유적" data-state="세노떼·유적" data-city="세노떼·유적" data-cat="site" data-search="바야돌리드 — 노란 도시와 세노테 사마 바야돌리드 세노떼·유적 valladolid 바야돌리드는 식민지 시대 건축이 남은 작은 도시입니다. 치첸이트사·익킬 관광의 거점입니다. 바야돌리드 세노테 사마 치첸 거점">
+      <div>
+        <div class="badge-row"><span class="badge">바야돌리드</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/valladolid.html" style="color:inherit;text-decoration:none;">바야돌리드 1박</a></h3>
+        <p>바야돌리드는 식민지 시대 건축이 남은 작은 도시입니다. 치첸이트사·익킬 관광의 거점입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Valladolid</div>
+        <div><strong>포인트:</strong> 치첸이트사 40분, 숙박비 칸쿤의 절반</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/valladolid.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="세노떼·유적" data-state="세노떼·유적" data-city="세노떼·유적" data-cat="site" data-search="세노테 사그라도 — 마야 제례 세노테 세노테 사그라도 세노떼·유적 cenote sagrado (chichén itzá) 치첸이트사 안의 성스러운 세노테입니다. 마야 시대 제물을 바치던 곳으로 알려졌습니다. 치첸 세노테 사그라도">
+      <div>
+        <div class="badge-row"><span class="badge">세노테 사그라도</span><span class="badge ok">유적·세노떼</span></div>
+        <h3><a href="guides/cenote-sagrado.html" style="color:inherit;text-decoration:none;">세노테 사그라도</a></h3>
+        <p>치첸이트사 안의 성스러운 세노테입니다. 마야 시대 제물을 바치던 곳으로 알려졌습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cenote Sagrado (Chichén Itzá)</div>
+        <div><strong>포인트:</strong> 치첸 입장권에 포함</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cenote-sagrado.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="공항·교통" data-state="공항·교통" data-city="공항·교통" data-cat="transport" data-search="칸쿤 공항 택시 — 호객 피하고 정찰제 이용 공항 택시 공항·교통 cancun airport transportation 칸쿤 공항 도착장 밖에는 호객꾼이 많습니다. 공식 택시 카운터나 사전 예약 셔틀을 이용해야 합니다. 칸쿤 공항 택시 바가지 정찰제">
+      <div>
+        <div class="badge-row"><span class="badge">공항 택시</span><span class="badge ok">공항 픽업·교통</span></div>
+        <h3><a href="guides/cancun-airport-taxi.html" style="color:inherit;text-decoration:none;">칸쿤 공항 택시</a></h3>
+        <p>칸쿤 공항 도착장 밖에는 호객꾼이 많습니다. 공식 택시 카운터나 사전 예약 셔틀을 이용해야 합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cancun Airport Transportation</div>
+        <div><strong>포인트:</strong> 공식 카운터 택시가 호객보다 40% 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-airport-taxi.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="공항·교통" data-state="공항·교통" data-city="공항·교통" data-cat="transport" data-search="ado 버스 — 칸쿤에서 툴룸·플라야·메리다 ado 버스 공항·교통 ado ado는 멕시코 유카탄 반도를 잇는 버스 회사입니다. 칸쿤 시내 터미널에서 툴룸·플라야·메리다로 갑니다. ado 버스 칸쿤 툴룸 메리다">
+      <div>
+        <div class="badge-row"><span class="badge">ADO 버스</span><span class="badge ok">공항 픽업·교통</span></div>
+        <h3><a href="guides/cancun-ado-bus.html" style="color:inherit;text-decoration:none;">ADO 버스</a></h3>
+        <p>ADO는 멕시코 유카탄 반도를 잇는 버스 회사입니다. 칸쿤 시내 터미널에서 툴룸·플라야·메리다로 갑니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> ADO</div>
+        <div><strong>포인트:</strong> 칸쿤-툴룸 2시간, 200페소 내외</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-ado-bus.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="공항·교통" data-state="공항·교통" data-city="공항·교통" data-cat="transport" data-search="칸쿤 렌터카 — 보험 강매와 주유 정책 렌터카 공항·교통 렌터카 브랜드 공식몰 칸쿤 렌터카는 보험 강매가 심합니다. 예약 조건과 보증금 한도를 미리 확인해야 합니다. 칸쿤 렌터카 보험 보증금">
+      <div>
+        <div class="badge-row"><span class="badge">렌터카</span><span class="badge ok">공항 픽업·교통</span></div>
+        <h3><a href="guides/cancun-rental-car.html" style="color:inherit;text-decoration:none;">칸쿤 렌터카</a></h3>
+        <p>칸쿤 렌터카는 보험 강매가 심합니다. 예약 조건과 보증금 한도를 미리 확인해야 합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> 렌터카 브랜드 공식몰</div>
+        <div><strong>포인트:</strong> 보험 미가입 시 보증금 2,000달러까지</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-rental-car.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="공항·교통" data-state="공항·교통" data-city="공항·교통" data-cat="transport" data-search="칸쿤 공항 — 터미널 이동과 출국 수속 공항 이용 공항·교통 cancun international airport 칸쿤 공항은 터미널이 4개로 나뉩니다. 항공사별 터미널과 이동 시간을 확인해야 합니다. 칸쿤 공항 터미널 출국 수속">
+      <div>
+        <div class="badge-row"><span class="badge">공항 이용</span><span class="badge ok">공항 픽업·교통</span></div>
+        <h3><a href="guides/cancun-airport-tips.html" style="color:inherit;text-decoration:none;">칸쿤 공항 이용</a></h3>
+        <p>칸쿤 공항은 터미널이 4개로 나뉩니다. 항공사별 터미널과 이동 시간을 확인해야 합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cancun International Airport</div>
+        <div><strong>포인트:</strong> 터미널 간 무료 셔틀, 출국 3시간 전</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-airport-tips.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="공항·교통" data-state="공항·교통" data-city="공항·교통" data-cat="transport" data-search="칸쿤 우버 — 규제와 대안 택시 차량 호출 공항·교통 cancun 이동 정보 칸쿤에서는 우버 이용이 제한적입니다. 호텔 택시나 사전 예약 셔틀이 현실적입니다. 칸쿤 우버 택시 요금">
+      <div>
+        <div class="badge-row"><span class="badge">차량 호출</span><span class="badge ok">공항 픽업·교통</span></div>
+        <h3><a href="guides/cancun-uber.html" style="color:inherit;text-decoration:none;">칸쿤 우버·택시</a></h3>
+        <p>칸쿤에서는 우버 이용이 제한적입니다. 호텔 택시나 사전 예약 셔틀이 현실적입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cancun 이동 정보</div>
+        <div><strong>포인트:</strong> 우버 대신 호텔 택시·셔틀 예약</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-uber.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="전역(팁·결제)" data-state="전역(팁·결제)" data-city="전역(팁·결제)" data-cat="money" data-search="칸쿤 환전 — 페소가 유리한 이유와 환전처 환전 전역(팁·결제) 멕시코 페소 환전 칸쿤은 달러가 통하지만 환율이 불리합니다. 페소로 환전해 쓰는 편이 10% 이상 저렴합니다. 칸쿤 환전 페소 달러 환율">
+      <div>
+        <div class="badge-row"><span class="badge">환전</span><span class="badge ok">팁·결제·안전</span></div>
+        <h3><a href="guides/cancun-fx.html" style="color:inherit;text-decoration:none;">칸쿤 환전</a></h3>
+        <p>칸쿤은 달러가 통하지만 환율이 불리합니다. 페소로 환전해 쓰는 편이 10% 이상 저렴합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> 멕시코 페소 환전</div>
+        <div><strong>포인트:</strong> 공항 환전보다 시내 은행·ATM이 5~8% 유리</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-fx.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="전역(팁·결제)" data-state="전역(팁·결제)" data-city="전역(팁·결제)" data-cat="money" data-search="칸쿤 atm — 수수료와 스키밍 주의 atm·카드 전역(팁·결제) 멕시코 은행 atm 칸쿤 atm은 수수료가 붙고 스키밍 위험이 있습니다. 은행 내부 기기를 이용하세요. 칸쿤 atm 수수료 카드 스키밍">
+      <div>
+        <div class="badge-row"><span class="badge">ATM·카드</span><span class="badge ok">팁·결제·안전</span></div>
+        <h3><a href="guides/cancun-atm.html" style="color:inherit;text-decoration:none;">칸쿤 ATM·카드</a></h3>
+        <p>칸쿤 ATM은 수수료가 붙고 스키밍 위험이 있습니다. 은행 내부 기기를 이용하세요.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> 멕시코 은행 ATM</div>
+        <div><strong>포인트:</strong> 은행 내부 ATM이 수수료 낮고 안전</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-atm.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="전역(팁·결제)" data-state="전역(팁·결제)" data-city="전역(팁·결제)" data-cat="money" data-search="칸쿤 안전 — 호텔존과 시내 주의점 안전 전역(팁·결제) cancun 여행 안전 정보 칸쿤 호텔존은 비교적 안전하지만 시내 일부 구역은 야간 주의가 필요합니다. 마약·호객 제안은 거절하세요. 칸쿤 안전 주의 야간 시내">
+      <div>
+        <div class="badge-row"><span class="badge">안전</span><span class="badge ok">팁·결제·안전</span></div>
+        <h3><a href="guides/cancun-safety.html" style="color:inherit;text-decoration:none;">칸쿤 여행 안전</a></h3>
+        <p>칸쿤 호텔존은 비교적 안전하지만 시내 일부 구역은 야간 주의가 필요합니다. 마약·호객 제안은 거절하세요.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cancun 여행 안전 정보</div>
+        <div><strong>포인트:</strong> 야간 시내 이동은 택시 이용</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-safety.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="전역(팁·결제)" data-state="전역(팁·결제)" data-city="전역(팁·결제)" data-cat="money" data-search="칸쿤 투어 예약 — 사기 피하는 확인 3가지 투어 예약 전역(팁·결제) profeco (멕시코 소비자청) 해변·거리에서 파는 투어는 저렴해 보이지만 실제 상품과 다르거나 환불이 안 됩니다. 칸쿤 투어 사기 예약 확인">
+      <div>
+        <div class="badge-row"><span class="badge">투어 예약</span><span class="badge ok">팁·결제·안전</span></div>
+        <h3><a href="guides/cancun-tour-booking-safety.html" style="color:inherit;text-decoration:none;">투어 예약 사기 방지</a></h3>
+        <p>해변·거리에서 파는 투어는 저렴해 보이지만 실제 상품과 다르거나 환불이 안 됩니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Profeco (멕시코 소비자청)</div>
+        <div><strong>포인트:</strong> 공식 사이트·호텔 데스크만 이용</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-tour-booking-safety.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="전역(팁·결제)" data-state="전역(팁·결제)" data-city="전역(팁·결제)" data-cat="money" data-search="멕시코 입국 — 관광세(visitax)와 입국카드 입국·세금 전역(팁·결제) visitax / inm 킨타나로오주를 방문하면 관광세(visitax)를 내야 합니다. 출국 시 확인하는 경우가 있습니다. 멕시코 관광세 visitax 입국">
+      <div>
+        <div class="badge-row"><span class="badge">입국·세금</span><span class="badge ok">팁·결제·안전</span></div>
+        <h3><a href="guides/cancun-visitax.html" style="color:inherit;text-decoration:none;">멕시코 입국·Visitax</a></h3>
+        <p>킨타나로오주를 방문하면 관광세(Visitax)를 내야 합니다. 출국 시 확인하는 경우가 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Visitax / INM</div>
+        <div><strong>포인트:</strong> Visitax 1인 약 220페소, 출국 전 결제</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-visitax.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="전역(팁·결제)" data-state="전역(팁·결제)" data-city="전역(팁·결제)" data-cat="money" data-search="칸쿤 여행 중 아플 때 — 병원·약국 이용 의료 전역(팁·결제) hospital amerimed / 약국 칸쿤 호텔존에 영어 진료가 가능한 사설병원이 있습니다. 진료비는 선불 또는 카드 결제입니다. 칸쿤 병원 약국 여행자보험">
+      <div>
+        <div class="badge-row"><span class="badge">의료</span><span class="badge ok">팁·결제·안전</span></div>
+        <h3><a href="guides/cancun-medical.html" style="color:inherit;text-decoration:none;">칸쿤 병원·약국</a></h3>
+        <p>칸쿤 호텔존에 영어 진료가 가능한 사설병원이 있습니다. 진료비는 선불 또는 카드 결제입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Hospital Amerimed / 약국</div>
+        <div><strong>포인트:</strong> 여행자보험 영수증 필수, 진료비 선불</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-medical.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="액티비티" data-state="액티비티" data-city="액티비티" data-cat="tour" data-search="칸쿤 고래상어 — 6~9월 시즌과 예약 고래상어 액티비티 whale shark tours (isla mujeres/holbox) 6~9월에 칸쿤·여인의 섬 앞바다에 고래상어가 나타납니다. 보트 투어로 스노클합니다. 칸쿤 고래상어 시즌 투어">
+      <div>
+        <div class="badge-row"><span class="badge">고래상어</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/cancun-whale-shark.html" style="color:inherit;text-decoration:none;">고래상어 투어</a></h3>
+        <p>6~9월에 칸쿤·여인의 섬 앞바다에 고래상어가 나타납니다. 보트 투어로 스노클합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Whale Shark Tours (Isla Mujeres/Holbox)</div>
+        <div><strong>포인트:</strong> 시즌 한정, 150~250달러</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-whale-shark.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="액티비티" data-state="액티비티" data-city="액티비티" data-cat="tour" data-search="칸쿤 딥씨 피싱 — 반일 차터와 면허 낚시 액티비티 cancun fishing charters 칸쿤은 카리브해 낚시로 유명합니다. 반일 차터로 참치·돌핀피시를 노립니다. 칸쿤 낚시 차터 딥씨">
+      <div>
+        <div class="badge-row"><span class="badge">낚시</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/cancun-sportfishing.html" style="color:inherit;text-decoration:none;">칸쿤 낚시</a></h3>
+        <p>칸쿤은 카리브해 낚시로 유명합니다. 반일 차터로 참치·돌핀피시를 노립니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cancun Fishing Charters</div>
+        <div><strong>포인트:</strong> 반일 차터 400~600달러, 인원 나눠 부담</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-sportfishing.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="액티비티" data-state="액티비티" data-city="액티비티" data-cat="tour" data-search="칸쿤 카타마란 — 선셋 크루즈와 스노클 카타마란 액티비티 cancun catamaran tours 카타마란으로 무헤레스 섬이나 선셋을 즐기는 투어입니다. 음료·스노클이 포함되기도 합니다. 칸쿤 카타마란 선셋 크루즈">
+      <div>
+        <div class="badge-row"><span class="badge">카타마란</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/cancun-catamaran.html" style="color:inherit;text-decoration:none;">카타마란 선셋</a></h3>
+        <p>카타마란으로 무헤레스 섬이나 선셋을 즐기는 투어입니다. 음료·스노클이 포함되기도 합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cancun Catamaran Tours</div>
+        <div><strong>포인트:</strong> 선셋 크루즈 50~80달러, 음료 포함</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-catamaran.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="액티비티" data-state="액티비티" data-city="액티비티" data-cat="tour" data-search="무사 리프 — 초보도 쉬운 스노클 명소 스노클 액티비티 musa (museo subacuático de arte) 무사는 바다 밑 조각공원입니다. 수심이 얕아 스노클로도 조각을 볼 수 있습니다. 무사 리프 스노클 칸쿤">
+      <div>
+        <div class="badge-row"><span class="badge">스노클</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/cancun-musa.html" style="color:inherit;text-decoration:none;">무사 리프 스노클</a></h3>
+        <p>무사는 바다 밑 조각공원입니다. 수심이 얕아 스노클로도 조각을 볼 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> MUSA (Museo Subacuático de Arte)</div>
+        <div><strong>포인트:</strong> 투어 40~70달러, 해변에서 보트 10분</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-musa.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="액티비티" data-state="액티비티" data-city="액티비티" data-cat="tour" data-search="칸쿤 정글 atv — 세노테·짚라인 콤보 정글 투어 액티비티 jungle tours cancun 칸쿤 외곽 정글에서 atv·짚라인·세노테를 체험하는 투어입니다. 먼지와 물이 기본입니다. 칸쿤 정글 atv 세노테 짚라인">
+      <div>
+        <div class="badge-row"><span class="badge">정글 투어</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/cancun-jungle-tour.html" style="color:inherit;text-decoration:none;">정글 ATV 투어</a></h3>
+        <p>칸쿤 외곽 정글에서 ATV·짚라인·세노테를 체험하는 투어입니다. 먼지와 물이 기본입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Jungle Tours Cancun</div>
+        <div><strong>포인트:</strong> 콤보 투어 80~120달러, 픽업 포함</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-jungle-tour.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="액티비티" data-state="액티비티" data-city="액티비티" data-cat="tour" data-search="칸쿤 돌고래 체험 — 프로그램과 사진 비용 돌고래·수족관 액티비티 dolphin discovery cancun 칸쿤 호텔존 인근에 돌고래 체험 시설이 있습니다. 프로그램별로 접촉 범위가 다릅니다. 칸쿤 돌고래 체험 프로그램">
+      <div>
+        <div class="badge-row"><span class="badge">돌고래·수족관</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/cancun-dolphin.html" style="color:inherit;text-decoration:none;">칸쿤 돌고래 체험</a></h3>
+        <p>칸쿤 호텔존 인근에 돌고래 체험 시설이 있습니다. 프로그램별로 접촉 범위가 다릅니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Dolphin Discovery Cancun</div>
+        <div><strong>포인트:</strong> 사진 패키지가 프로그램보다 비쌀 수 있음</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-dolphin.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="액티비티" data-state="액티비티" data-city="액티비티" data-cat="tour" data-search="칸쿤 스냅 촬영 — 현지 포토그래퍼 예약 사진 액티비티 cancun photographers 칸쿤 해변·세노테에서 스냅 촬영을 할 수 있습니다. 리조트는 외부 촬영 허가를 요구하기도 합니다. 칸쿤 스냅 촬영 포토그래퍼">
+      <div>
+        <div class="badge-row"><span class="badge">사진</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/cancun-photo.html" style="color:inherit;text-decoration:none;">칸쿤 스냅 촬영</a></h3>
+        <p>칸쿤 해변·세노테에서 스냅 촬영을 할 수 있습니다. 리조트는 외부 촬영 허가를 요구하기도 합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Cancun Photographers</div>
+        <div><strong>포인트:</strong> 1시간 200~400달러, 리조트 촬영 허가 확인</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-photo.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="액티비티" data-state="액티비티" data-city="액티비티" data-cat="tour" data-search="홀복스(isla holbox) — 칸쿤에서 2시간 반, 조용한 섬 홀복스 액티비티 holbox 홀복스는 차가 거의 없는 모래섬입니다. 플라밍고·고래상어 시즌에 인기입니다. 홀복스 섬 칸쿤 당일치기">
+      <div>
+        <div class="badge-row"><span class="badge">홀복스</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/cancun-holbox.html" style="color:inherit;text-decoration:none;">홀복스 섬 당일치기</a></h3>
+        <p>홀복스는 차가 거의 없는 모래섬입니다. 플라밍고·고래상어 시즌에 인기입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Holbox</div>
+        <div><strong>포인트:</strong> 페리+1박, 칸쿤보다 30% 저렴</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-holbox.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="액티비티" data-state="액티비티" data-city="액티비티" data-cat="tour" data-search="리오 라가르토스 — 맹그로브 보트 투어 리오 라가르토스 액티비티 río lagartos (biotopo) 리오 라가르토스는 플라밍고와 악어가 사는 맹그로브 보호구역입니다. 칸쿤에서 2시간 30분입니다. 리오라가르토스 플라밍고 맹그로브">
+      <div>
+        <div class="badge-row"><span class="badge">리오 라가르토스</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/cancun-rio-lagarto.html" style="color:inherit;text-decoration:none;">리오 라가르토스</a></h3>
+        <p>리오 라가르토스는 플라밍고와 악어가 사는 맹그로브 보호구역입니다. 칸쿤에서 2시간 30분입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Río Lagartos (Biotopo)</div>
+        <div><strong>포인트:</strong> 보트 투어 30~50달러, 플라밍고 시즌</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-rio-lagarto.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-region="액티비티" data-state="액티비티" data-city="액티비티" data-cat="tour" data-search="칸쿤 공원 사진 패키지 — 셀카렛·셀하 비교 공원 사진 액티비티 grupo xcaret photo pass 셀카렛 계열 공원은 방수 카메라 사진 서비스를 판매합니다. 계정 하나로 여러 공원 사진을 모읍니다. 셀카렛 사진 패스 셀하">
+      <div>
+        <div class="badge-row"><span class="badge">공원 사진</span><span class="badge ok">투어·액티비티</span></div>
+        <h3><a href="guides/cancun-xel-ha-photo.html" style="color:inherit;text-decoration:none;">공원 사진 패키지</a></h3>
+        <p>셀카렛 계열 공원은 방수 카메라 사진 서비스를 판매합니다. 계정 하나로 여러 공원 사진을 모읍니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Grupo Xcaret Photo Pass</div>
+        <div><strong>포인트:</strong> 사진 패스 40~70달러, 인원당이 아닌 계정당</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/cancun-xel-ha-photo.html" class="btn-primary">가이드 보기</a>
+        <a href="#request" class="btn-secondary">문의하기</a>
+      </div>
+    </article>
+    </div></div></section>
     <section id="tips" class="section section-alt"><div class="container"><div class="section-head"><h2>칸쿤 신혼여행 바가지 방어 4선</h2></div><div class="error-grid">    <article class="card error-card"><h3>신혼여행사 패키지 vs 자사몰 직거래</h3><p><strong>함정:</strong> 여행사 마진 + 불필요한 쇼핑/스냅 강매 + 취소 수수료 과다</p><div class="error-fix"><strong>해결:</strong> 항공권은 항공사 직구, 호텔은 Hyatt/Xcaret/Palace 자사몰 멤버십 요금으로 예약해 무료취소와 크레딧을 직접 챙기세요.</div></article>
     <article class="card error-card"><h3>칸쿤 공항(CUN) 호객 택시 바가지</h3><p><strong>함정:</strong> 입국장 밖으로 나가기 전 복도에서 투어·택시 호객꾼이 공항 직원으로 위장 접근</p><div class="error-fix"><strong>해결:</strong> USA Transfers·Canada Transfers 자사몰에서 왕복 프라이빗 밴($65~$85)을 미리 예약하고 야외 지정 구역까지 바로 나가세요.</div></article>
     <article class="card error-card"><h3>스칼렛(Xcaret) 파크 중복 지출</h3><p><strong>함정:</strong> Hotel Xcaret 숙박자는 무료인데 따로 표를 사거나, 현장 정가로 구매</p><div class="error-fix"><strong>해결:</strong> 일반 호텔 숙박 시에도 xcaret.com에서 21일 전+2파크 콤보로 사면 최대 25% 할인+무료 셔틀이 포함됩니다.</div></article>
@@ -90,6 +1584,30 @@
         <button type="submit" class="btn-primary">직거래 비교 요청하기</button>
       </form>
     </div></section>
+
+    <section id="report" class="section section-alt">
+      <div class="container narrow">
+        <div class="section-head">
+          <h2>모두가 만드는 현지인처럼 여행하기 — 로컬 노하우·예약 비법 제보</h2>
+          <span class="muted">fortus0080@gmail.com 으로 접수됩니다</span>
+        </div>
+        <p class="muted" style="margin:0 0 14px;">중국·호주·멕시코 칸쿤 외에 다녀오신 나라의 <strong>현지 자사몰, 예약 비법, 바가지 방어 노하우</strong>를 알려주세요. 채택된 제보는 새 국가·지역 가이드로 정리해 이 포털에 올립니다.</p>
+        <form action="https://formsubmit.co/fortus0080@gmail.com" method="POST" class="card form-card">
+          <input type="hidden" name="_subject" value="[모두가 만드는 현지인처럼 여행하기] 새 로컬 노하우 제보" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_next" value="https://fortus0080-ctrl.github.io/chinapass/cancun/index.html#report-done" />
+          <input type="hidden" name="접수경로" value="칸쿤다이렉트(cancun) 포털 제보 폼" />
+          <div class="form-row"><label>국가 / 도시명</label><input name="국가_도시" required placeholder="예: 일본 오사카, 스위스 인터라켄, 아이슬란드, 베트남 다낭" /></div>
+          <div class="form-row"><label>공식 자사몰·예약처 URL</label><input name="공식_예약처_URL" placeholder="예: https://www.example.com (모르면 비워두셔도 됩니다)" /></div>
+          <div class="form-row"><label>현지인 예약 비법·꿀팁</label><textarea name="제보_내용" rows="4" required placeholder="어디서, 어떻게 예약하면 얼마나 아끼는지 / 바가지 피하는 방법 / 현장에서 통한 팁"></textarea></div>
+          <div class="form-row"><label>제보자 닉네임·회신 연락처 (선택)</label><input name="제보자_연락처" placeholder="닉네임 또는 이메일·카톡 ID" /></div>
+          <button type="submit" class="btn-primary">제보 보내기</button>
+        </form>
+        <div id="report-done" class="card" hidden style="margin-top:14px;border-left:4px solid #047857;background:#f0fdf4;">
+          <p style="margin:0;color:#065f46;font-weight:600;">✅ 제보가 접수되었습니다. 확인 후 새 지역 가이드로 정리해 올리겠습니다.</p>
+        </div>
+      </div>
+    </section>
   </main>
   <footer class="footer"><div class="container footer-inner"><div><strong>칸쿤다이렉트 (CancunDirect)</strong><p class="muted">칸쿤 호텔·테마파크 자사몰 직거래 포털</p></div><div style="display:flex;gap:14px;font-size:13px;"><a href="about.html">소개·문의</a><a href="privacy.html">개인정보처리방침</a><a href="terms.html">이용약관</a></div></div></footer>
   <script src="app.js"></script>
