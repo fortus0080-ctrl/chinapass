@@ -31,7 +31,7 @@
     ]
    ],
    "keywords": "중국 고속철 12306 예매 여권 인증 연길 장백산 기차표",
-   "verified_direct_use": true
+   "verified_direct_use": false
   },
   {
    "id": "beijing-museum-wall",
@@ -92,7 +92,7 @@
     ]
    ],
    "keywords": "백두산 위챗 403 에러 장백산 북파 서파 지북구 집산센터",
-   "verified_direct_use": true
+   "verified_direct_use": false
   },
   {
    "id": "chengdu-panda",
@@ -237,7 +237,7 @@
     ]
    ],
    "keywords": "광저우 캔톤페어 광교전 바이어 배지 파저우 전시장 출장",
-   "verified_direct_use": true
+   "verified_direct_use": false
   },
   {
    "id": "guangzhou-canton-tower",
@@ -351,7 +351,7 @@
     ]
    ],
    "keywords": "지난공항 라운지 제남 야오창 공항 VIP 라운지 위챗 예약",
-   "verified_direct_use": true
+   "verified_direct_use": false
   },
   {
    "id": "local-queue",
@@ -436,7 +436,7 @@
     ]
    ],
    "keywords": "상하이 푸동공항 라운지 홍차오공항 라운지 상하이 맛집 웨이팅",
-   "verified_direct_use": true
+   "verified_direct_use": false
   },
   {
    "id": "shanghai-disney",
@@ -523,7 +523,7 @@
     ]
    ],
    "keywords": "청두 톈푸공항 라운지 청두 훠궈 웨이팅 사천 여행",
-   "verified_direct_use": true
+   "verified_direct_use": false
   },
   {
    "id": "sichuan-sanxingdui",
@@ -581,7 +581,7 @@
     ]
    ],
    "keywords": "연길 고속철 장백산역 12306 화신후이 조선민속원 연길 맛집",
-   "verified_direct_use": true
+   "verified_direct_use": false
   },
   {
    "id": "zhangjiajie-glassbridge",

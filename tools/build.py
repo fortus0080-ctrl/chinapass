@@ -103,9 +103,7 @@ def load_entries(country):
         if len(cm) > 2 and cm[2]:
             e['region'] = cm[2]
         e['area'] = e.get('area') or e['region']
-        e['verified'] = e.get('verified', e['id'] in {
-            'wa-parks', 'changbaishan', 'yanji-travel', 'jinan-lounge', 'guangzhou-canton-fair',
-            'shanghai-airport', 'sichuan-airport-food', '12306-rail'})
+        e['verified'] = e.get('verified', False)
         entries.append(e)
     for p in sorted(glob.glob(os.path.join(ROOT, 'content', f'{country}_*.json'))):
         for e in json.load(open(p, encoding='utf-8')):
