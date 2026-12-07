@@ -1,0 +1,13 @@
+# 오지캠프 (AussieCamp)
+> 호주 로컬 캠핑장·숙박·캠핑카 자사몰 통합 포털
+
+- [호주 캠핑카 하루 $1~$5 편도 탁송(Relocation) 예약 노하우 총정리](https://fortus0080-ctrl.github.io/aussiecamp/guides/relocation-deals.html)
+- [호주 캠핑카 브랜드(Maui·Britz·Apollo·Jucy) 자사몰 비교 & 보험 절약법](https://fortus0080-ctrl.github.io/aussiecamp/guides/campervan-brands.html)
+- [호주 홀리데이 파크(BIG4·Discovery·NRMA) 자사몰 직거래 & 멤버십 10% 할인](https://fortus0080-ctrl.github.io/aussiecamp/guides/holiday-parks.html)
+- [호주 현지인 필수 앱(WikiCamps·CamperMate) & 오수 처리(Dump Point) 가이드](https://fortus0080-ctrl.github.io/aussiecamp/guides/campsite-apps.html)
+- [NSW 국립공원(시드니·블루마운틴·저비스베이) 자사몰 예약 & 차량 패스](https://fortus0080-ctrl.github.io/aussiecamp/guides/nsw-parks.html)
+- [빅토리아주(그레이트 오션 로드·윌슨스 프로몬토리) Parks Victoria 예약 가이드](https://fortus0080-ctrl.github.io/aussiecamp/guides/vic-parks.html)
+- [퀸즐랜드(QLD) 국립공원 캠핑 & 카가리(프레이저 아일랜드) 4WD 퍼밋 가이드](https://fortus0080-ctrl.github.io/aussiecamp/guides/qld-parks.html)
+- [서호주(퍼스·마가렛리버·칼바리·엑스머스) Park Stay WA 예약 노하우](https://fortus0080-ctrl.github.io/aussiecamp/guides/wa-parks.html)
+- [태즈메이니아(크래들마운틴·와인글래스베이) 캠핑카·국립공원 패스 가이드](https://fortus0080-ctrl.github.io/aussiecamp/guides/tas-parks.html)
+- [호주 울룰루(Ayers Rock) 캠핑장·킹스캐년·카카두 국립공원 가이드](https://fortus0080-ctrl.github.io/aussiecamp/guides/nt-uluru.html)

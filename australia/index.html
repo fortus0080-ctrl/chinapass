@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>오지캠프 (AussieCamp) — 호주 로컬 캠핑장·숙박·캠핑카 자사몰 통합 포털</title>
+  <meta name="description" content="흩어진 호주 주별 국립공원 캠핑장, BIG4·Discovery 홀리데이 파크 직거래, $1~$5 캠핑카 Relocation 특가, 현지인 노하우를 한곳에 모은 포털." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../index.html" class="logo"><span class="logo-badge">AU</span><span>오지캠프</span></a>
+      <nav class="nav-links">
+        <a href="#guides">지역·캠핑카 가이드</a>
+        <a href="#tips">현지인 노하우</a>
+        <a href="#request" class="nav-cta">일정·예약 문의</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <span class="hero-pill">호주 로드트립 · 로컬 캠핑 허브</span>
+        <h1>주마다 사이트 다르고 자사몰 뿐인<br />호주 캠핑·캠핑카, 한곳에 모았습니다</h1>
+        <p class="hero-sub">
+          NSW·VIC·QLD·WA·TAS 국립공원 예약처부터 BIG4 직거래 할인, $1~$5 캠핑카 편도 특가까지.<br />
+          호주 현지인들의 캠핑·숙박 노하우를 한국어로 정리했습니다.
+        </p>
+        <div class="search-box">
+          <input id="searchInput" type="search" placeholder="예: 리로케이션, 블루마운틴, 그레이트오션로드, 서호주, BIG4..." aria-label="가이드 검색" />
+          <button id="searchClear" type="button" class="btn-ghost" hidden>지우기</button>
+        </div>
+        <div class="category-chips" id="stateChips" style="margin-bottom:10px;">
+          <button type="button" class="chip active" data-state="전체">전체</button>
+          <button type="button" class="chip" data-state="전국 공통">전국 공통</button>
+          <button type="button" class="chip" data-state="NSW(시드니)">NSW(시드니)</button>
+          <button type="button" class="chip" data-state="VIC(멜버른)">VIC(멜버른)</button>
+          <button type="button" class="chip" data-state="QLD(케언즈·골드코스트)">QLD(케언즈·골드코스트)</button>
+          <button type="button" class="chip" data-state="WA(퍼스)">WA(퍼스)</button>
+          <button type="button" class="chip" data-state="TAS(태즈메이니아)">TAS(태즈메이니아)</button>
+          <button type="button" class="chip" data-state="NT(울룰루)">NT(울룰루)</button>
+        </div>
+        <div class="category-chips" id="categoryChips">
+          <button type="button" class="chip active" data-cat="all">유형 전체</button>
+          <button type="button" class="chip" data-cat="campervan">캠핑카 렌트·특가</button>
+          <button type="button" class="chip" data-cat="park">홀리데이 파크·앱</button>
+          <button type="button" class="chip" data-cat="national">주별 국립공원</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="guides" class="section">
+      <div class="container">
+        <div class="section-head">
+          <h2>호주 로컬 캠핑·캠핑카 통합 가이드</h2>
+          <span id="resultCount" class="muted">10개 가이드</span>
+        </div>
+        <div id="guideGrid" class="guide-grid">
+    <article class="card guide-card" data-state="전국 공통" data-cat="campervan" data-search="호주 캠핑카 하루 $1~$5 편도 탁송(relocation) 예약 노하우 총정리 전국 공통 호주 전역 · 리로케이션 imoova / transfercar / britz·apollo 자사몰 호주 현지인들이 가장 잘 쓰는 꿀팁: 렌터카 회사가 차를 다른 도시로 옮겨야 할 때 하루 $1~$5에 내놓는 편도 탁송(relocation) 매물 잡는 법입니다. 호주 캠핑카 리로케이션 1달러 특가 imoova transfercar britz maui">
+      <div>
+        <div class="badge-row">
+          <span class="badge">호주 전역 · 리로케이션</span>
+          <span class="badge ok">가성비 최고</span>
+        </div>
+        <h3><a href="guides/relocation-deals.html" style="color:inherit;text-decoration:none;">$1~$5 캠핑카 편도 특가(Relocation)</a></h3>
+        <p>호주 현지인들이 가장 잘 쓰는 꿀팁: 렌터카 회사가 차를 다른 도시로 옮겨야 할 때 하루 $1~$5에 내놓는 편도 탁송(Relocation) 매물 잡는 법입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Imoova / Transfercar / Britz·Apollo 자사몰</div>
+        <div><strong>오픈:</strong> 출발 1~4주 전 비정기 오픈 (선착순)</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/relocation-deals.html" class="btn-primary">노하우 보기</a>
+        <a href="#request" class="btn-secondary" onclick="prefillRequest('$1~$5 캠핑카 편도 특가(Relocation)')">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-state="전국 공통" data-cat="campervan" data-search="호주 캠핑카 브랜드(maui·britz·apollo·jucy) 자사몰 비교 &amp; 보험 절약법 전국 공통 호주 전역 · 브랜드 비교 maui / britz / apollo / jucy / spaceships 자사몰 호주 캠핑카는 중개 사이트보다 각 브랜드 공식 자사몰 장기할인(early bird)과 자체 보험 vs 외부 면책보험 차이를 아는 것이 수십만 원을 아낍니다. 호주 캠핑카 렌트 비교 maui britz apollo jucy 보험 면책">
+      <div>
+        <div class="badge-row">
+          <span class="badge">호주 전역 · 브랜드 비교</span>
+          <span class="badge warn">보험 비교 필수</span>
+        </div>
+        <h3><a href="guides/campervan-brands.html" style="color:inherit;text-decoration:none;">캠핑카 자사몰 비교 &amp; 보험 함정</a></h3>
+        <p>호주 캠핑카는 중개 사이트보다 각 브랜드 공식 자사몰 장기할인(Early Bird)과 자체 보험 vs 외부 면책보험 차이를 아는 것이 수십만 원을 아낍니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> Maui / Britz / Apollo / Jucy / Spaceships 자사몰</div>
+        <div><strong>오픈:</strong> 성수기(12~2월) 최소 3~6개월 전</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/campervan-brands.html" class="btn-primary">노하우 보기</a>
+        <a href="#request" class="btn-secondary" onclick="prefillRequest('캠핑카 자사몰 비교 &amp; 보험 함정')">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-state="전국 공통" data-cat="park" data-search="호주 홀리데이 파크(big4·discovery·nrma) 자사몰 직거래 &amp; 멤버십 10% 할인 전국 공통 호주 전역 · 직거래 숙박 big4.com.au / discoveryholidayparks.com.au / nrmaparksandresorts.com.au 호주 로컬 캠핑장·캐빈 숙박은 아고다·부킹닷컴에 수수료가 붙거나 아예 객실이 안 풀립니다. 현지 3대 체인 자사몰과 멤버십 직거래가 정답입니다. 호주 캠핑장 big4 discovery parks nrma powered site 예약">
+      <div>
+        <div class="badge-row">
+          <span class="badge">호주 전역 · 직거래 숙박</span>
+          <span class="badge ok">직거래 유리</span>
+        </div>
+        <h3><a href="guides/holiday-parks.html" style="color:inherit;text-decoration:none;">BIG4·Discovery 자사몰 직거래 팁</a></h3>
+        <p>호주 로컬 캠핑장·캐빈 숙박은 아고다·부킹닷컴에 수수료가 붙거나 아예 객실이 안 풀립니다. 현지 3대 체인 자사몰과 멤버십 직거래가 정답입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> big4.com.au / discoveryholidayparks.com.au / nrmaparksandresorts.com.au</div>
+        <div><strong>오픈:</strong> 연중 (호주 학교 방학기간 조기 마감)</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/holiday-parks.html" class="btn-primary">노하우 보기</a>
+        <a href="#request" class="btn-secondary" onclick="prefillRequest('BIG4·Discovery 자사몰 직거래 팁')">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-state="전국 공통" data-cat="park" data-search="호주 현지인 필수 앱(wikicamps·campermate) &amp; 오수 처리(dump point) 가이드 전국 공통 호주 전역 · 로컬 앱 wikicamps australia / campermate / fuelmap 호주 아웃백과 해안도로는 통신이 끊기는 구간이 많습니다. 무료 캠핑장, 샤워장, 오수 처리(dump point)를 찾는 현지인 필수 루틴을 정리했습니다. 호주 차박 wikicamps campermate dump point 무료 캠핑장">
+      <div>
+        <div class="badge-row">
+          <span class="badge">호주 전역 · 로컬 앱</span>
+          <span class="badge ok">현지 필수</span>
+        </div>
+        <h3><a href="guides/campsite-apps.html" style="color:inherit;text-decoration:none;">WikiCamps·Dump Point 필수 노하우</a></h3>
+        <p>호주 아웃백과 해안도로는 통신이 끊기는 구간이 많습니다. 무료 캠핑장, 샤워장, 오수 처리(Dump Point)를 찾는 현지인 필수 루틴을 정리했습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> WikiCamps Australia / CamperMate / FuelMap</div>
+        <div><strong>오픈:</strong> 출발 전 앱 설치 및 오프라인 맵 다운로드</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/campsite-apps.html" class="btn-primary">노하우 보기</a>
+        <a href="#request" class="btn-secondary" onclick="prefillRequest('WikiCamps·Dump Point 필수 노하우')">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-state="NSW(시드니)" data-cat="national" data-search="nsw 국립공원(시드니·블루마운틴·저비스베이) 자사몰 예약 &amp; 차량 패스 nsw(시드니) nsw · 시드니·블루마운틴·바이런 nationalparks.nsw.gov.au 시드니 근교 블루마운틴, 저비스베이(booderee 포함), 포트스테판, 바이런베이 캠핑장은 호주 ota에 없고 nsw 국립공원 공식 사이트에서만 예약됩니다. 시드니 캠핑장 블루마운틴 저비스베이 nsw 국립공원 예약">
+      <div>
+        <div class="badge-row">
+          <span class="badge">NSW · 시드니·블루마운틴·바이런</span>
+          <span class="badge warn">자사몰 전용</span>
+        </div>
+        <h3><a href="guides/nsw-parks.html" style="color:inherit;text-decoration:none;">NSW 국립공원(시드니·블루마운틴)</a></h3>
+        <p>시드니 근교 블루마운틴, 저비스베이(Booderee 포함), 포트스테판, 바이런베이 캠핑장은 호주 OTA에 없고 NSW 국립공원 공식 사이트에서만 예약됩니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> nationalparks.nsw.gov.au</div>
+        <div><strong>오픈:</strong> 최대 6개월 전 오픈 (주말·공휴일 조기 마감)</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/nsw-parks.html" class="btn-primary">노하우 보기</a>
+        <a href="#request" class="btn-secondary" onclick="prefillRequest('NSW 국립공원(시드니·블루마운틴)')">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-state="VIC(멜버른)" data-cat="national" data-search="빅토리아주(그레이트 오션 로드·윌슨스 프로몬토리) parks victoria 예약 가이드 vic(멜버른) vic · 멜버른·그레이트오션로드 parks.vic.gov.au 멜버른 그레이트 오션 로드(아폴로베이·포트캠벨)와 윌슨스 프로몬토리 국립공원 캠핑장은 parks victoria 자사몰과 로컬 카라반 파크로 나뉘어 있습니다. 멜버른 그레이트오션로드 캠핑장 parks victoria 윌슨스 프로몬토리">
+      <div>
+        <div class="badge-row">
+          <span class="badge">VIC · 멜버른·그레이트오션로드</span>
+          <span class="badge warn">자사몰 전용</span>
+        </div>
+        <h3><a href="guides/vic-parks.html" style="color:inherit;text-decoration:none;">VIC 국립공원(그레이트 오션 로드)</a></h3>
+        <p>멜버른 그레이트 오션 로드(아폴로베이·포트캠벨)와 윌슨스 프로몬토리 국립공원 캠핑장은 Parks Victoria 자사몰과 로컬 카라반 파크로 나뉘어 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> parks.vic.gov.au</div>
+        <div><strong>오픈:</strong> 일반 6~12개월 전 / 윌슨스 성수기 추첨제</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/vic-parks.html" class="btn-primary">노하우 보기</a>
+        <a href="#request" class="btn-secondary" onclick="prefillRequest('VIC 국립공원(그레이트 오션 로드)')">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-state="QLD(케언즈·골드코스트)" data-cat="national" data-search="퀸즐랜드(qld) 국립공원 캠핑 &amp; 카가리(프레이저 아일랜드) 4wd 퍼밋 가이드 qld(케언즈·골드코스트) qld · 케언즈·브리즈번·카가리 parks.desi.qld.gov.au 골드코스트·케언즈·휘트선데이즈 및 카가리(프레이저 아일랜드) 해변 캠핑은 qld 주정부 사이트에서 &#x27;캠핑 퍼밋&#x27;과 &#x27;차량 퍼밋&#x27;을 따로 끊어야 합니다. 케언즈 골드코스트 캠핑장 퀸즐랜드 프레이저 아일랜드 카가리 퍼밋">
+      <div>
+        <div class="badge-row">
+          <span class="badge">QLD · 케언즈·브리즈번·카가리</span>
+          <span class="badge warn">퍼밋 별도 필수</span>
+        </div>
+        <h3><a href="guides/qld-parks.html" style="color:inherit;text-decoration:none;">QLD 국립공원 &amp; 프레이저(카가리) 허가</a></h3>
+        <p>골드코스트·케언즈·휘트선데이즈 및 카가리(프레이저 아일랜드) 해변 캠핑은 QLD 주정부 사이트에서 &#x27;캠핑 퍼밋&#x27;과 &#x27;차량 퍼밋&#x27;을 따로 끊어야 합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> parks.desi.qld.gov.au</div>
+        <div><strong>오픈:</strong> 최대 6개월~11개월 전 오픈</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/qld-parks.html" class="btn-primary">노하우 보기</a>
+        <a href="#request" class="btn-secondary" onclick="prefillRequest('QLD 국립공원 &amp; 프레이저(카가리) 허가')">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-state="WA(퍼스)" data-cat="national" data-search="서호주(퍼스·마가렛리버·칼바리·엑스머스) park stay wa 예약 노하우 wa(퍼스) wa · 퍼스·마가렛리버·엑스머스 exploreparks.dbca.wa.gov.au 서호주 로드트립의 핵심인 에스페란스(럭키베이), 마가렛리버, 닝갈루 리프(케이프 레인지) 캠핑장은 park stay wa 자사몰에서 180일 전 광클이 필요합니다. 서호주 퍼스 캠핑카 마가렛리버 엑스머스 럭키베이 park stay wa">
+      <div>
+        <div class="badge-row">
+          <span class="badge">WA · 퍼스·마가렛리버·엑스머스</span>
+          <span class="badge warn">180일 전 오픈</span>
+        </div>
+        <h3><a href="guides/wa-parks.html" style="color:inherit;text-decoration:none;">WA 서호주 Park Stay 예약 &amp; 루트</a></h3>
+        <p>서호주 로드트립의 핵심인 에스페란스(럭키베이), 마가렛리버, 닝갈루 리프(케이프 레인지) 캠핑장은 Park Stay WA 자사몰에서 180일 전 광클이 필요합니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> exploreparks.dbca.wa.gov.au</div>
+        <div><strong>오픈:</strong> 방문일 정확히 180일 전 00:00(AWST) 오픈</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/wa-parks.html" class="btn-primary">노하우 보기</a>
+        <a href="#request" class="btn-secondary" onclick="prefillRequest('WA 서호주 Park Stay 예약 &amp; 루트')">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-state="TAS(태즈메이니아)" data-cat="national" data-search="태즈메이니아(크래들마운틴·와인글래스베이) 캠핑카·국립공원 패스 가이드 tas(태즈메이니아) tas · 크래들마운틴·프레이시넷 parks.tas.gov.au 호주 캠핑카 성지 태즈메이니아는 무료·저렴한 카운실 캠프사이트가 가장 많고, 국립공원 차량 패스(holiday pass) 1장으로 섬 전체를 돌 수 있습니다. 태즈메이니아 캠핑카 크래들마운틴 프레이시넷 베이오브파이어스">
+      <div>
+        <div class="badge-row">
+          <span class="badge">TAS · 크래들마운틴·프레이시넷</span>
+          <span class="badge ok">우회 쉬움</span>
+        </div>
+        <h3><a href="guides/tas-parks.html" style="color:inherit;text-decoration:none;">태즈메이니아 국립공원 &amp; 무료캠프</a></h3>
+        <p>호주 캠핑카 성지 태즈메이니아는 무료·저렴한 카운실 캠프사이트가 가장 많고, 국립공원 차량 패스(Holiday Pass) 1장으로 섬 전체를 돌 수 있습니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> parks.tas.gov.au</div>
+        <div><strong>오픈:</strong> 국립공원 패스 상시 / 캠핑 성수기 6개월 전</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/tas-parks.html" class="btn-primary">노하우 보기</a>
+        <a href="#request" class="btn-secondary" onclick="prefillRequest('태즈메이니아 국립공원 &amp; 무료캠프')">문의하기</a>
+      </div>
+    </article>
+    <article class="card guide-card" data-state="NT(울룰루)" data-cat="national" data-search="호주 울룰루(ayers rock) 캠핑장·킹스캐년·카카두 국립공원 가이드 nt(울룰루) nt · 울룰루·앨리스스프링스 parksaustralia.gov.au/uluru / ayersrockresort.com.au 울룰루 주변은 숙박 시설이 사실상 ayers rock resort 한 곳에 집중되어 있어, 자사몰 캠프그라운드 예약과 국립공원 패스 준비가 핵심입니다. 울룰루 캠핑카 에어즈락 캠프그라운드 킹스캐년 카카두">
+      <div>
+        <div class="badge-row">
+          <span class="badge">NT · 울룰루·앨리스스프링스</span>
+          <span class="badge warn">사전 예약 필수</span>
+        </div>
+        <h3><a href="guides/nt-uluru.html" style="color:inherit;text-decoration:none;">울룰루·레드센터 캠핑 &amp; 리조트</a></h3>
+        <p>울룰루 주변은 숙박 시설이 사실상 Ayers Rock Resort 한 곳에 집중되어 있어, 자사몰 캠프그라운드 예약과 국립공원 패스 준비가 핵심입니다.</p>
+      </div>
+      <div class="mini-meta">
+        <div><strong>예약처:</strong> parksaustralia.gov.au/uluru / ayersrockresort.com.au</div>
+        <div><strong>오픈:</strong> 성수기(5~9월) 3~6개월 전 예약</div>
+      </div>
+      <div class="btn-row">
+        <a href="guides/nt-uluru.html" class="btn-primary">노하우 보기</a>
+        <a href="#request" class="btn-secondary" onclick="prefillRequest('울룰루·레드센터 캠핑 &amp; 리조트')">문의하기</a>
+      </div>
+    </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="tips" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <h2>호주 현지인 캠핑·캠핑카 핵심 노하우 4선</h2>
+          <span class="muted">모르면 벌금·보험 무효로 이어지는 필수 체크포인트</span>
+        </div>
+        <div id="tipGrid" class="error-grid">
+    <article class="card error-card">
+      <h3>Powered vs Unpowered Site</h3>
+      <p><strong>핵심:</strong> Powered는 240V 외부 전기 연결(에어컨·전자레인지 사용), Unpowered는 차량 배터리만 사용</p>
+      <div class="error-fix"><strong>노하우:</strong> 한여름(12~2월) 퀸즐랜드·서호주·울룰루나 한겨울 태즈메이니아는 반드시 Powered Site를 잡으세요.</div>
+    </article>
+    <article class="card error-card">
+      <h3>4WD vs 2WD 보험 무효 함정</h3>
+      <p><strong>핵심:</strong> 일반 2WD 캠핑카는 비포장도로(Unsealed Road) 진입 자체를 약관으로 금지</p>
+      <div class="error-fix"><strong>노하우:</strong> 프레이저 아일랜드, 김벌리(Gibb River Rd) 등은 4WD 캠퍼만 가능하며 일반차 진입 시 사고·견인비 전액 본인 부담입니다.</div>
+    </article>
+    <article class="card error-card">
+      <h3>자사몰 직거래 vs OTA(아고다 등)</h3>
+      <p><strong>핵심:</strong> BIG4·Discovery·국립공원은 자체 사이트에만 잔여 사이트와 멤버십 10% 할인을 푼다</p>
+      <div class="error-fix"><strong>노하우:</strong> 구글맵에서 캠핑장 이름을 찾은 뒤 아고다 대신 &#x27;Official Website&#x27;로 들어가 예약하는 것이 호주 로컬 정석입니다.</div>
+    </article>
+    <article class="card error-card">
+      <h3>Relocation $1~$5 특가 활용</h3>
+      <p><strong>핵심:</strong> 지점 간 차량 이동을 위해 렌터카 회사가 초특가 편도 매물을 수시로 방출</p>
+      <div class="error-fix"><strong>노하우:</strong> 일정이 유연하다면 Imoova·Transfercar·Britz Relocation을 먼저 체크해 렌트비를 80% 이상 아낄 수 있습니다.</div>
+    </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="request" class="section">
+      <div class="container narrow">
+        <div class="section-head">
+          <h2>호주 캠핑카 · 국립공원 예약 도움 요청</h2>
+          <span class="muted">접수 시 운영자 메일(fortus0080@gmail.com)로 전달됩니다</span>
+        </div>
+        <form id="requestForm" action="https://formsubmit.co/fortus0080@gmail.com" method="POST" class="card form-card">
+          <input type="hidden" name="_subject" value="[오지캠프] 호주 캠핑·캠핑카 문의가 도착했습니다" />
+          <input type="hidden" name="_captcha" value="false" />
+          <input type="hidden" name="_template" value="table" />
+          <input type="hidden" name="_next" value="https://fortus0080-ctrl.github.io/aussiecamp/#request-done" />
+          <div class="form-row">
+            <label for="reqFacility">관심 지역 / 캠핑카 또는 캠핑장</label>
+            <input id="reqFacility" name="지역_시설" required placeholder="예: 서호주 캠핑카 10일, 그레이트 오션 로드" />
+          </div>
+          <div class="form-row two-col">
+            <div><label for="reqDate">출발 예정일</label><input id="reqDate" name="출발일" type="date" required /></div>
+            <div><label for="reqPeople">인원수</label><input id="reqPeople" name="인원수" type="number" min="1" max="12" value="2" required /></div>
+          </div>
+          <div class="form-row">
+            <label for="reqContact">회신받을 연락처 (이메일 또는 카톡 ID)</label>
+            <input id="reqContact" name="연락처" required placeholder="예: name@example.com" />
+          </div>
+          <div class="form-row">
+            <label for="reqNote">상세 메모 (운전면허, 희망 차종, 리로케이션 여부 등)</label>
+            <textarea id="reqNote" name="메모" rows="3"></textarea>
+          </div>
+          <button type="submit" class="btn-primary">문의 접수하기</button>
+          <div id="formResult" class="form-result" hidden></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong>오지캠프 (AussieCamp)</strong><p class="muted">호주 로컬 캠핑장·숙박·캠핑카 자사몰 통합 포털</p></div>
+      <div style="display:flex;gap:14px;flex-wrap:wrap;font-size:13px;">
+        <a href="about.html" style="color:#646b78;text-decoration:none;">소개·문의</a>
+        <a href="privacy.html" style="color:#646b78;text-decoration:none;">개인정보처리방침</a>
+        <a href="terms.html" style="color:#646b78;text-decoration:none;">이용약관</a>
+      </div>
+    </div>
+  </footer>
+  <script src="app.js"></script>
+</body>
+</html>
